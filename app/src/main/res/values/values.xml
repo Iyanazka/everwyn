@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="night">#221A36</color>
+    <color name="ink">#14121C</color>
+    <string name="app_name" translatable="false">Everwyn</string>
+    <string name="update_title">Version %1$s is ready</string>
+    <string name="update_text">Download %2$d MB now? Your progress stays as it is.\n\n%1$s</string>
+    <string name="update_now">Update</string>
+    <string name="later">Later</string>
+    <string name="downloading">Updating Everwyn</string>
+    <string name="update_failed">The update could not be downloaded. You can keep playing and try again later.</string>
+    <string name="shell_title">A new app version is needed</string>
+    <string name="shell_text">This update needs the newest Everwyn app. Install it over this one. Your progress stays as it is.</string>
+    <string name="open_page">Open download page</string>
+    <string name="webview_old">Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.</string>
+    <style name="Game" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:colorBackground">@color/night</item>
+        <item name="android:colorAccent">#F0C75E</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

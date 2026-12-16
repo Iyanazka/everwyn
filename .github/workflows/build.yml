@@ -1,0 +1,52 @@
+name: Build Android app
+
+on:
+  push:
+    branches: [main]
+    paths: ['app/**', 'game/**', '*.gradle', 'gradle.properties', '.github/workflows/build.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the signing key
+        run: |
+          if [ -z "$SIGNING_KEY" ]; then
+            echo "::error::Secret SIGNING_KEY belum ada. Buka Settings, Secrets and variables, Actions, New repository secret."
+            exit 1
+          fi
+      - name: Check the game file
+        run: |
+          f=$(jq -r .file game/update.json)
+          echo "$(jq -r .sha256 game/update.json)  game/$f" | sha256sum -c -
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.14.3'
+      - run: gradle :app:assembleRelease --no-daemon --stacktrace
+      - name: Publish the release
+        run: |
+          v="v$(jq -r .version game/update.json)"
+          cp app/build/outputs/apk/release/app-release.apk Everwyn.apk
+          jq -r '.notes.id' game/update.json > notes.md
+          printf '\nUnduh **Everwyn.apk** di bawah, lalu buka filenya di HP Android.\n' >> notes.md
+          if gh release view "$v" >/dev/null 2>&1; then
+            gh release upload "$v" Everwyn.apk --clobber
+          else
+            gh release create "$v" Everwyn.apk --title "Everwyn ${v#v}" --notes-file notes.md --latest
+          fi

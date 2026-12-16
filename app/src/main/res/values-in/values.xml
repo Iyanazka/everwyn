@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="update_title">Versi %1$s sudah siap</string>
+    <string name="update_text">Unduh %2$d MB sekarang? Progres kamu tetap aman.\n\n%1$s</string>
+    <string name="update_now">Perbarui</string>
+    <string name="later">Nanti</string>
+    <string name="downloading">Memperbarui Everwyn</string>
+    <string name="update_failed">Pembaruan gagal diunduh. Kamu tetap bisa main dan mencoba lagi nanti.</string>
+    <string name="shell_title">Perlu aplikasi versi baru</string>
+    <string name="shell_text">Pembaruan ini butuh aplikasi Everwyn terbaru. Pasang di atas yang lama. Progres kamu tetap aman.</string>
+    <string name="open_page">Buka halaman unduhan</string>
+    <string name="webview_old">Perbarui Android System WebView atau Chrome di Play Store, lalu buka Everwyn lagi.</string>
+</resources>

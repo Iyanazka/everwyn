@@ -1,0 +1,12 @@
+{
+  "version": "0.4.0",
+  "build": 400,
+  "shell": 1,
+  "file": "everwyn-0.4.0.zip",
+  "size": 13967234,
+  "sha256": "11a5e971eb749abcb0224186bb3b4c84ebea7f995645413a7979aa5902a37b1e",
+  "notes": {
+    "id": "Rilis pertama aplikasi Android. Versi berikutnya bisa diperbarui langsung dari dalam game.",
+    "en": "First release of the Android app. Later versions can be updated from inside the game."
+  }
+}
