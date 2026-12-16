@@ -2,6 +2,9 @@ name: Install and start the app on Android
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/test.yml', 'tools/try.sh']
   workflow_run:
     workflows: [Build Android app]
     types: [completed]
@@ -20,7 +23,8 @@ jobs:
         include:
           - { api: 26, target: google_apis }
           - { api: 30, target: google_apis }
-          - { api: 35, target: google_apis }
+          - { api: 33, target: google_apis }
+          - { api: 35, target: google_apis, more: update }
     steps:
       - uses: actions/checkout@v4
       - name: Allow the fast emulator
@@ -39,7 +43,7 @@ jobs:
           ram-size: 3072M
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
-          script: bash tools/try.sh ${{ matrix.api }}
+          script: bash tools/try.sh ${{ matrix.api }} ${{ matrix.more }}
       - name: Keep the result
         run: |
           mkdir -p out && git config user.name "github-actions" && git config user.email "actions@users.noreply.github.com"
