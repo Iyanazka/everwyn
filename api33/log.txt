@@ -1,0 +1,23 @@
+Android 13, API 33,   Current WebView package (name, version): (com.google.android.webview, 109.0.5414.123)
+== install
+Performing Streamed Install
+Success
+exit 0
+    versionCode=403 minSdk=24 targetSdk=35
+    versionName=0.4.3
+== start
+Status: ok
+TotalTime: 5648
+on screen: 
+on screen: 
+press at 505,518
+on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Turn right|Surprise me|Role|Body|Clothes|Name|Knight|Mage|Rogue
+press at 1971,981
+press at 1971,981
+press at 1971,981
+press at 1971,981
+on screen: Everwyn|Everwyn game view|Saved|Kingdoms fell. Ancient things opened their eyes. And one of the pieces fell for thirty years.|Skip
+press at 2223,74
+on screen: Everwyn|Everwyn game view|Brannoc|Rogue|100 / 100|Weapon Lv 1|Opportunist|Minimap, opens the map|Spring, 08:30|Good walking weather|Menu|Attack|Heavy|Dodge
+on screen: Everwyn|Everwyn game view|Drag on the left to move. The large button attacks. Press a skill, drag to aim, release to cast.|Saved|Paused|Resume|Settings|Controls|Quit to title|Eldergrove. Your progress saves itself.
+still running: 3117
