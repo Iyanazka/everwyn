@@ -3,8 +3,8 @@
 Game RPG pixel art gratis. Main langsung di browser atau pasang di HP Android.
 
 - **Unduh aplikasi:** [Everwyn.apk](https://github.com/Iyanazka/everwyn/releases/latest/download/Everwyn.apk)
-- **Main di browser:** [channeliyan.web.id](https://channeliyan.web.id/)
-- **Privasi:** [data apa yang dicatat](https://channeliyan.web.id/privasi/)
+- **Main di browser:** [channeliyan.web.id/everwyn](https://channeliyan.web.id/everwyn/)
+- **Privasi:** [data apa yang dicatat](https://channeliyan.web.id/everwyn/privasi/)
 
 Aplikasi cukup dipasang sekali. Saat ada versi baru, game menawarkan pembaruan sendiri dan progres tetap aman.
 
@@ -12,6 +12,7 @@ Aplikasi cukup dipasang sekali. Saat ada versi baru, game menawarkan pembaruan s
 
 - `app/`: aplikasi Android kecil yang menampilkan game
 - `game/`: game versi terbaru dan `update.json`, yang dibaca aplikasi untuk mengetahui ada pembaruan
+- `server.json`: alamat situs game. Kalau situs pindah, cukup ubah alamat di file ini
 - `.github/workflows/build.yml`: membuat `Everwyn.apk` dan rilis baru setiap kali isi repo berubah
 
 Pembuatan APK membutuhkan secret `SIGNING_KEY` di repo ini.
