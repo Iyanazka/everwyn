@@ -8,22 +8,18 @@ exit 0
 == start
 failed to clear the 'main' log
 Status: ok
-TotalTime: 893
-still running: 4335
-12-16 05:28:08.547  4335  4335 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token ?", source: https://appassets.androidplatform.net/assets/index-B7oG5DCR.js (1)
-12-16 05:28:57.972  4953  4953 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-16 05:28:58.003  4953  4953 D AndroidRuntime: Shutting down VM
-12-16 05:29:03.220  4969  4969 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-16 05:29:03.250  4969  4969 D AndroidRuntime: Shutting down VM
-== update from 0.4.2
-Success
-Performing Streamed Install
-Success
-Status: ok
-no button: Update|Perbarui
-12-16 05:28:08.547  4335  4335 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token ?", source: https://appassets.androidplatform.net/assets/index-B7oG5DCR.js (1)
-12-16 05:29:07.980  5172  5172 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token ?", source: https://appassets.androidplatform.net/assets/index-PoyraInA.js (1)
-== install the new app over the old one
-Performing Streamed Install
-Success
-    versionName=0.4.3
+TotalTime: 988
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+no button: New Game
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+no button: Next
+no button: Next
+no button: Next
+no button: Begin|Start|Enter|Wake
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+no button: Skip
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+still running: 4245
+12-16 05:33:36.255  4245  4245 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token ?", source: https://appassets.androidplatform.net/assets/index-B7oG5DCR.js (1)
