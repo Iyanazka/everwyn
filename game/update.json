@@ -1,12 +1,12 @@
 {
-  "version": "0.4.1",
-  "build": 401,
+  "version": "0.4.2",
+  "build": 402,
   "shell": 1,
-  "file": "everwyn-0.4.1.zip",
-  "size": 13967473,
-  "sha256": "df087fe2ff2d1be250731b093af1c23f00e948717c1ffa7f27231e9c89148daa",
+  "file": "everwyn-0.4.2.zip",
+  "size": 13967744,
+  "sha256": "beb442de4b0d4eca4a61d0e2119b59fa437200b243de83ecddde72db10a7249d",
   "notes": {
-    "id": "Statistik pemain kini mengikuti alamat situs yang baru, dan pembaruan dari dalam aplikasi mulai dipakai.",
-    "en": "Play statistics now follow the website to its new address, and updates from inside the app are in use."
+    "id": "Tulisan dan menu lebih kecil dan rapi di HP, dan tampilan menyesuaikan semua ukuran layar.",
+    "en": "Text and menus are smaller and tidier on phones, and the interface fits every screen size."
   }
 }
