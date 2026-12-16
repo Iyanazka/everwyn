@@ -1,0 +1,32 @@
+Android 8.0.0, API 26, screen Physical size: 1080x2340, WebView: Current WebView Update Service state
+failed to clear the 'main' log
+== install
+Performing Streamed Install
+Success
+exit 0
+    versionCode=402 minSdk=24 targetSdk=35
+    versionName=0.4.2
+== start
+Starting: Intent { cmp=id.web.channeliyan.everwyn/.MainActivity }
+Status: ok
+Activity: id.web.channeliyan.everwyn/.MainActivity
+ThisTime: 820
+TotalTime: 820
+WaitTime: 828
+Complete
+== running
+4215
+== messages
+12-16 05:21:36.613  2172  3583 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+12-16 05:21:38.681  2172  2396 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+12-16 05:21:38.728  2564  2707 W ErrorProcessor: onFatalError, processing error from engine(4)
+12-16 05:21:41.184  1620  1665 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/vmdl2021352689.tmp/base.apk pkg=id.web.channeliyan.everwyn isa=x86_64 dexoptFlags=boot_complete,public target-filter=quicken oatDir=/data/app/vmdl2021352689.tmp/oat sharedLibraries=null
+12-16 05:21:42.637  4215  4237 W cr_CrashFileManager: /data/user/0/id.web.channeliyan.everwyn/cache/WebView/Crash Reports does not exist or is not a directory
+12-16 05:21:42.698  4215  4215 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token ?", source: https://appassets.androidplatform.net/assets/index-PoyraInA.js (1)
+12-16 05:21:48.929  2172  4433 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+12-16 05:21:49.263  2172  4435 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+12-16 05:21:55.044  2172  4473 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+12-16 05:21:55.410  2172  4521 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+12-16 05:22:32.325  4658  4658 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-16 05:22:32.351  4658  4658 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-16 05:22:32.353  4658  4658 D AndroidRuntime: Shutting down VM
