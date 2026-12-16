@@ -7,22 +7,23 @@ exit 0
     versionName=0.4.3
 == start
 Status: ok
-TotalTime: 4109
-still running: 2628
-12-16 05:28:33.126  2628  2628 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
-12-16 05:28:44.877  2628  2628 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php?id=b59980cd5751a3215bf168b6&ver=0.4.3&from=app&dev=phone&os=Android&lang=en-US&tz=UTC' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
+TotalTime: 3438
+on screen: 
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|New Game|Settings|Controls|Shares anonymous play statistics. Turn it off in Settings.
+press at 505,518
+on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Turn right|Surprise me|Role|Body|Clothes|Name|Knight|Mage|Rogue
+press at 1971,981
+press at 1971,981
+press at 1971,981
+press at 1971,981
+on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Turn right|Surprise me|Role|Body|Clothes|Name|What should people call you?|Edric|Suggest a name
+press at 2223,74
+on screen: Everwyn|Everwyn game view|Edric|Ranger|100 / 100|Weapon Lv 1|Focus|Minimap, opens the map|Spring, 08:30|Good walking weather|Menu|Attack|Heavy|Dodge
+on screen: Everwyn|Everwyn game view|Drag on the left to move. The large button attacks. Press a skill, drag to aim, release to cast.|Saved|Paused|Resume|Settings|Controls|Quit to title|Eldergrove. Your progress saves itself.
+still running: 2276
 == update from 0.4.2
 Success
 Performing Streamed Install
 Success
 Status: ok
-12-16 05:28:33.126  2628  2628 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
-12-16 05:28:44.877  2628  2628 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php?id=b59980cd5751a3215bf168b6&ver=0.4.3&from=app&dev=phone&os=Android&lang=en-US&tz=UTC' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
-12-16 05:29:35.830  4113  4113 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
-12-16 05:29:47.077  4113  4113 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php?id=38b11b7435e5ba01db914bb0&ver=0.4.2&from=app&dev=phone&os=Android&lang=en-US&tz=UTC' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
-12-16 05:30:34.886  4113  4113 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
-12-16 05:30:40.736  4113  4113 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php?id=38b11b7435e5ba01db914bb0&ver=0.4.3&from=app&dev=phone&os=Android&lang=en-US&tz=UTC' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
-== install the new app over the old one
-Performing Streamed Install
-Success
-    versionName=0.4.3
+press at 1815,720
