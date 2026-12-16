@@ -7,26 +7,18 @@ exit 0
     versionName=0.4.3
 == start
 Status: ok
-TotalTime: 2165
-still running: 3048
-12-16 05:28:39.676  3048  3048 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token '='", source: https://appassets.androidplatform.net/assets/index-B7oG5DCR.js (1)
-12-16 05:29:24.510  5901  5901 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-16 05:29:24.514  5901  5901 I AndroidRuntime: Using default boot image
-12-16 05:29:24.514  5901  5901 I AndroidRuntime: Leaving lock profiling enabled
-12-16 05:29:24.592  5901  5901 D AndroidRuntime: Shutting down VM
-12-16 05:29:30.227  5918  5918 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-16 05:29:30.229  5918  5918 I AndroidRuntime: Using default boot image
-12-16 05:29:30.229  5918  5918 I AndroidRuntime: Leaving lock profiling enabled
-12-16 05:29:30.277  5918  5918 D AndroidRuntime: Shutting down VM
-== update from 0.4.2
-Success
-Performing Streamed Install
-Success
-Status: ok
-no button: Update|Perbarui
-12-16 05:28:39.676  3048  3048 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token '='", source: https://appassets.androidplatform.net/assets/index-B7oG5DCR.js (1)
-12-16 05:29:36.646  6217  6217 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token '='", source: https://appassets.androidplatform.net/assets/index-PoyraInA.js (1)
-== install the new app over the old one
-Performing Streamed Install
-Success
-    versionName=0.4.3
+TotalTime: 1913
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+no button: New Game
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+no button: Next
+no button: Next
+no button: Next
+no button: Begin|Start|Enter|Wake
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+no button: Skip
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+still running: 2917
+12-16 05:34:27.487  2917  2917 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token '='", source: https://appassets.androidplatform.net/assets/index-B7oG5DCR.js (1)
