@@ -25,6 +25,7 @@ android {
             def at = secret.indexOf(':'), key = layout.buildDirectory.file('key.p12').get().asFile
             key.parentFile.mkdirs(); key.bytes = secret.substring(at + 1).replaceAll('\\s', '').decodeBase64()
             storeFile key; storeType 'PKCS12'; storePassword secret.substring(0, at); keyAlias 'everwyn'; keyPassword secret.substring(0, at)
+            enableV1Signing true; enableV2Signing true; enableV3Signing true // some phones' installers still look for the oldest kind
         }
     }
     buildTypes { release { minifyEnabled false; if (secret) signingConfig signingConfigs.release } }

@@ -12,6 +12,8 @@
     <string name="shell_title">A new app version is needed</string>
     <string name="shell_text">This update needs the newest Everwyn app. Install it over this one. Your progress stays as it is.</string>
     <string name="open_page">Open download page</string>
+    <string name="webview_title">Android System WebView is too old</string>
+    <string name="close">Close</string>
     <string name="webview_old">Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.</string>
     <style name="Game" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/ink</item>

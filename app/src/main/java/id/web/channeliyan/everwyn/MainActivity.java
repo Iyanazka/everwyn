@@ -4,6 +4,7 @@ import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
+import android.content.pm.PackageInfo;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
@@ -46,8 +47,21 @@ public class MainActivity extends Activity {
         try {
             openGame();
         } catch (RuntimeException e) { // no WebView on this device, or it is being updated right now
-            new AlertDialog.Builder(this).setMessage(R.string.webview_old).setPositiveButton(android.R.string.ok, (d, w) -> finish()).setCancelable(false).show();
+            askForWebView();
         }
+    }
+
+    private void askForWebView() {
+        if (isFinishing() || isDestroyed()) return;
+        String name = "com.google.android.webview";
+        if (Build.VERSION.SDK_INT >= 26) {
+            PackageInfo p = WebView.getCurrentWebViewPackage();
+            if (p != null && p.packageName.startsWith("com.")) name = p.packageName;
+        }
+        String id = name;
+        new AlertDialog.Builder(this).setTitle(R.string.webview_title).setMessage(R.string.webview_old).setCancelable(false)
+            .setPositiveButton(R.string.update_now, (d, w) -> { open("https://play.google.com/store/apps/details?id=" + id); finish(); })
+            .setNegativeButton(R.string.close, (d, w) -> finish()).show();
     }
 
     private void openGame() {
@@ -99,6 +113,10 @@ public class MainActivity extends Activity {
             files.confirm();
             runOnUiThread(MainActivity.this::checkForUpdate);
         }
+
+        /** The page found out that this WebView cannot run the game. */
+        @JavascriptInterface
+        public void old() { runOnUiThread(MainActivity.this::askForWebView); }
 
         @JavascriptInterface
         public String shell() { return String.valueOf(BuildConfig.SHELL); }
