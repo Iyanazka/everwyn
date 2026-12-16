@@ -1,78 +1,28 @@
-Android 15, API 35, screen Physical size: 1080x2340, WebView: Current WebView Update Service state
+Android 15, API 35,   Current WebView package (name, version): (com.google.android.webview, 124.0.6367.219)
 == install
 Performing Streamed Install
 Success
 exit 0
-    versionCode=402 minSdk=24 targetSdk=35
-    versionName=0.4.2
+    versionCode=403 minSdk=24 targetSdk=35
+    versionName=0.4.3
 == start
-Starting: Intent { cmp=id.web.channeliyan.everwyn/.MainActivity }
 Status: ok
-LaunchState: COLD
-Activity: id.web.channeliyan.everwyn/.MainActivity
-TotalTime: 2129
-WaitTime: 2134
-Complete
-== running
-2110
-== messages
-12-16 05:22:12.748   556  1009 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:12.758   556  1015 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:12.763   556  1009 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:12.771   556  1009 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:12.779   556  1009 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:12.783   556  1015 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:12.786   556  1707 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:12.787   556  1707 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:12.796   556  1707 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:12.811   556  1015 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:12.820   556  1009 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:12.834   556  1016 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:13.827   556  1015 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:14.276   556  1950 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:14.309   556  1970 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:14.314   556  1970 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:14.324   556  1950 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:17.660   556  1951 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:18.047   556  1950 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:18.552   556  1945 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:20.282   556   574 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:21.803   556   645 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:21.993   556   574 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:22.657   556  1707 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:22.826   556  1971 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:25.158   556  1009 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:25.490   556   575 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:25.772   556   645 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:25.897   556  1009 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:26.990   556  1971 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:27.494   556   639 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:28.364   556  1942 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:30.940   556   645 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:30.948   556  1948 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:31.116   556  1016 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:32.734   556  1951 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:33.889   556  1940 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:34.583   556  1971 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:34.606   556  1943 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:34.614   556  1943 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:37.835   556  1943 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:37.857   556  1940 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:37.969   556  1947 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:38.130   556  1016 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:38.167   556  1970 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:38.223   556  1016 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:40.773  1388  3266 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
-12-16 05:22:43.007   556  1676 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:44.565   556  1676 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:45.672   556  1950 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:45.833   556   815 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:45.847   556   997 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:45.877   556  1642 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:45.909   556   645 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:45.930   556  1676 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:45.994   556   997 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:47.063   556  1009 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:48.098   556  1009 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:48.896   556  1016 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-16 05:22:50.588   556  1838 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+TotalTime: 4109
+still running: 2628
+12-16 05:28:33.126  2628  2628 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
+12-16 05:28:44.877  2628  2628 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php?id=b59980cd5751a3215bf168b6&ver=0.4.3&from=app&dev=phone&os=Android&lang=en-US&tz=UTC' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
+== update from 0.4.2
+Success
+Performing Streamed Install
+Success
+Status: ok
+12-16 05:28:33.126  2628  2628 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
+12-16 05:28:44.877  2628  2628 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php?id=b59980cd5751a3215bf168b6&ver=0.4.3&from=app&dev=phone&os=Android&lang=en-US&tz=UTC' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
+12-16 05:29:35.830  4113  4113 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
+12-16 05:29:47.077  4113  4113 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php?id=38b11b7435e5ba01db914bb0&ver=0.4.2&from=app&dev=phone&os=Android&lang=en-US&tz=UTC' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
+12-16 05:30:34.886  4113  4113 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
+12-16 05:30:40.736  4113  4113 I chromium: [INFO:CONSOLE(0)] "Access to fetch at 'https://channeliyan.web.id/everwyn/api/play.php?id=38b11b7435e5ba01db914bb0&ver=0.4.3&from=app&dev=phone&os=Android&lang=en-US&tz=UTC' from origin 'https://appassets.androidplatform.net' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.", source: https://appassets.androidplatform.net/index.html (0)
+== install the new app over the old one
+Performing Streamed Install
+Success
+    versionName=0.4.3
