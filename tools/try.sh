@@ -17,11 +17,13 @@ adb shell dumpsys package $P | grep -E "versionName|versionCode|VIBRATE: granted
 echo "== start"; adb logcat -c; adb shell am start -W -n $P/.MainActivity --ez test true | grep -E "Status|TotalTime"
 title; shot 1-menu
 press "New Journey|New Game"; sleep 12; dump | grep -q '"Next' || { echo "once more"; press "New Journey|New Game"; sleep 12; }; words; shot 2-hero
-for n in $(seq 14); do dump | grep -q "android.widget.EditText" && break; tap "Next"; sleep 5; done; words 24
-echo "== keyboard"; field; sleep 8; echo "keyboard shown: $(adb shell dumpsys input_method | grep -oE 'mInputShown=(true|false)' | head -1)"; field >/dev/null; sleep 3; adb shell input text "Wren"; sleep 3; shot 3-keyboard; adb shell input keyevent BACK; sleep 4; shot 3-after; dump | grep -oE 'text="[^"]*Wren[^"]*"' | head -1
-press "Begin|Start|Enter|Wake"; sleep 25; words; shot 4-story
-for n in 1 2 3 4; do tap "Skip" && sleep 9; done; words; shot 5-play
-echo "== photo"; adb shell input keyevent 53; sleep 5; words 20; shot 6-photo; press "Take photo"; sleep 6; press "Save picture"; sleep 8; words 20; shot 6-saved; adb shell ls -l /sdcard/Pictures/Everwyn 2>&1 | tail -3
+# The page moves all the time, so the list of buttons often comes back empty. The screen of this phone is always the same size, so the places are known.
+at 1977 94 1977 94; sleep 6; shot 3-name
+echo "== keyboard"; at 1660 275 1660 275; sleep 9; echo "keyboard shown: $(adb shell dumpsys input_method | grep -oE 'mInputShown=(true|false)' | head -1)"; for n in $(seq 16); do adb shell input keyevent 67; done; adb shell input text "Wren"; sleep 4; shot 3-keyboard; adb shell input keyevent BACK; sleep 5; shot 3-after
+at 1972 982 1972 982; sleep 30; shot 4-story
+for n in 1 2 3 4 5 6; do at 2224 74 2224 74; sleep 9; done; sleep 40; shot 5-play
+echo "== photo"; adb shell input keyevent 53; sleep 6; shot 6-photo; adb shell input keyevent 66; sleep 8; shot 6-taken; at 599 945 599 945; sleep 10; shot 6-saved; adb shell ls -l /sdcard/Pictures/Everwyn 2>&1 | tail -3
+adb shell dumpsys vibrator_manager 2>/dev/null | grep -m3 everwyn
 errors
 echo "== the page engine dies"; adb root >/dev/null 2>&1; sleep 5; adb wait-for-device; a=$(adb shell pidof $P); r=$(adb shell ps -A | grep -E "sandboxed_process" | awk '{print $2}' | xargs); echo "app $a, engine ${r:-none}"; [ -n "$r" ] && adb shell kill -9 $r; title 45; echo "app after: $(adb shell pidof $P)"; shot 7-engine
 adb shell input keyevent BACK; sleep 6; echo "after back: $(adb shell pidof $P)"
