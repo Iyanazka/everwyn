@@ -3,21 +3,21 @@ Android 15, API 35,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=3103 minSdk=24 targetSdk=36
-    versionName=0.31.3
+    versionCode=3200 minSdk=24 targetSdk=36
+    versionName=0.32.0
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 4295
+TotalTime: 6177
 on screen: 
 no button: New Journey|New Game
 once more
-press at 735,495
-on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
+no button: New Journey|New Game
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin|ok
 press at 1977,94
 == keyboard
 press at 1660,275
-keyboard shown: mInputShown=true
+keyboard shown: mInputShown=false
 press at 1972,982
 press at 2166,74
 press at 2166,74
@@ -27,21 +27,17 @@ device
 == photo
 press at 1940,94
 press at 1796,457
-press at 1553,427
+press at 1568,482
 press at 1362,921
 press at 599,945
-total 164
--rwxrwx--- 1 u0_a186 media_rw 161695 2026-12-23 10:14 everwyn-2026-12-23-10-13-59.png
-      12-23 10:12:26.762 |   effect |             finished | duration:    57ms | start: 10:12:26.765 | end: 10:12:26.819 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10209, deviceId=0) | reason: null | played: Step=45ms(amplitude=1.00) | original: Step=45ms(amplitude=-1.00)
-      12-23 10:12:41.453 |   effect |             finished | duration:    58ms | start: 10:12:41.455 | end: 10:12:41.510 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10209, deviceId=0) | reason: null | played: Step=45ms(amplitude=1.00) | original: Step=45ms(amplitude=-1.00)
-      12-23 10:12:51.122 |   effect |             finished | duration:    58ms | start: 10:12:51.125 | end: 10:12:51.180 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10209, deviceId=0) | reason: null | played: Step=45ms(amplitude=1.00) | original: Step=45ms(amplitude=-1.00)
+ls: /sdcard/Pictures/Everwyn: No such file or directory
 == the page engine dies
-app 2358, engine 2447 3107
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin|ok
-app after: 2358
-after back: 2358
-      2 everwyn line: 0 
-      2 everwyn line: 200 ok
+app 2907, engine 3011 3279 3513
+on screen: At a glance|Wed, Dec 23|Wed, Dec 23|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages|Chrome|Chrome|Gmail|Predicted app: Gmail|Google search|Google app|Voice search|Google Lens
+app after: 2907
+after back: 2907
+      1 everwyn line: 0 
+      1 everwyn line: 200 ok
 == update by itself
 Success
 Performing Streamed Install
@@ -52,4 +48,4 @@ on screen:
 try 1: everwyn version 0.29.0
 Status: ok
 on screen: 
-try 2: everwyn version 0.31.3
+try 2: everwyn version 0.32.0
