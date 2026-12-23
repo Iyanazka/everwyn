@@ -3,21 +3,21 @@ Android 15, API 35,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=3500 minSdk=24 targetSdk=36
-    versionName=0.35.0
+    versionCode=3501 minSdk=24 targetSdk=36
+    versionName=0.35.1
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 3675
+TotalTime: 2636
 on screen: 
-press at 735,495
-once more
 no button: New Journey|New Game
+once more
+press at 619,495
 on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
 press at 1977,94
 == keyboard
 press at 1660,275
-keyboard shown: mInputShown=false
+keyboard shown: mInputShown=true
 press at 1972,982
 press at 2166,74
 press at 2166,74
@@ -32,11 +32,11 @@ press at 1362,921
 press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
 == the page engine dies
-app 2866, engine 2972 3598 4033
+app 2172, engine 2288 3319
 on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin|ok
-app after: 2866
-after back: 2866
-      2 everwyn line: 0 
+app after: 2172
+after back: 2172
+      1 everwyn line: 0 
       3 everwyn line: 200 ok
 == update by itself
 Success
@@ -44,9 +44,8 @@ Performing Streamed Install
 Success
     versionName=0.29.0
 Status: ok
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin|ok
+on screen: 
 try 1: everwyn version 0.29.0
 Status: ok
-on screen: ok
-try 2: everwyn version 0.35.0
-12-23 15:54:56.565  6264  6276 E AndroidRuntime: FATAL EXCEPTION: UiAutomation
+on screen: 
+try 2: everwyn version 0.35.1
