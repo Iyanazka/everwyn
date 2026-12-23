@@ -1,14 +1,14 @@
 {
-  "version": "0.35.3",
-  "build": 3503,
+  "version": "0.36.0",
+  "build": 3600,
   "shell": 2,
   "important": 3400,
-  "manifest": "6df27b7ce08e2dcd3a796de5c2079d4307bf5c6cd06c57961ece9ed49dd257c9",
-  "file": "everwyn-0.35.3.zip",
-  "size": 36363223,
-  "sha256": "93fdb2c12067bdfed0de284a69779695424df9bf4a78c80e139b958b2feb2eff",
+  "manifest": "c6b35673ea128e6ae07a6d1cab7b4847ff216b0225cfa99a5475f5e0402acb22",
+  "file": "everwyn-0.36.0.zip",
+  "size": 36427430,
+  "sha256": "15d0781fd97d1ad8b77393ef0ea6929b4abc59c2c9378b25977aefb8a2bf32ff",
   "notes": {
-    "id": "Semua karakter digambar ulang dari awal: mata dan wajah baru, delapan arah, gerakan bertarung yang luwes, dan baju yang berbeda untuk setiap orang. Skill sekarang bercahaya halus. Lawan bicaramu punya 20 ekspresi, dan kamera mengikutimu dengan lembut.",
-    "en": "Every character is drawn anew: new eyes and faces, eight directions, freer moves in a fight, and different clothes for everyone. Skills now glow softly. People you talk to have 20 expressions, and the camera follows you gently."
+    "id": "Awal cerita baru tanpa boss, dengan tanda-tanda yang bisa kamu temukan sendiri. Misi dan jalan tidak lagi terbuka sebelum waktunya. Di lobi kamu bisa mengatur nama, tubuh, rambut, dan baju. Toko memperagakan senjata sesuai jenisnya, dan skin skill sekarang mewarnai semua skill. Diam sebentar, dan lihat apa yang dilakukan karaktermu.",
+    "en": "A new opening without a boss, with signs for you to find. Quests and roads no longer open too early. In the lobby you can set your name, body, hair and clothes. The shop shows each weapon the way it is used, and skill looks now colour every skill. Stand still for a moment and see what your hero does."
   }
 }
