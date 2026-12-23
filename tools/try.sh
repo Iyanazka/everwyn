@@ -8,16 +8,16 @@ press() { for n in 1 2 3 4 5 6; do tap "$1" && return 0; sleep 3; done; echo "no
 tap() { b=$(dump | grep -oiE "(text|content-desc)=\"($1)[^\"]*\"[^>]*bounds=\"[^\"]*\"" | head -1 | grep -oE 'bounds=.*' | grep -oE '[0-9]+' | xargs); at $b; }
 field() { b=$(dump | grep -oE 'class="android.widget.EditText"[^>]*bounds="[^"]*"' | head -1 | grep -oE 'bounds=.*' | grep -oE '[0-9]+' | xargs); echo "field at ${b:-nowhere}"; at $b; }
 at() { [ $# -lt 4 ] && return 1; x=$((($1 + $3) / 2)); y=$((($2 + $4) / 2)); echo "press at $x,$y"; adb shell input swipe $x $y $x $y 130; }
-errors() { adb logcat -d | grep -E "FATAL|AndroidRuntime|chromium.*CONSOLE" | grep -vE "CORS|googleads|Permissions-Policy|everwyn (line|version)" | tail -14; }
+errors() { adb logcat -d | grep -E "FATAL|E AndroidRuntime:|chromium.*CONSOLE" | grep -vE "CORS|googleads|Permissions-Policy|everwyn (line|version)" | tail -14; }
 title() { sleep "${1:-40}"; adb shell input swipe 1170 700 1170 700 130; sleep 12; words 24; }
-adb shell settings put secure immersive_mode_confirmations confirmed; adb shell settings put secure show_ime_with_hard_keyboard 1
+adb shell settings put secure immersive_mode_confirmations confirmed; adb shell settings put secure show_ime_with_hard_keyboard 1; adb shell settings put global hide_error_dialogs 1
 echo "Android $(adb shell getprop ro.build.version.release), API $1, $(adb shell dumpsys webviewupdate | grep -m1 'Current WebView package')"
 echo "== install"; adb install Everwyn.apk; echo "exit $?"
 adb shell dumpsys package $P | grep -E "versionName|versionCode|VIBRATE: granted" | head -4
 echo "== start"; adb logcat -c; adb shell am start -W -n $P/.MainActivity --ez test true | grep -E "Status|TotalTime"
 title; shot 1-menu
 press "New Journey|New Game"; sleep 12; dump | grep -q '"Next' || { echo "once more"; press "New Journey|New Game"; sleep 12; }; words; shot 2-hero
-for n in 1 2 3 4 5; do press "Next"; sleep 4; done
+for n in $(seq 14); do dump | grep -q "android.widget.EditText" && break; tap "Next"; sleep 5; done; words 24
 echo "== keyboard"; field; sleep 8; echo "keyboard shown: $(adb shell dumpsys input_method | grep -oE 'mInputShown=(true|false)' | head -1)"; field >/dev/null; sleep 3; adb shell input text "Wren"; sleep 3; shot 3-keyboard; adb shell input keyevent BACK; sleep 4; shot 3-after; dump | grep -oE 'text="[^"]*Wren[^"]*"' | head -1
 press "Begin|Start|Enter|Wake"; sleep 25; words; shot 4-story
 for n in 1 2 3 4; do tap "Skip" && sleep 9; done; words; shot 5-play
@@ -29,7 +29,7 @@ adb logcat -d | grep -E "FATAL" | tail -4; adb logcat -d | grep -o "everwyn line
 if [ "$2" = update ]; then
   # An older app fetches what changed by itself and shows it the next time it opens.
   echo "== update by itself"; adb uninstall $P; [ -s old.apk ] && adb install old.apk || echo "no older app to try"; adb shell dumpsys package $P | grep -m1 versionName
-  for n in 1 2 3 4; do adb logcat -c; adb shell am start -W -n $P/.MainActivity --ez test true | grep Status; sleep 110; words; v=$(adb logcat -d | grep -o "everwyn version [0-9.]*" | tail -1); echo "try $n: $v"; shot 8-self; [ -n "$v" ] && [ "$v" != "$(cat old.txt 2>/dev/null)" ] && break; adb shell am force-stop $P; sleep 3; done
+  for n in 1 2 3 4; do adb logcat -c; adb shell am start -W -n $P/.MainActivity --ez test true | grep Status; sleep 110; words; v=$(adb logcat -d | grep -o "everwyn version [0-9.]*" | tail -1); echo "try $n: $v"; shot 8-self; [ -n "$v" ] && [ "${v##* }" != "$(cat old.txt 2>/dev/null)" ] && break; adb shell am force-stop $P; sleep 3; done
   adb logcat -d | grep -E "FATAL" | tail -4
 fi
 if [ "$2" = play ] && [ -s play.apk ]; then
