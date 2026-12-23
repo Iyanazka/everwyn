@@ -27,6 +27,6 @@
 <body>
 <canvas id="game" aria-label="Everwyn game view"></canvas>
 <div id="ui"></div>
-<script data-boot>(function(){var n=0,w=[500,1200,2500,4000,7000,10000];function go(){var s=document.createElement('script');s.type='module';s.src='./assets/index-CmY0CTrd.js'+(n?'?try='+n:'');s.onerror=function(){s.remove();if(n<w.length)setTimeout(go,w[n++]);else{var b=document.createElement('button');b.textContent='Try again / Coba lagi';b.style.cssText='position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);padding:14px 24px;font-size:20px';b.onclick=function(){location.reload()};document.body.appendChild(b)}};document.body.appendChild(s)}go()})()</script>
+<script data-boot>(function(){var n=0,w=[500,1200,2500,4000,7000,10000];function go(){var s=document.createElement('script');s.type='module';s.src='./assets/index-Dj8CUK3I.js'+(n?'?try='+n:'');s.onerror=function(){s.remove();if(n<w.length)setTimeout(go,w[n++]);else{var b=document.createElement('button');b.textContent='Try again / Coba lagi';b.style.cssText='position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);padding:14px 24px;font-size:20px';b.onclick=function(){location.reload()};document.body.appendChild(b)}};document.body.appendChild(s)}go()})()</script>
 </body>
 </html>

@@ -1,12 +1,12 @@
 {
-  "version": "0.35.1",
-  "build": 3501,
+  "version": "0.35.2",
+  "build": 3502,
   "shell": 2,
   "important": 3400,
-  "manifest": "e621ca4b870974e536c6744712067da26ddc5132e5d91256d71304f12598d357",
-  "file": "everwyn-0.35.1.zip",
-  "size": 36362952,
-  "sha256": "2d2f4fa5aaf4dc67af203a4b505b49bf096fe5b147145504ce98437feb90a156",
+  "manifest": "5378f8ce3ea1ed014a444fd6303ebd5453bd2eec2e4413ad5e4e08902326908b",
+  "file": "everwyn-0.35.2.zip",
+  "size": 36363237,
+  "sha256": "058812ef57cc1d3509863afaff81e22ed5d75b19a070baf9f1e8599c17446e1d",
   "notes": {
     "id": "Semua karakter digambar ulang dari awal: mata dan wajah baru, delapan arah, gerakan bertarung yang luwes, dan baju yang berbeda untuk setiap orang. Skill sekarang bercahaya halus. Lawan bicaramu punya 20 ekspresi, dan kamera mengikutimu dengan lembut.",
     "en": "Every character is drawn anew: new eyes and faces, eight directions, freer moves in a fight, and different clothes for everyone. Skills now glow softly. People you talk to have 20 expressions, and the camera follows you gently."
