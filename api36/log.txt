@@ -3,37 +3,80 @@ Android 16, API 36,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=3000 minSdk=24 targetSdk=36
-    versionName=0.30.0
+    versionCode=3101 minSdk=24 targetSdk=36
+    versionName=0.31.1
+      android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 3663
+TotalTime: 2794
 on screen: 
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Update
-no button: New Game
+press at 735,495
 once more
-no button: New Game
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Update
-no button: Next
-no button: Next
-no button: Next
-no button: Next
+press at 735,495
+on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
+press at 1971,981
+press at 1971,981
+press at 1971,981
+press at 1971,981
+press at 1971,981
+== keyboard
+field at nowhere
+keyboard shown: mInputShown=false
 no button: Begin|Start|Enter|Wake
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Update
-no button: Skip
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Update
-on screen: At a glance|Wed, Dec 23|Wed, Dec 23|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages
-still running: 2565
-12-23 06:19:36.530  2565  2565 I chromium: [INFO:CONSOLE(1120)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.html (1120)
-12-23 06:19:44.776  2565  2565 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'payment'.", source:  (0)
-12-23 06:19:48.110  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn version 0.30.0", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
-12-23 06:19:50.382  1559  1559 I chromium: [INFO:CONSOLE(1116)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02 (1116)
-12-23 06:20:17.444  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn line: 0 ", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
-12-23 06:21:31.253  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
-12-23 06:23:15.842  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
-12-23 06:24:57.327  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
-12-23 06:26:40.807  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
-12-23 06:28:21.648  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
-12-23 06:29:05.671  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
+on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
+on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
+== photo
+on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name|Hair|Short|Short|Pixie|Pixie|Undercut
+no button: Take photo
+no button: Save picture
+on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name|Hair|Short|Short|Pixie|Pixie|Undercut
+ls: /sdcard/Pictures/Everwyn: No such file or directory
+12-23 08:31:05.018  6197  6197 I AndroidRuntime: Using default boot image
+12-23 08:31:05.018  6197  6197 I AndroidRuntime: Leaving lock profiling enabled
+12-23 08:31:05.142  6197  6197 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 08:31:06.171  6197  6197 D AndroidRuntime: Shutting down VM
+12-23 08:31:10.179  6214  6214 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 08:31:10.184  6214  6214 I AndroidRuntime: Using default boot image
+12-23 08:31:10.184  6214  6214 I AndroidRuntime: Leaving lock profiling enabled
+12-23 08:31:10.341  6214  6214 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 08:31:11.378  6214  6214 D AndroidRuntime: Shutting down VM
+12-23 08:31:23.385  6234  6234 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 08:31:23.389  6234  6234 I AndroidRuntime: Using default boot image
+12-23 08:31:23.389  6234  6234 I AndroidRuntime: Leaving lock profiling enabled
+12-23 08:31:23.487  6234  6234 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 08:31:24.511  6234  6234 D AndroidRuntime: Shutting down VM
+== the page engine dies
+app 2686, engine 2763 3293
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Sign in to save online|Language|EN|ID|ES|ok
+app after: 2686
+after back: 2686
       1 everwyn line: 0 
-      6 everwyn line: 200 ok
+      3 everwyn line: 200 ok
+== the version for Google Play
+Success
+Performing Streamed Install
+Success
+    versionName=0.31.1
+      android.permission.VIBRATE: granted=true
+Status: ok
+TotalTime: 1473
+on screen: 
+press at 470,728
+on screen: Everwyn|Everwyn game view|Settings|Screen|Controls|Graphics|Sound|Other|Language|Automatic|Text language. The voices speak English.|Text size|Text size|100%|Size of the interface|Size of the interface|100%|How solid the game display is|How solid the game display is|100%|Minimal display|Minimal display|Only health, skills and the button to talk. Quests, map and gold are hidden while you play.|Fewer effects|Fewer effects|Fewer particles, and no flashes over the screen.|Colour help|Off|Back|ok
+press at 470,611
+on screen: Everwyn|Everwyn game view|The Veil Atelier|Close the shop|Collections|Outfits &amp; hair|Weapons|Skills &amp; healing|Daily lantern|Free gift|Wardrobe|Sign in to an Everwyn account to buy, roll and keep cosmetics. They stay with the account, also after a new game.|Sign in|Emberforged Legendary · Oathwarden Rp 39.000|Astral Archmage Legendary · Emberscribe Rp 37.000|Moth Shadow Legendary · Veilstep Rp 33.000|Verdant Warden Legendary · Windreader Rp 31.000|Dawnbringer Legendary · Dawnkeeper Rp 38.000|Inkbound King Legendary · Gravesinger Rp 36.000|Tidebreaker Legendary · Tidelancer Rp 32.000|Petal Veil Legendary · Ringdancer Rp 30.000|Founder’s Bundle Legendary Rp 59.000|Turn left|Turn right|Day or night|Compare with what you wear|Show all|Stand|Run|Attack
+still running: 6595
+12-23 08:33:59.228  6881  6881 I AndroidRuntime: Using default boot image
+12-23 08:33:59.228  6881  6881 I AndroidRuntime: Leaving lock profiling enabled
+12-23 08:33:59.363  6881  6881 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 08:34:01.720  6881  6881 D AndroidRuntime: Shutting down VM
+12-23 08:34:06.685  6905  6905 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-23 08:34:06.693  6905  6905 I AndroidRuntime: Using default boot image
+12-23 08:34:06.693  6905  6905 I AndroidRuntime: Leaving lock profiling enabled
+12-23 08:34:06.811  6905  6905 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 08:34:08.089  6905  6905 D AndroidRuntime: Shutting down VM
+12-23 08:34:17.428  6928  6928 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-23 08:34:17.432  6928  6928 I AndroidRuntime: Using default boot image
+12-23 08:34:17.432  6928  6928 I AndroidRuntime: Leaving lock profiling enabled
+12-23 08:34:17.546  6928  6928 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 08:34:18.611  6928  6928 D AndroidRuntime: Shutting down VM
