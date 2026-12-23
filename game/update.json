@@ -1,14 +1,14 @@
 {
-  "version": "0.34.0",
-  "build": 3400,
+  "version": "0.35.0",
+  "build": 3500,
   "shell": 2,
   "important": 3400,
-  "manifest": "c4abfa0bb3cf7893fc75cd963ace205ee3ee28ace08dea4602f239aa1cc0c29b",
-  "file": "everwyn-0.34.0.zip",
-  "size": 63803263,
-  "sha256": "84defa3d745fcbe12d6a34e98632d72e51e832e1650bfe66bb1b955ec89ca102",
+  "manifest": "7b0ba06540b548faefdd64f6f93f342e26b42bfea3c89b515b3f29f8d5fd277d",
+  "file": "everwyn-0.35.0.zip",
+  "size": 36362659,
+  "sha256": "9244f843840e021fe98d439fb46f09fd0bd5e06ee8eb726854c406e5160754d1",
   "notes": {
-    "id": "Akunmu lebih aman. Masuk dengan email dan kata sandi di perangkat baru sekarang butuh kode dari email atau Telegram. Di menu Perangkat kamu bisa memilih perangkat mana yang dikeluarkan atau diblokir, satu atau beberapa sekaligus. Pastikan emailmu di halaman Akun supaya perlindungan ini berjalan.",
-    "en": "Your account is safer. Signing in with email and password on a new device now needs a code from your email or Telegram. Under Devices you can choose which devices to sign out or block, one or several at once. Confirm your email on the account page to switch this protection on."
+    "id": "Semua karakter digambar ulang dari awal: mata dan wajah baru, delapan arah, gerakan bertarung yang luwes, dan baju yang berbeda untuk setiap orang. Skill sekarang bercahaya halus. Lawan bicaramu punya 20 ekspresi, dan kamera mengikutimu dengan lembut.",
+    "en": "Every character is drawn anew: new eyes and faces, eight directions, freer moves in a fight, and different clothes for everyone. Skills now glow softly. People you talk to have 20 expressions, and the camera follows you gently."
   }
 }
