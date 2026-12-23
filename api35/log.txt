@@ -8,51 +8,26 @@ exit 0
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 1482
+TotalTime: 3895
 on screen: 
-press at 735,495
-once more
 press at 735,495
 on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
-press at 1971,981
-press at 1971,981
-press at 1971,981
-press at 1971,981
-press at 1971,981
-on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name|What should people call you?|Edric|Suggest a name|Tidelancer, Keelscale|Learned to fight from something that always comes back.|Gravane. First weapon: tide spear. First skill: Wavecut.|Back|Begin the story|ok
+press at 1977,94
 == keyboard
-field at 1050 222 2268 327
-press at 1659,274
+press at 1660,275
 keyboard shown: mInputShown=true
-text="EdricWren"
-press at 1971,981
-on screen: Everwyn|Everwyn game view|Saved|Before you fell, you stood somewhere. You will not remember it.|Skip|Skip the vision|ok
-press at 2223,74
-press at 2166,71
-press at 2166,71
-press at 2223,74
-on screen: Everwyn|Everwyn game view|EdricWren|Tidelancer|100 / 100|Fury: full, hold the heavy attack for a Veilbreak|Weapon Lv 1|High Water|Minimap, opens the map|Spring, 08:30|Good walking weather|Menu|Attack|Heavy
-== photo
-on screen: Everwyn|Everwyn game view|EdricWren|Tidelancer|100 / 100|Fury: full, hold the heavy attack for a Veilbreak|Weapon Lv 1|High Water|Minimap, opens the map|Spring, 08:40|Good walking weather|Find the village|30 steps|Menu|Attack|Heavy|Dash|Block|Skill 1|Heal
-no button: Take photo
-no button: Save picture
-on screen: Everwyn|Everwyn game view|EdricWren|Tidelancer|100 / 100|Fury: full, hold the heavy attack for a Veilbreak|Weapon Lv 1|High Water|Minimap, opens the map|Spring, 11:50|Good walking weather|Find the village|30 steps|Menu|Attack|Heavy|Dash|Block|Skill 1|Heal
-ls: /sdcard/Pictures/Everwyn: No such file or directory
-== the page engine dies
-app 2393, engine 2466 3038
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|Continue EdricWren, Tidelancer Chapter 1 · Eldergrove · 2 min|New Journey|Load a game|Book of Memories|The Veil Atelier|Play with friends|Settings|Credits|Controls|Support the developer|Help and support|Sign in to save online|Language|EN|ID|ES|ok
-app after: 2393
-after back: 2393
-      2 everwyn line: 0 
-      5 everwyn line: 200 ok
-== update by itself
-Success
-Performing Streamed Install
-Success
-    versionName=0.29.0
-Status: ok
-on screen: 
-try 1: everwyn version 0.29.0
-Status: ok
-on screen: 
-try 2: everwyn version 0.31.2
+press at 1972,982
+press at 2166,74
+error: closed
+press at 2166,74
+adb: device offline
+error: device 'emulator-5554' not found
+press at 2166,74
+adb: device 'emulator-5554' not found
+error: device 'emulator-5554' not found
+press at 2166,74
+adb: device 'emulator-5554' not found
+error: device 'emulator-5554' not found
+error: device 'emulator-5554' not found
+error: device 'emulator-5554' not found
+the emulator itself is gone
