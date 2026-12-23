@@ -1,14 +1,14 @@
 {
-  "version": "0.31.3",
-  "build": 3103,
+  "version": "0.32.0",
+  "build": 3200,
   "shell": 2,
-  "important": 3103,
-  "manifest": "16e4cb684e443a697f03e57989536874c478dba4f8037ef4903f9eb1c7e870da",
-  "file": "everwyn-0.31.3.zip",
-  "size": 63785565,
-  "sha256": "6891136da84123afe44c4d59831b61407365ce5366c3b4b72bc31dac745186c7",
+  "important": 3200,
+  "manifest": "078fe2682f1d88acde2e0589b775204d876bce639339e5e37ef56681d00a2581",
+  "file": "everwyn-0.32.0.zip",
+  "size": 63786105,
+  "sha256": "27850e8b34a6ce694118a5d60c267ca52b03a36fc664222d5c67b443fb08ef4d",
   "notes": {
-    "id": "Versi perbaikan. HP yang dipegang tegak kini menampilkan game sama persis seperti saat mendatar: pemandangan menu utama, toko desa, dan Atelier Veil tidak lagi gepeng atau terpotong. Di Atelier, tombol tidak lagi menutupi wajah karakter. Bar darah boss tidak lagi menutupi tombol Menu di HP. Tombol Acak saja di lemari pakaian tidak lagi membuat karaktermu hilang. Di aplikasi Android: foto bisa disimpan ke galeri, link room bisa dibagikan, getaran bekerja, papan ketik tidak menutupi kolom yang kamu isi, dan game dibuka lagi kalau HP kehabisan memori. Untuk bagian aplikasi itu, pasang aplikasi terbaru.",
-    "en": "A repair version. A phone held upright now shows the game exactly as it does sideways: the view behind the main menu, the village shops and the Veil Atelier are no longer squeezed or cut off. In the Atelier, the buttons no longer cover the face. The health bar of a boss no longer covers the Menu button on phones. Surprise me in the wardrobe no longer makes your character disappear. In the Android app: photos go to your gallery, a room link can be shared, vibration works, the keyboard leaves the field you write in free, and the game opens again when the phone runs out of memory. For the parts in the app, install the newest app."
+    "id": "Barang di Atelier Veil sekarang bisa punya gambar sendiri: sentuh tombol gambar untuk berganti antara gambar dan modelnya. Kode hadiah bisa berisi barang dengan jumlah pilihan, kostum toko, dan Serpihan Lentera. Isi kode dari toko langsung masuk ke lemari pakaianmu.",
+    "en": "Pieces in the Veil Atelier can now have a picture of their own: press the picture button to switch between the picture and the model. Redeem codes can hold any number of items, pieces from the shop and Lantern Shards. What a code gives you from the shop goes straight into your wardrobe."
   }
 }
