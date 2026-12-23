@@ -1,0 +1,62 @@
+name: Install and start the app on Android
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/test.yml', 'tools/try.sh']
+  workflow_run:
+    workflows: [Build Android app]
+    types: [completed]
+
+permissions:
+  contents: write
+
+jobs:
+  try:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { api: 26, target: google_apis }
+          - { api: 30, target: google_apis }
+          - { api: 33, target: google_apis }
+          - { api: 35, target: google_apis, more: update }
+          - { api: 36, target: google_apis }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Allow the fast emulator
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Download the app as a player does
+        run: curl -sSfL -o Everwyn.apk https://github.com/${{ github.repository }}/releases/latest/download/Everwyn.apk
+      - name: Fetch an older app for the update test
+        if: matrix.more == 'update'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download v0.25.0 -R ${{ github.repository }} -p Everwyn.apk -O old.apk || echo "no older app"
+      - uses: reactivecircus/android-emulator-runner@v2
+        continue-on-error: true
+        with:
+          api-level: ${{ matrix.api }}
+          target: ${{ matrix.target }}
+          arch: x86_64
+          profile: pixel_5
+          ram-size: 3072M
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          script: bash tools/try.sh ${{ matrix.api }} ${{ matrix.more }}
+      - name: Keep the result
+        run: |
+          mkdir -p out && git config user.name "github-actions" && git config user.email "actions@users.noreply.github.com"
+          cp -r out "$RUNNER_TEMP/out"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin test-results 2>/dev/null && git checkout -qf -B test-results origin/test-results || { git checkout -q --orphan test-results; git rm -rfq . ; }
+            rm -rf "api${{ matrix.api }}"; mkdir "api${{ matrix.api }}"; cp -r "$RUNNER_TEMP/out/." "api${{ matrix.api }}/"
+            git add "api${{ matrix.api }}" && git commit -qm "Android API ${{ matrix.api }}" || break
+            git push -q origin test-results && break || sleep $((RANDOM % 8 + 3))
+          done

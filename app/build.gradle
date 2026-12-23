@@ -1,0 +1,56 @@
+import groovy.json.JsonSlurper
+
+plugins { id 'com.android.application' }
+
+// The game itself is a folder of web files. This file says which version of it is packed into the app.
+def game = new JsonSlurper().parse(rootProject.file('game/update.json'))
+// "password:base64 of the key file", kept as the secret SIGNING_KEY on GitHub. Updates only install over apps signed with the same key.
+def secret = System.getenv('SIGNING_KEY')?.trim()
+
+android {
+    namespace 'id.web.channeliyan.everwyn'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'id.web.channeliyan.everwyn'
+        minSdk 24
+        targetSdk 36
+        versionCode game.build as int
+        versionName game.version
+        buildConfigField 'int', 'GAME_BUILD', "${game.build}"
+        buildConfigField 'int', 'SHELL', '6'
+        // AdMob: the real ids come from the repository variables ADMOB_APP and ADMOB_UNIT. Without them, Google's test ads play.
+        def admobApp = System.getenv('ADMOB_APP')?.trim() ?: 'ca-app-pub-3940256099942544~3347511713'
+        def admobUnit = System.getenv('ADMOB_UNIT')?.trim() ?: 'ca-app-pub-3940256099942544/5224354917'
+        manifestPlaceholders = [admobApp: admobApp]
+        buildConfigField 'String', 'ADMOB_UNIT', "\"${admobUnit}\""
+    }
+    // The same game for two shops. Both fetch new web files of the game by themselves; the app around them is only updated by its shop.
+    flavorDimensions 'store'
+    productFlavors {
+        github { dimension 'store'; buildConfigField 'String', 'STORE', '"github"' }
+        play { dimension 'store'; buildConfigField 'String', 'STORE', '"play"' }
+    }
+    buildFeatures { buildConfig true }
+    signingConfigs {
+        if (secret) release {
+            def at = secret.indexOf(':'), key = layout.buildDirectory.file('key.p12').get().asFile
+            key.parentFile.mkdirs(); key.bytes = secret.substring(at + 1).replaceAll('\\s', '').decodeBase64()
+            storeFile key; storeType 'PKCS12'; storePassword secret.substring(0, at); keyAlias 'everwyn'; keyPassword secret.substring(0, at)
+            enableV1Signing true; enableV2Signing true; enableV3Signing true // some phones' installers still look for the oldest kind
+        }
+    }
+    buildTypes { release { minifyEnabled false; if (secret) signingConfig signingConfigs.release } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    androidResources { noCompress 'mp3', 'bin', 'png', 'webp', 'woff2' }
+    lint { checkReleaseBuilds false }
+}
+
+dependencies {
+    implementation 'com.android.billingclient:billing:8.0.0'
+    implementation 'com.google.android.gms:play-services-ads:23.6.0'
+    implementation 'com.google.android.play:integrity:1.4.0'
+}
+
+// Unpacks the game into the app before it is built.
+def unpack = tasks.register('unpackGame', Sync) { from zipTree(rootProject.file("game/${game.file}")); into layout.projectDirectory.dir('src/main/assets/game') }
+tasks.named('preBuild') { dependsOn unpack }

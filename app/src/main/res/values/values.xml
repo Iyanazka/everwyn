@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="night">#221A36</color>
+    <color name="ink">#14121C</color>
+    <string name="app_name" translatable="false">Everwyn</string>
+    <string name="update_now">Update</string>
+    <string name="webview_title">Android System WebView is too old</string>
+    <string name="close">Close</string>
+    <string name="webview_old">Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.</string>
+    <style name="Game" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:colorBackground">@color/night</item>
+        <item name="android:colorAccent">#F0C75E</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

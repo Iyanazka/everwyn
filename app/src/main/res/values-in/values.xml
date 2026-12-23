@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="update_now">Perbarui</string>
+    <string name="webview_title">Android System WebView terlalu lama</string>
+    <string name="close">Tutup</string>
+    <string name="webview_old">Perbarui Android System WebView atau Chrome di Play Store, lalu buka Everwyn lagi.</string>
+</resources>
