@@ -3,21 +3,21 @@ Android 15, API 35,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=3501 minSdk=24 targetSdk=36
-    versionName=0.35.1
+    versionCode=3502 minSdk=24 targetSdk=36
+    versionName=0.35.2
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 3375
+TotalTime: 4690
 on screen: 
-press at 735,495
+no button: New Journey|New Game
 once more
 no button: New Journey|New Game
-on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin|ok
 press at 1977,94
 == keyboard
 press at 1660,275
-keyboard shown: mInputShown=true
+keyboard shown: mInputShown=false
 press at 1972,982
 press at 2166,74
 press at 2166,74
@@ -27,20 +27,29 @@ device
 == photo
 press at 1940,94
 press at 1796,457
-press at 1567,482
+press at 1568,482
 press at 1362,921
 press at 599,945
-total 164
--rwxrwx--- 1 u0_a187 media_rw 163371 2026-12-23 16:26 everwyn-2026-12-23-16-25-50.png
-      12-23 16:24:34.261 |   effect |             finished | duration:    95ms | start: 16:24:34.274 | end: 16:24:34.356 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10209, deviceId=0) | reason: null | played: Step=45ms(amplitude=1.00) | original: Step=45ms(amplitude=-1.00)
-      12-23 16:24:42.968 |   effect |             finished | duration:    56ms | start: 16:24:42.975 | end: 16:24:43.024 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10209, deviceId=0) | reason: null | played: Step=45ms(amplitude=1.00) | original: Step=45ms(amplitude=-1.00)
+ls: /sdcard/Pictures/Everwyn: No such file or directory
+everwyn tap: touchstart - 202 ms, resting
+everwyn tap: touchend - 202 ms, resting
+everwyn tap: click - 227 ms, resting
+everwyn tap: touchstart - 68 ms, resting
+everwyn tap: touchend - 97 ms, resting
+everwyn tap: click - 97 ms, resting
+12-23 16:23:40.494  2966  2966 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 202 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:23:40.495  2966  2966 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 202 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:23:41.313  2966  2966 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 227 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:23:46.333  2966  2966 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 68 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:23:46.353  2966  2966 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 97 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:23:46.356  2966  2966 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 97 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
 == the page engine dies
-app 2277, engine 2420 3005 3067
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|Continue Wre, Veilstep Chapter 1 · Eldergrove · 1 min|New Journey|Load a game|Book of Memories|The Veil Atelier|Play with friends|Settings|Credits|Controls|Support the developer|Help and support|Sign in to save online|Language|EN|ID|ES|ok
-app after: 2277
-after back: 2277
+app 2966, engine 3085 3237 3387
+on screen: At a glance|Wed, Dec 23|Wed, Dec 23|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages|Chrome|Chrome|Gmail|Predicted app: Gmail|Google search|Google app|Voice search|Google Lens
+app after: 2966
+after back: 2966
       1 everwyn line: 0 
-      4 everwyn line: 200 ok
+      1 everwyn line: 200 ok
 == update by itself
 Success
 Performing Streamed Install
