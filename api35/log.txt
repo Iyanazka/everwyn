@@ -1,0 +1,46 @@
+Android 15, API 35,   Current WebView package (name, version): (com.google.android.webview, 124.0.6367.219)
+== install
+Performing Streamed Install
+Success
+exit 0
+    versionCode=3100 minSdk=24 targetSdk=36
+    versionName=0.31.0
+== start
+Status: ok
+TotalTime: 2949
+on screen: 
+on screen: 
+no button: New Game
+once more
+no button: New Game
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Sign in to save online
+no button: Next
+no button: Next
+no button: Next
+no button: Next
+no button: Begin|Start|Enter|Wake
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Sign in to save online
+no button: Skip
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Sign in to save online
+on screen: At a glance|Wed, Dec 23|Wed, Dec 23|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages
+still running: 2206
+12-23 06:19:40.396  2206  2206 I chromium: [INFO:CONSOLE(1120)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.html (1120)
+12-23 06:19:45.927  2206  2206 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'payment'.", source:  (0)
+12-23 06:19:51.049  2206  2206 I chromium: [INFO:CONSOLE(1)] "everwyn version 0.31.0", source: https://appassets.androidplatform.net/assets/index-B0Mfo-R9.js (1)
+12-23 06:19:57.020  1633  1633 I chromium: [INFO:CONSOLE(1116)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02 (1116)
+- waiting for device -
+      1 everwyn line: 0 
+      4 everwyn line: 200 ok
+== update by itself from 0.25.0
+Success
+Performing Streamed Install
+Success
+Status: ok
+on screen: 
+try 1: 0.25.0
+Status: ok
+on screen: 
+try 2: 0.25.0
+Status: ok
+on screen: 
+try 3: everwyn version 0.31.0

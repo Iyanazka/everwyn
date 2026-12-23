@@ -1,0 +1,37 @@
+Android 8.0.0, API 26,   Current WebView package (name, version): (com.android.chrome, 69.0.3497.100)
+== install
+Performing Streamed Install
+Success
+exit 0
+    versionCode=3100 minSdk=24 targetSdk=36
+    versionName=0.31.0
+== start
+failed to clear the 'main' log
+Status: ok
+TotalTime: 973
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+no button: New Game
+once more
+no button: New Game
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+no button: Next
+no button: Next
+no button: Next
+no button: Next
+no button: Begin|Start|Enter|Wake
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+no button: Skip
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
+still running: 4589
+12-23 06:19:56.820  4589  4589 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token .", source: https://appassets.androidplatform.net/assets/index-B0Mfo-R9.js (1)
+12-23 06:19:56.821  4589  4589 I chromium: [INFO:CONSOLE(1120)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.html (1120)
+12-23 06:19:58.482  2169  2169 I chromium: [INFO:CONSOLE(1116)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02 (1116)
+12-23 06:19:59.358  4589  4589 I chromium: [INFO:CONSOLE(1120)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.html (1120)
+12-23 06:20:00.110  4589  4589 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
+12-23 06:20:00.110  4589  4589 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
+12-23 06:20:00.111  4589  4589 I chromium: [INFO:CONSOLE(613)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (613)
+12-23 06:20:00.114  4589  4589 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
+12-23 06:20:00.115  4589  4589 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
+12-23 06:20:00.115  4589  4589 I chromium: [INFO:CONSOLE(613)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (613)

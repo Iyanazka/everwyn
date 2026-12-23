@@ -1,0 +1,42 @@
+Android 13, API 33,   Current WebView package (name, version): (com.google.android.webview, 109.0.5414.123)
+== install
+Performing Streamed Install
+Success
+exit 0
+    versionCode=3100 minSdk=24 targetSdk=36
+    versionName=0.31.0
+== start
+Status: ok
+TotalTime: 4205
+on screen: 
+on screen: 
+no button: New Game
+once more
+no button: New Game
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Sign in to save online
+no button: Next
+no button: Next
+no button: Next
+no button: Next
+no button: Begin|Start|Enter|Wake
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Sign in to save online
+no button: Skip
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Sign in to save online
+on screen: Wed, Dec 23|Wed, Dec 23|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages|Chrome
+still running: 3469
+12-23 06:21:27.207  3469  3469 I chromium: [INFO:CONSOLE(1120)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.html (1120)
+12-23 06:21:34.344  3469  3469 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 06:21:34.346  3469  3469 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 06:21:34.347  3469  3469 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 06:21:34.392  3469  3469 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 06:21:34.393  3469  3469 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 06:21:34.393  3469  3469 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 06:22:21.793  3469  3469 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-B0Mfo-R9.js (1)
+12-23 06:23:54.205  3469  3469 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-B0Mfo-R9.js (1)
+12-23 06:25:14.337  3469  3469 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-B0Mfo-R9.js (1)
+12-23 06:26:34.390  3469  3469 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-B0Mfo-R9.js (1)
+12-23 06:27:56.088  3469  3469 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-B0Mfo-R9.js (1)
+12-23 06:29:15.395  3469  3469 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-B0Mfo-R9.js (1)
+12-23 06:30:09.847  3469  3469 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-B0Mfo-R9.js (1)
+      1 everwyn line: 0 
+      7 everwyn line: 200 ok

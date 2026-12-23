@@ -1,0 +1,39 @@
+Android 16, API 36,   Current WebView package (name, version): (com.google.android.webview, 133.0.6943.137)
+== install
+Performing Streamed Install
+Success
+exit 0
+    versionCode=3000 minSdk=24 targetSdk=36
+    versionName=0.30.0
+== start
+Status: ok
+TotalTime: 3663
+on screen: 
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Update
+no button: New Game
+once more
+no button: New Game
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Update
+no button: Next
+no button: Next
+no button: Next
+no button: Next
+no button: Begin|Start|Enter|Wake
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Update
+no button: Skip
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Update
+on screen: At a glance|Wed, Dec 23|Wed, Dec 23|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages
+still running: 2565
+12-23 06:19:36.530  2565  2565 I chromium: [INFO:CONSOLE(1120)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.html (1120)
+12-23 06:19:44.776  2565  2565 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'payment'.", source:  (0)
+12-23 06:19:48.110  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn version 0.30.0", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
+12-23 06:19:50.382  1559  1559 I chromium: [INFO:CONSOLE(1116)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02 (1116)
+12-23 06:20:17.444  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn line: 0 ", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
+12-23 06:21:31.253  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
+12-23 06:23:15.842  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
+12-23 06:24:57.327  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
+12-23 06:26:40.807  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
+12-23 06:28:21.648  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
+12-23 06:29:05.671  2565  2565 I chromium: [INFO:CONSOLE(1)] "everwyn line: 200 ok", source: https://appassets.androidplatform.net/assets/index-BJE44KVw.js (1)
+      1 everwyn line: 0 
+      6 everwyn line: 200 ok
