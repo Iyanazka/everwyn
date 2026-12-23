@@ -1,14 +1,14 @@
 {
-  "version": "0.33.0",
-  "build": 3300,
+  "version": "0.34.0",
+  "build": 3400,
   "shell": 2,
-  "important": 3300,
-  "manifest": "687d5d3026d013f91fae73fe1002a2179c375cd3fa317bead9ae5d05df6757b0",
-  "file": "everwyn-0.33.0.zip",
-  "size": 63802250,
-  "sha256": "fd403d799f56af82252c3043cdf62b7f5b0e8d7426c688171a2f7f971503cf8d",
+  "important": 3400,
+  "manifest": "c4abfa0bb3cf7893fc75cd963ace205ee3ee28ace08dea4602f239aa1cc0c29b",
+  "file": "everwyn-0.34.0.zip",
+  "size": 63803263,
+  "sha256": "84defa3d745fcbe12d6a34e98632d72e51e832e1650bfe66bb1b955ec89ca102",
   "notes": {
-    "id": "Buku Mantra baru berisi 60 mantra untuk semua calling: 16 serangan, 6 pertahanan, 6 mobilitas, 8 penyembuhan dan bantuan, 6 pemanggilan, 6 pamungkas, dan 12 rahasia dan legendaris. Buka menu Skill, lalu Buku Mantra. Sebagian besar bisa disalin dengan emas dan serpihan. Mantra pamungkas terbuka setelah penjaga besar dikalahkan, dan yang legendaris harus diraih. Mantra tersembunyi yang sudah kamu temukan tetap milikmu.",
-    "en": "A new Spellbook with 60 spells for every calling: 16 offensive, 6 defensive, 6 mobility, 8 healing and support, 6 summoning, 6 ultimate, and 12 secret and legendary. Open Skills, then Spellbook. Most can be copied for gold and shards. Ultimate spells open when a great guardian falls, and the legendary ones have to be earned. Hidden spells you already found stay yours."
+    "id": "Akunmu lebih aman. Masuk dengan email dan kata sandi di perangkat baru sekarang butuh kode dari email atau Telegram. Di menu Perangkat kamu bisa memilih perangkat mana yang dikeluarkan atau diblokir, satu atau beberapa sekaligus. Pastikan emailmu di halaman Akun supaya perlindungan ini berjalan.",
+    "en": "Your account is safer. Signing in with email and password on a new device now needs a code from your email or Telegram. Under Devices you can choose which devices to sign out or block, one or several at once. Confirm your email on the account page to switch this protection on."
   }
 }
