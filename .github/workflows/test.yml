@@ -60,7 +60,7 @@ jobs:
           profile: pixel_5
           ram-size: ${{ matrix.ram || '3072M' }}
           disable-animations: true
-          emulator-options: -no-window -gpu ${{ matrix.gpu || 'swiftshader_indirect' }} -no-snapshot -noaudio -no-boot-anim
+          emulator-options: -no-window -gpu ${{ matrix.gpu || 'swangle_indirect' }} -no-snapshot -noaudio -no-boot-anim
           script: timeout 1300 bash tools/try.sh ${{ matrix.api }} ${{ matrix.more }}
       - name: Keep the result
         run: |
