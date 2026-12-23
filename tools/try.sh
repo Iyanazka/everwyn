@@ -1,7 +1,7 @@
 #!/bin/bash
 # Installs the app on a running emulator, starts it and plays a little. "update" as second word also tries an update from an older version, "play" also tries the version for Google Play.
 mkdir -p out; P=id.web.channeliyan.everwyn; exec > >(tee out/log.txt) 2>&1
-(while sleep 3; do echo "$(date +%T) host free $(free -m | awk '/Mem/{print $7}') MB, emulator $(ps -eo rss,comm | awk '/qemu/{s+=$1} END{print int(s/1024)}') MB, page $(timeout 5 adb shell ps -A -o RSS,NAME 2>/dev/null | awk '/sandboxed/{s+=$1} END{print int(s/1024)}') MB"; done > out/memory.txt) &
+(while sleep 3; do echo "$(date +%T) host free $(free -m | awk '/Mem/{print $7}') MB, emulator $(ps -eo rss,comm | awk '/qemu/{s+=$1} END{print int(s/1024)}') MB, page $(timeout 5 adb shell ps -A -o RSS,NAME 2>/dev/null | awk '/sandboxed/{s+=$1} END{print int(s/1024)}') MB"; done > out/memory.txt) & trap "kill $! 2>/dev/null" EXIT
 shot() { adb exec-out screencap -p > "out/$1.png"; }
 dump() { adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; adb shell cat /sdcard/u.xml; }
 words() { echo "on screen: $(dump | grep -oE '(text|content-desc)="[^"]+"' | cut -d'"' -f2 | head -${1:-14} | paste -sd'|')"; }
