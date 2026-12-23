@@ -8,37 +8,40 @@ exit 0
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 7117
+TotalTime: 4460
 on screen: 
-press at 619,495
+no button: New Journey|New Game
 once more
 press at 619,495
 on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Sign in to save online
-press at 1971,981
-press at 1971,981
-on screen: 
+press at 1977,94
 == keyboard
-field at nowhere
-keyboard shown: mInputShown=false
-no button: Begin|Start|Enter|Wake
-on screen: 
-on screen: 
+press at 1660,275
+keyboard shown: mInputShown=true
+press at 1972,982
+press at 2166,74
+press at 2166,74
+press at 2166,74
+press at 2166,74
+device
 == photo
-on screen: 
-no button: Take photo
-no button: Save picture
-on screen: 
+press at 1940,94
+press at 1568,482
+press at 1362,921
+press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
-12-23 08:57:07.609  3342  3342 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 08:57:09.484  3342  3342 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 08:57:09.484  3342  3342 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 08:57:09.493  3342  3342 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 08:57:09.493  3342  3342 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 08:57:09.493  3342  3342 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+    createTime: 12-23 09:49:32.765, startTime: 12-23 09:49:32.783, endTime: 12-23 09:49:32.804, durationMs: 39, status: finished, effect: Mono{mEffect=Composed{segments=[Step{amplitude=1.0, frequencyHz=0.0, duration=20}], repeat=-1}}, originalEffect: Mono{mEffect=Composed{segments=[Step{amplitude=-1.0, frequencyHz=0.0, duration=20}], repeat=-1}}, scale: 0.00, attrs: VibrationAttributes: Usage=TOUCH Audio Usage= USAGE_UNKNOWN Flags=0, uid: 10174, displayId: -1, opPkg: id.web.channeliyan.everwyn, reason: null
+    createTime: 12-23 09:50:01.742, startTime: 12-23 09:50:01.743, endTime: 12-23 09:50:01.764, durationMs: 22, status: finished, effect: Mono{mEffect=Composed{segments=[Step{amplitude=1.0, frequencyHz=0.0, duration=20}], repeat=-1}}, originalEffect: Mono{mEffect=Composed{segments=[Step{amplitude=-1.0, frequencyHz=0.0, duration=20}], repeat=-1}}, scale: 0.00, attrs: VibrationAttributes: Usage=TOUCH Audio Usage= USAGE_UNKNOWN Flags=0, uid: 10174, displayId: -1, opPkg: id.web.channeliyan.everwyn, reason: null
+12-23 09:47:48.997  3794  3794 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 09:47:48.999  3794  3794 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 09:47:48.999  3794  3794 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 09:47:49.316  3794  3794 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 09:47:49.327  3794  3794 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 09:47:49.327  3794  3794 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
 == the page engine dies
-app 3342, engine 3414
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Sign in to save online|Language|EN|ID|ES|ok
-app after: 3342
-after back: 3342
+app 3794, engine 3846
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|Continue Wren, Tidelancer Chapter 1 · Eldergrove · 1 min|New Journey|Load a game|Book of Memories|The Veil Atelier|Play with friends|Settings|Credits|Controls|Support the developer|Help and support|Sign in to save online|Language|EN|ID|ES|ok
+app after: 3794
+after back: 3794
       1 everwyn line: 0 
-      3 everwyn line: 200 ok
+      4 everwyn line: 200 ok
