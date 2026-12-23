@@ -8,9 +8,9 @@ exit 0
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 4713
+TotalTime: 5415
 on screen: 
-press at 619,495
+press at 735,495
 on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
 press at 1977,94
 == keyboard
@@ -30,12 +30,12 @@ press at 1362,921
 press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
 == the page engine dies
-app 2402, engine 2451 3141
+app 2171, engine 2313 2974 4447
 on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin|ok
-app after: 2402
-after back: 2402
+app after: 2171
+after back: 2171
       2 everwyn line: 0 
-      1 everwyn line: 200 ok
+      2 everwyn line: 200 ok
 == the version for Google Play
 Success
 Performing Streamed Install
@@ -43,10 +43,10 @@ Success
     versionName=0.35.0
       android.permission.VIBRATE: granted=true
 Status: ok
-TotalTime: 1944
+TotalTime: 2349
 on screen: 
-press at 470,728
-on screen: Everwyn|Everwyn game view|Settings|Screen|Controls|Graphics|Sound|Other|Language|Automatic|Text language. The voices speak English.|Text size|Text size|100%|Size of the interface|Size of the interface|100%|How solid the game display is|How solid the game display is|100%|Minimal display|Minimal display|Only health, skills and the button to talk. Quests, map and gold are hidden while you play.|Fewer effects|Fewer effects|Fewer particles, and no flashes over the screen.|Colour help|Off|Back|ok
-press at 470,611
-on screen: Everwyn|Everwyn game view|The Veil Atelier|Close the shop|Collections|Outfits &amp; hair|Weapons|Skills &amp; healing|Daily lantern|Free gift|Wardrobe|The shop is not open on this website yet. You can look around.|Emberforged Legendary · Oathwarden Rp 39.000|Astral Archmage Legendary · Emberscribe Rp 37.000|Moth Shadow Legendary · Veilstep Rp 33.000|Verdant Warden Legendary · Windreader Rp 31.000|Dawnbringer Legendary · Dawnkeeper Rp 38.000|Inkbound King Legendary · Gravesinger Rp 36.000|Tidebreaker Legendary · Tidelancer Rp 32.000|Petal Veil Legendary · Ringdancer Rp 30.000|Founder’s Bundle Legendary Rp 59.000|Turn left|Turn right|Day or night|Compare with what you wear|Portrait|Show all|Stand|Run|Attack
-still running: 6312
+no button: Settings
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Move my game|Language|EN|ID|ES|ok
+no button: The Veil Atelier
+on screen: At a glance|Wed, Dec 23|Wed, Dec 23|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages|Chrome|Chrome|Everwyn|Predicted app: Everwyn|Google search|Google app|Voice search|Google Lens
+still running: 6368
