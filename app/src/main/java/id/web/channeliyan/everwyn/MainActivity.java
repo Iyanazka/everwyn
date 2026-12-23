@@ -47,12 +47,29 @@ public class MainActivity extends Activity {
         files = new GameFiles(this);
         frame = new FrameLayout(this);
         setContentView(frame);
+        roomForKeyboard();
         try {
             openGame();
         } catch (RuntimeException e) { // no WebView on this device, or it is being updated right now
             askForWebView();
         }
     }
+
+    /** The game fills the whole screen, so Android does not move it for the keyboard by itself. The page gets the space above it and keeps the field in sight. */
+    private void roomForKeyboard() {
+        if (Build.VERSION.SDK_INT >= 30) {
+            frame.setOnApplyWindowInsetsListener((v, in) -> { room(in.getInsets(WindowInsets.Type.ime()).bottom); return new WindowInsets.Builder(in).setInsets(WindowInsets.Type.ime(), android.graphics.Insets.NONE).build(); }); // newer WebViews would make room a second time
+        } else {
+            frame.getViewTreeObserver().addOnGlobalLayoutListener(() -> {
+                android.graphics.Rect seen = new android.graphics.Rect();
+                frame.getWindowVisibleDisplayFrame(seen);
+                int all = frame.getRootView().getHeight(), gone = all - seen.bottom;
+                room(gone > all / 5 ? gone : 0); // less than that is a navigation bar
+            });
+        }
+    }
+
+    private void room(int below) { if (frame.getPaddingBottom() != below) frame.setPadding(0, 0, 0, below); }
 
     private void askForWebView() {
         if (isFinishing() || isDestroyed()) return;
@@ -74,7 +91,7 @@ public class MainActivity extends Activity {
         web.setBackgroundColor(0xFF14121C);
         web.setOverScrollMode(View.OVER_SCROLL_NEVER);
         web.setLongClickable(true);
-        web.setOnLongClickListener(v -> true); // no text selection while a button is held
+        web.setOnLongClickListener(v -> ((WebView) v).getHitTestResult().getType() != WebView.HitTestResult.EDIT_TEXT_TYPE); // no text selection while a button is held, but a code can be pasted into a field
         web.setHapticFeedbackEnabled(false);
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
@@ -160,6 +177,25 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public boolean adReady() { return store != null && store.adReady(); }
 
+        /** Puts a photo of the game into the phone's gallery. The answer arrives in window.everwynSaved(ok). */
+        @JavascriptInterface
+        public void savePicture(String name, String base64) {
+            if (name == null || base64 == null || !name.matches("[A-Za-z0-9._-]{1,80}\\.(png|webp|jpg)") || base64.length() > 60_000_000) { saved(false); return; }
+            byte[] b;
+            try { b = android.util.Base64.decode(base64, android.util.Base64.DEFAULT); } catch (IllegalArgumentException e) { saved(false); return; }
+            runOnUiThread(() -> keepPicture(name, b));
+        }
+
+        /** The phone's own list of apps to send a link with. */
+        @JavascriptInterface
+        public void share(String text, String url) {
+            if (text == null || url == null || !url.startsWith("https://") || text.length() + url.length() > 1000) return;
+            runOnUiThread(() -> {
+                Intent i = new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text + "\n" + url);
+                try { startActivity(Intent.createChooser(i, null)); } catch (ActivityNotFoundException ignored) { /* nothing to send with */ }
+            });
+        }
+
         /** SHA-256 of the certificate this app is signed with. The website compares it with the official one. */
         @JavascriptInterface
         public String cert() {
@@ -188,6 +224,47 @@ public class MainActivity extends Activity {
         }
     }
 
+    // ---------- pictures ----------
+    private byte[] picture;
+
+    private void saved(boolean ok) { runOnUiThread(() -> { if (web != null) web.evaluateJavascript("window.everwynSaved&&everwynSaved(" + ok + ")", null); }); }
+
+    /** Android 10 and newer let an app add to the gallery. Older ones ask the player for a place, which needs no permission either. */
+    private void keepPicture(String name, byte[] b) {
+        String type = name.endsWith(".png") ? "image/png" : name.endsWith(".webp") ? "image/webp" : "image/jpeg";
+        if (Build.VERSION.SDK_INT < 29) {
+            picture = b;
+            try { startActivityForResult(new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(type).putExtra(Intent.EXTRA_TITLE, name), 8); }
+            catch (ActivityNotFoundException e) { picture = null; saved(false); }
+            return;
+        }
+        new Thread(() -> {
+            android.content.ContentValues v = new android.content.ContentValues();
+            v.put(android.provider.MediaStore.MediaColumns.DISPLAY_NAME, name);
+            v.put(android.provider.MediaStore.MediaColumns.MIME_TYPE, type);
+            v.put(android.provider.MediaStore.MediaColumns.RELATIVE_PATH, android.os.Environment.DIRECTORY_PICTURES + "/Everwyn");
+            Uri u = null;
+            try { u = getContentResolver().insert(android.provider.MediaStore.Images.Media.EXTERNAL_CONTENT_URI, v); } catch (RuntimeException e) { /* no storage */ }
+            boolean ok = u != null && write(u, b);
+            if (u != null && !ok) try { getContentResolver().delete(u, null, null); } catch (RuntimeException e) { /* it is gone already */ }
+            saved(ok);
+        }).start();
+    }
+
+    private boolean write(Uri u, byte[] b) {
+        try (java.io.OutputStream out = getContentResolver().openOutputStream(u)) { if (out == null) return false; out.write(b); return true; }
+        catch (java.io.IOException | RuntimeException e) { return false; }
+    }
+
+    @Override
+    protected void onActivityResult(int code, int result, Intent data) {
+        super.onActivityResult(code, result, data);
+        if (code != 8) return;
+        byte[] b = picture; picture = null; Uri u = result == RESULT_OK && data != null ? data.getData() : null;
+        if (b == null || u == null) { saved(false); return; }
+        new Thread(() -> saved(write(u, b))).start();
+    }
+
     private void tellIntegrity(String token) { if (web != null) web.evaluateJavascript("window.__everwynIntegrity&&__everwynIntegrity(" + org.json.JSONObject.quote(token == null ? "" : token) + ")", null); }
 
     private void open(String url) {
@@ -207,7 +284,8 @@ public class MainActivity extends Activity {
         if ("off".equals(want)) return;
         new Thread(() -> {
             Updater.Update u = Updater.look();
-            if (u == null || u.build <= files.build() || u.shell > BuildConfig.SHELL) return;
+            if (u == null) { lastCheck = 0; return; } // no connection: the next time the game comes back it looks again
+            if (u.build <= files.build() || u.shell > BuildConfig.SHELL) return;
             if (!"all".equals(want) && u.important <= files.build()) return; // nothing that matters
             if (files.waiting() >= u.build) { runOnUiThread(() -> tellUpdate("ready", 100)); return; }
             runOnUiThread(() -> fetch(u, false));
@@ -311,11 +389,13 @@ public class MainActivity extends Activity {
         super.onResume();
         if (web != null) web.onResume();
         if (line != null) line.pause(false);
+        if (web != null) web.postDelayed(this::checkForUpdate, 12_000); // left open for days, it would never hear of a new version
     }
 
     @Override
     protected void onDestroy() {
         if (line != null) { line.close(); line = null; }
+        if (store != null) { store.close(); store = null; }
         if (web != null) { frame.removeView(web); web.destroy(); web = null; }
         super.onDestroy();
     }

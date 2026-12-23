@@ -1,14 +1,14 @@
 {
-  "version": "0.31.0",
-  "build": 3100,
+  "version": "0.31.1",
+  "build": 3101,
   "shell": 2,
-  "important": 3100,
-  "manifest": "4beb04e42ce753e5542525148c9afb3877440aa65205ef28057d3f096dcefa82",
-  "file": "everwyn-0.31.0.zip",
-  "size": 63784265,
-  "sha256": "f4ddd3b27780d63c205a825816839fb45eb80f7b508e080a24d4882bbc7b755a",
+  "important": 3101,
+  "manifest": "54336c51b552fd23be69a72b20484cf24fa3d794fe6270136b77e5ef58aa6371",
+  "file": "everwyn-0.31.1.zip",
+  "size": 63785411,
+  "sha256": "e276512cc0cf392c7da624c2fdfbf9316bcabe759f214ceca14ab258be0b8ec6",
   "notes": {
-    "id": "Semua orang di Everwyn punya wajah baru, dan kamu bisa membentuk wajahmu sendiri: 26 gaya rambut, 10 poni, mata, alis, bibir, dan tanda wajah. Main bareng berubah: tunggu di lobi, tekan Start, lalu pilih mode. Teman yang jatuh bisa dibangunkan, tetapi kalau semua jatuh, permainan selesai. Lima spirit baru menunggu di wilayah yang berbeda, dan kamu bisa berubah menjadi mereka. Rumahmu kini punya lantai atas, basement, ladang, dan benteng. Beri cincin kepada orang yang kamu sayangi, dan kalian tinggal serumah. Ada juga dua tempat rahasia, pedagang keliling, puzzle baru, dan toko dengan tampilan masing-masing. Menu utama kembali ke versi sebelumnya, dan ikonnya baru. Versi ini juga memperketat keamanan pengelola game.",
-    "en": "Everybody in Everwyn has a new face, and you can shape your own: 26 hairstyles, 10 fringes, eyes, brows, mouths and marks. Playing together has changed: wait in the lobby, press Start, then choose the mode. A friend who falls can be helped up, but if everybody falls, the game is over. Five new spirits wait in different lands, and you can take their shape. Your house now has an upper floor, a cellar, fields and a stronghold. Give a ring to somebody dear, and you share a house. There are also two secret places, a traveling merchant, new puzzles, and shops that each look like their keeper. The main menu is back to the earlier one, and the icon is new. This version also tightens the security of the team that runs the game."
+    "id": "Versi perbaikan. Foto dari mode foto dan Buku Kenangan kini bisa disimpan ke galeri di aplikasi Android, dan link room bisa dibagikan lewat aplikasi lain. Papan ketik tidak lagi menutupi kolom yang sedang kamu isi. Getaran kini bekerja di aplikasi. Kalau HP kehabisan memori, game dibuka lagi dan tidak tertutup sendiri. Tampilan saat HP dipegang tegak kini sama dengan saat mendatar, juga di toko dan permainan kartu. Untuk menyimpan foto, getaran, dan papan ketik, pasang aplikasi terbaru.",
+    "en": "A repair version. Photos from photo mode and the Book of Memories can now go to your gallery in the Android app, and a room link can be shared through other apps. The keyboard no longer covers the field you are writing in. Vibration now works in the app. When a phone runs out of memory, the game opens again instead of closing. Holding the phone upright now looks the same as holding it sideways, also in the shop and the card game. For saving photos, vibration and the keyboard, install the newest app."
   }
 }

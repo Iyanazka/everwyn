@@ -75,6 +75,10 @@ final class SiteLine {
 
             @Override
             public void onReceivedSslError(WebView v, SslErrorHandler h, SslError e) { h.cancel(); }
+
+            /** Both pages share one engine. When the phone runs out of memory it dies for both, and Android closes the app unless each of them says it can go on. */
+            @Override
+            public boolean onRenderProcessGone(WebView v, android.webkit.RenderProcessGoneDetail d) { if (page == v) { frame.removeView(v); page = null; ready = false; } v.destroy(); return true; }
         });
         frame.addView(page, 0, new FrameLayout.LayoutParams(1, 1)); // behind the game
         load();

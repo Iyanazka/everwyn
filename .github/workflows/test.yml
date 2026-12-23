@@ -16,7 +16,7 @@ jobs:
   try:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
@@ -25,7 +25,7 @@ jobs:
           - { api: 30, target: google_apis }
           - { api: 33, target: google_apis }
           - { api: 35, target: google_apis, more: update }
-          - { api: 36, target: google_apis }
+          - { api: 36, target: google_apis, more: play }
     steps:
       - uses: actions/checkout@v4
       - name: Allow the fast emulator
@@ -38,7 +38,19 @@ jobs:
         if: matrix.more == 'update'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release download v0.25.0 -R ${{ github.repository }} -p Everwyn.apk -O old.apk || echo "no older app"
+        run: |
+          v=$(gh api "repos/${{ github.repository }}/releases?per_page=30" -q '[.[] | select(.tag_name != "") | .tag_name][1]')
+          gh release download "$v" -R ${{ github.repository }} -p Everwyn.apk -O old.apk && echo "${v#v}" > old.txt || echo "no older app"
+      - name: Build an app from the file for Google Play
+        if: matrix.more == 'play'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -sSfL -o store.aab https://github.com/${{ github.repository }}/releases/latest/download/Everwyn-PlayStore.aab
+          gh release download 1.18.1 -R google/bundletool -p 'bundletool-all-*.jar' -O bundletool.jar
+          keytool -genkeypair -keystore try.jks -storepass trying -keypass trying -alias a -keyalg RSA -keysize 2048 -validity 30 -dname CN=test
+          java -jar bundletool.jar build-apks --bundle=store.aab --output=store.apks --mode=universal --ks=try.jks --ks-pass=pass:trying --ks-key-alias=a --key-pass=pass:trying
+          unzip -p store.apks universal.apk > play.apk || echo "no Play version"
       - uses: reactivecircus/android-emulator-runner@v2
         continue-on-error: true
         with:

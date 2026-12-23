@@ -40,6 +40,7 @@ final class Store implements PurchasesUpdatedListener {
     private RewardedAd ad;
     private boolean loading;
     private String waiting = "";
+    private volatile boolean closed;
 
     Store(Activity activity, WebView web) {
         this.activity = activity;
@@ -94,7 +95,7 @@ final class Store implements PurchasesUpdatedListener {
 
     // ---------- reward ads ----------
     private void load() {
-        if (loading || ad != null) return; loading = true;
+        if (closed || loading || ad != null) return; loading = true;
         activity.runOnUiThread(() -> RewardedAd.load(activity, BuildConfig.ADMOB_UNIT, new AdRequest.Builder().build(), new RewardedAdLoadCallback() {
             @Override public void onAdLoaded(RewardedAd a) { loading = false; ad = a; if (!waiting.isEmpty()) { String[] w = waiting.split("\\|", 2); waiting = ""; show(w[0], w[1]); } }
             @Override public void onAdFailedToLoad(LoadAdError e) { loading = false; ad = null; if (!waiting.isEmpty()) { String[] w = waiting.split("\\|", 2); waiting = ""; say("ad", w[0], "", false); } }
@@ -119,8 +120,8 @@ final class Store implements PurchasesUpdatedListener {
     /** Tells the page. window.__everwynShop.bought(product, token, ok) or .ad(kind, ok). */
     private void say(String what, String a, String b, boolean ok) {
         String js = "bought".equals(what) ? "window.__everwynShop&&__everwynShop.bought(" + JSONObject.quote(a) + "," + JSONObject.quote(b) + "," + ok + ")" : "window.__everwynShop&&__everwynShop.ad(" + JSONObject.quote(a) + "," + ok + ")";
-        activity.runOnUiThread(() -> web.evaluateJavascript(js, null));
+        activity.runOnUiThread(() -> { if (!closed) web.evaluateJavascript(js, null); });
     }
 
-    void close() { if (billing != null) billing.endConnection(); }
+    void close() { closed = true; ad = null; if (billing != null) billing.endConnection(); }
 }

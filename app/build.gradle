@@ -17,7 +17,7 @@ android {
         versionCode game.build as int
         versionName game.version
         buildConfigField 'int', 'GAME_BUILD', "${game.build}"
-        buildConfigField 'int', 'SHELL', '6'
+        buildConfigField 'int', 'SHELL', '7'
         // AdMob: the real ids come from the repository variables ADMOB_APP and ADMOB_UNIT. Without them, Google's test ads play.
         def admobApp = System.getenv('ADMOB_APP')?.trim() ?: 'ca-app-pub-3940256099942544~3347511713'
         def admobUnit = System.getenv('ADMOB_UNIT')?.trim() ?: 'ca-app-pub-3940256099942544/5224354917'
