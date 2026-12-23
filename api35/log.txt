@@ -3,12 +3,12 @@ Android 15, API 35,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=3200 minSdk=24 targetSdk=36
-    versionName=0.32.0
+    versionCode=3300 minSdk=24 targetSdk=36
+    versionName=0.33.0
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 6177
+TotalTime: 4189
 on screen: 
 no button: New Journey|New Game
 once more
@@ -32,10 +32,10 @@ press at 1362,921
 press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
 == the page engine dies
-app 2907, engine 3011 3279 3513
-on screen: At a glance|Wed, Dec 23|Wed, Dec 23|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages|Chrome|Chrome|Gmail|Predicted app: Gmail|Google search|Google app|Voice search|Google Lens
-app after: 2907
-after back: 2907
+app 2973, engine 3088 3522
+on screen: At a glance|Wed, Dec 23|Wed, Dec 23|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages|Chrome|Chrome|Everwyn|Predicted app: Everwyn|Google search|Google app|Voice search|Google Lens
+app after: 2973
+after back: 2973
       1 everwyn line: 0 
       1 everwyn line: 200 ok
 == update by itself
@@ -44,8 +44,8 @@ Performing Streamed Install
 Success
     versionName=0.29.0
 Status: ok
-on screen: 
+on screen: ok
 try 1: everwyn version 0.29.0
 Status: ok
-on screen: 
-try 2: everwyn version 0.32.0
+on screen: ok
+try 2: everwyn version 0.33.0
