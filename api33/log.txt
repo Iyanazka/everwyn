@@ -3,16 +3,16 @@ Android 13, API 33,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=3103 minSdk=24 targetSdk=36
-    versionName=0.31.3
+    versionCode=3200 minSdk=24 targetSdk=36
+    versionName=0.32.0
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 6000
+TotalTime: 8744
 on screen: 
 no button: New Journey|New Game
 once more
-press at 619,495
+press at 735,495
 on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Sign in to save online
 press at 1977,94
 == keyboard
@@ -31,16 +31,10 @@ press at 1568,482
 press at 1362,921
 press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
-12-23 10:11:09.014  2842  2842 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 10:11:09.014  2842  2842 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 10:11:09.014  2842  2842 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 10:11:09.088  2842  2842 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 10:11:09.088  2842  2842 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 10:11:09.088  2842  2842 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
 == the page engine dies
-app 2842, engine 2962
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin|ok
-app after: 2842
-after back: 2842
-      2 everwyn line: 0 
-      1 everwyn line: 200 ok
+app 3386, engine 3506
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Sign in to save online|Language|EN|ID|ES|ok
+app after: 3386
+after back: 3386
+      1 everwyn line: 0 
+      3 everwyn line: 200 ok
