@@ -3,16 +3,14 @@ Android 13, API 33,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=3501 minSdk=24 targetSdk=36
-    versionName=0.35.1
+    versionCode=3502 minSdk=24 targetSdk=36
+    versionName=0.35.2
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 3114
+TotalTime: 2036
 on screen: 
-press at 619,495
-once more
-no button: New Journey|New Game
+press at 735,495
 on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
 press at 1977,94
 == keyboard
@@ -27,24 +25,68 @@ device
 == photo
 press at 1940,94
 press at 1796,457
-press at 1567,482
+press at 1568,482
 press at 1362,921
 press at 599,945
-total 164
--rwxrwx--- 1 u0_a168 media_rw 161475 2026-12-23 16:26 everwyn-2026-12-23-16-26-03.png
-    createTime: 12-23 16:24:14.655, startTime: 12-23 16:24:14.666, endTime: 12-23 16:24:14.722, durationMs: 67, status: finished, effect: Mono{mEffect=Composed{segments=[Step{amplitude=1.0, frequencyHz=0.0, duration=45}], repeat=-1}}, originalEffect: Mono{mEffect=Composed{segments=[Step{amplitude=-1.0, frequencyHz=0.0, duration=45}], repeat=-1}}, scale: 0.00, attrs: VibrationAttributes: Usage=TOUCH Audio Usage= USAGE_UNKNOWN Flags=0, uid: 10174, displayId: -1, opPkg: id.web.channeliyan.everwyn, reason: null
-    createTime: 12-23 16:24:22.322, startTime: 12-23 16:24:22.323, endTime: 12-23 16:24:22.368, durationMs: 47, status: finished, effect: Mono{mEffect=Composed{segments=[Step{amplitude=1.0, frequencyHz=0.0, duration=45}], repeat=-1}}, originalEffect: Mono{mEffect=Composed{segments=[Step{amplitude=-1.0, frequencyHz=0.0, duration=45}], repeat=-1}}, scale: 0.00, attrs: VibrationAttributes: Usage=TOUCH Audio Usage= USAGE_UNKNOWN Flags=0, uid: 10174, displayId: -1, opPkg: id.web.channeliyan.everwyn, reason: null
-    createTime: 12-23 16:24:33.247, startTime: 12-23 16:24:33.248, endTime: 12-23 16:24:33.294, durationMs: 46, status: finished, effect: Mono{mEffect=Composed{segments=[Step{amplitude=1.0, frequencyHz=0.0, duration=45}], repeat=-1}}, originalEffect: Mono{mEffect=Composed{segments=[Step{amplitude=-1.0, frequencyHz=0.0, duration=45}], repeat=-1}}, scale: 0.00, attrs: VibrationAttributes: Usage=TOUCH Audio Usage= USAGE_UNKNOWN Flags=0, uid: 10174, displayId: -1, opPkg: id.web.channeliyan.everwyn, reason: null
-12-23 16:21:22.665  2912  2912 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 16:21:22.665  2912  2912 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 16:21:22.665  2912  2912 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 16:21:22.847  2912  2912 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 16:21:22.847  2912  2912 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 16:21:22.847  2912  2912 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+ls: /sdcard/Pictures/Everwyn: No such file or directory
+everwyn tap: touchstart - 111 ms, resting
+everwyn tap: touchend - 111 ms, resting
+everwyn tap: click - 111 ms, resting
+everwyn tap: touchstart New Journey 127 ms, resting
+everwyn tap: touchend New Journey 127 ms, resting
+everwyn tap: click New Journey 136 ms, resting
+everwyn tap: touchstart Name 203 ms, resting
+everwyn tap: touchend Name 203 ms, resting
+everwyn tap: click Name 223 ms, resting
+everwyn tap: touchstart - 154 ms, resting
+everwyn tap: touchend - 154 ms, resting
+everwyn tap: click - 178 ms, resting
+everwyn tap: touchstart Begin the story 301 ms, resting
+everwyn tap: touchend Begin the story 320 ms, resting
+everwyn tap: touchstart - 361 ms, resting
+everwyn tap: touchend - 361 ms, resting
+everwyn tap: click - 364 ms, resting
+everwyn tap: touchstart - 369 ms, resting
+everwyn tap: touchend - 370 ms, resting
+everwyn tap: click - 366 ms, resting
+everwyn tap: touchstart - 362 ms, resting
+everwyn tap: touchend - 366 ms, resting
+everwyn tap: click - 364 ms, resting
+everwyn tap: touchstart - 366 ms, resting
+everwyn tap: touchend - 366 ms, resting
+everwyn tap: click - 369 ms, resting
+everwyn tap: touchstart Name 387 ms, resting
+everwyn tap: touchend Name 389 ms, resting
+everwyn tap: click Name 382 ms, resting
+everwyn tap: touchstart - 371 ms, resting
+everwyn tap: touchend - 374 ms, resting
+everwyn tap: touchstart - 392 ms, resting
+everwyn tap: touchend - 392 ms, resting
+everwyn tap: click - 393 ms, resting
+everwyn tap: touchstart - 368 ms, resting
+everwyn tap: touchend - 371 ms, resting
+everwyn tap: click - 374 ms, resting
+everwyn tap: touchstart - 387 ms, resting
+everwyn tap: touchend - 388 ms, resting
+everwyn tap: click - 389 ms, resting
+12-23 16:26:07.083  3380  3380 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart Name 387 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:26:07.457  3380  3380 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend Name 389 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:26:07.946  3380  3380 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click Name 382 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:26:12.611  3380  3380 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 371 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:26:13.452  3380  3380 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 374 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:26:22.546  3380  3380 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 392 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:26:22.546  3380  3380 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 392 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:26:22.891  3380  3380 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 393 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:26:31.001  3380  3380 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 368 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:26:31.417  3380  3380 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 371 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:26:31.884  3380  3380 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 374 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:26:41.410  3380  3380 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 387 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:26:41.852  3380  3380 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 388 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
+12-23 16:26:42.213  3380  3380 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 389 ms, resting", source: https://appassets.androidplatform.net/assets/index-Dj8CUK3I.js (1)
 == the page engine dies
-app 2912, engine 3041
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|Continue Wren, Dawnkeeper Chapter 1 · Eldergrove · 1 min|New Journey|Load a game|Book of Memories|The Veil Atelier|Play with friends|Settings|Credits|Controls|Support the developer|Help and support|Sign in to save online|Language|EN|ID|ES|ok
-app after: 2912
-after back: 2912
-      1 everwyn line: 0 
-      5 everwyn line: 200 ok
+app 3380, engine 3433
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin|ok
+app after: 3380
+after back: 3380
+      2 everwyn line: 0 
+      1 everwyn line: 200 ok
