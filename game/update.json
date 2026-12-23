@@ -1,14 +1,14 @@
 {
-  "version": "0.32.0",
-  "build": 3200,
+  "version": "0.33.0",
+  "build": 3300,
   "shell": 2,
-  "important": 3200,
-  "manifest": "078fe2682f1d88acde2e0589b775204d876bce639339e5e37ef56681d00a2581",
-  "file": "everwyn-0.32.0.zip",
-  "size": 63786105,
-  "sha256": "27850e8b34a6ce694118a5d60c267ca52b03a36fc664222d5c67b443fb08ef4d",
+  "important": 3300,
+  "manifest": "687d5d3026d013f91fae73fe1002a2179c375cd3fa317bead9ae5d05df6757b0",
+  "file": "everwyn-0.33.0.zip",
+  "size": 63802250,
+  "sha256": "fd403d799f56af82252c3043cdf62b7f5b0e8d7426c688171a2f7f971503cf8d",
   "notes": {
-    "id": "Barang di Atelier Veil sekarang bisa punya gambar sendiri: sentuh tombol gambar untuk berganti antara gambar dan modelnya. Kode hadiah bisa berisi barang dengan jumlah pilihan, kostum toko, dan Serpihan Lentera. Isi kode dari toko langsung masuk ke lemari pakaianmu.",
-    "en": "Pieces in the Veil Atelier can now have a picture of their own: press the picture button to switch between the picture and the model. Redeem codes can hold any number of items, pieces from the shop and Lantern Shards. What a code gives you from the shop goes straight into your wardrobe."
+    "id": "Buku Mantra baru berisi 60 mantra untuk semua calling: 16 serangan, 6 pertahanan, 6 mobilitas, 8 penyembuhan dan bantuan, 6 pemanggilan, 6 pamungkas, dan 12 rahasia dan legendaris. Buka menu Skill, lalu Buku Mantra. Sebagian besar bisa disalin dengan emas dan serpihan. Mantra pamungkas terbuka setelah penjaga besar dikalahkan, dan yang legendaris harus diraih. Mantra tersembunyi yang sudah kamu temukan tetap milikmu.",
+    "en": "A new Spellbook with 60 spells for every calling: 16 offensive, 6 defensive, 6 mobility, 8 healing and support, 6 summoning, 6 ultimate, and 12 secret and legendary. Open Skills, then Spellbook. Most can be copied for gold and shards. Ultimate spells open when a great guardian falls, and the legendary ones have to be earned. Hidden spells you already found stay yours."
   }
 }
