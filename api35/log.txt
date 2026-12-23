@@ -3,60 +3,56 @@ Android 15, API 35,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=3101 minSdk=24 targetSdk=36
-    versionName=0.31.1
+    versionCode=3102 minSdk=24 targetSdk=36
+    versionName=0.31.2
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 5024
-on screen: Pixel Launcher isn't responding|Close app|Wait
-no button: New Journey|New Game
+TotalTime: 1482
+on screen: 
+press at 735,495
 once more
-no button: New Journey|New Game
-on screen: Pixel Launcher isn't responding|Close app|Wait
-no button: Next
-no button: Next
-no button: Next
-no button: Next
-no button: Next
+press at 735,495
+on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
+press at 1971,981
+press at 1971,981
+press at 1971,981
+press at 1971,981
+press at 1971,981
+on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name|What should people call you?|Edric|Suggest a name|Tidelancer, Keelscale|Learned to fight from something that always comes back.|Gravane. First weapon: tide spear. First skill: Wavecut.|Back|Begin the story|ok
 == keyboard
-field at nowhere
-keyboard shown: mInputShown=false
-no button: Begin|Start|Enter|Wake
-on screen: Pixel Launcher isn't responding|Close app|Wait
-on screen: Pixel Launcher isn't responding|Close app|Wait
+field at 1050 222 2268 327
+press at 1659,274
+keyboard shown: mInputShown=true
+text="EdricWren"
+press at 1971,981
+on screen: Everwyn|Everwyn game view|Saved|Before you fell, you stood somewhere. You will not remember it.|Skip|Skip the vision|ok
+press at 2223,74
+press at 2166,71
+press at 2166,71
+press at 2223,74
+on screen: Everwyn|Everwyn game view|EdricWren|Tidelancer|100 / 100|Fury: full, hold the heavy attack for a Veilbreak|Weapon Lv 1|High Water|Minimap, opens the map|Spring, 08:30|Good walking weather|Menu|Attack|Heavy
 == photo
-on screen: Pixel Launcher isn't responding|Close app|Wait
+on screen: Everwyn|Everwyn game view|EdricWren|Tidelancer|100 / 100|Fury: full, hold the heavy attack for a Veilbreak|Weapon Lv 1|High Water|Minimap, opens the map|Spring, 08:40|Good walking weather|Find the village|30 steps|Menu|Attack|Heavy|Dash|Block|Skill 1|Heal
 no button: Take photo
 no button: Save picture
-on screen: Pixel Launcher isn't responding|Close app|Wait
+on screen: Everwyn|Everwyn game view|EdricWren|Tidelancer|100 / 100|Fury: full, hold the heavy attack for a Veilbreak|Weapon Lv 1|High Water|Minimap, opens the map|Spring, 11:50|Good walking weather|Find the village|30 steps|Menu|Attack|Heavy|Dash|Block|Skill 1|Heal
 ls: /sdcard/Pictures/Everwyn: No such file or directory
-12-23 08:33:26.741  5922  5922 I AndroidRuntime: Using default boot image
-12-23 08:33:26.742  5922  5922 I AndroidRuntime: Leaving lock profiling enabled
-12-23 08:33:26.846  5922  5922 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-23 08:33:27.872  5922  5922 D AndroidRuntime: Shutting down VM
-12-23 08:33:31.885  5939  5939 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-23 08:33:31.889  5939  5939 I AndroidRuntime: Using default boot image
-12-23 08:33:31.890  5939  5939 I AndroidRuntime: Leaving lock profiling enabled
-12-23 08:33:32.018  5939  5939 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-23 08:33:33.067  5939  5939 D AndroidRuntime: Shutting down VM
-12-23 08:33:45.080  5954  5954 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-23 08:33:45.085  5954  5954 I AndroidRuntime: Using default boot image
-12-23 08:33:45.086  5954  5954 I AndroidRuntime: Leaving lock profiling enabled
-12-23 08:33:45.189  5954  5954 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-23 08:33:46.209  5954  5954 D AndroidRuntime: Shutting down VM
 == the page engine dies
-app 2769, engine 2874 3488 3883
-on screen: Pixel Launcher isn't responding|Close app|Wait
-app after: 2769
-after back: 2769
-      1 everwyn line: 0 
-      3 everwyn line: 200 ok
+app 2393, engine 2466 3038
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|Continue EdricWren, Tidelancer Chapter 1 · Eldergrove · 2 min|New Journey|Load a game|Book of Memories|The Veil Atelier|Play with friends|Settings|Credits|Controls|Support the developer|Help and support|Sign in to save online|Language|EN|ID|ES|ok
+app after: 2393
+after back: 2393
+      2 everwyn line: 0 
+      5 everwyn line: 200 ok
 == update by itself
 Success
 Performing Streamed Install
 Success
     versionName=0.29.0
 Status: ok
-on screen: Pixel Launcher isn't responding|Close app|Wait
+on screen: 
 try 1: everwyn version 0.29.0
+Status: ok
+on screen: 
+try 2: everwyn version 0.31.2
