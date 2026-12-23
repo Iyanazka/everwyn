@@ -3,13 +3,13 @@ Android 8.0.0, API 26,   Current WebView package (name, version): (com.android.c
 Performing Streamed Install
 Success
 exit 0
-    versionCode=3400 minSdk=24 targetSdk=36
-    versionName=0.34.0
+    versionCode=3500 minSdk=24 targetSdk=36
+    versionName=0.35.0
       android.permission.VIBRATE: granted=true
 == start
 failed to clear the 'main' log
 Status: ok
-TotalTime: 1069
+TotalTime: 1184
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
 no button: New Journey|New Game
 once more
@@ -32,15 +32,15 @@ press at 1568,482
 press at 1362,921
 press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
-12-23 13:34:16.875  4347  4347 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token .", source: https://appassets.androidplatform.net/assets/index-DcdSZQAw.js (1)
-12-23 13:34:21.444  4347  4347 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
-12-23 13:34:21.444  4347  4347 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
-12-23 13:34:21.444  4347  4347 I chromium: [INFO:CONSOLE(613)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (613)
-12-23 13:34:21.456  4347  4347 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
-12-23 13:34:21.457  4347  4347 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
-12-23 13:34:21.458  4347  4347 I chromium: [INFO:CONSOLE(613)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (613)
+12-23 15:28:30.707  4552  4552 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token .", source: https://appassets.androidplatform.net/assets/index-CfSKVPAz.js (1)
+12-23 15:28:34.672  4552  4552 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/ef8e050d6c204f97ce557c410e04daab.js?tag=addon/rewarded_video (612)
+12-23 15:28:34.673  4552  4552 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/ef8e050d6c204f97ce557c410e04daab.js?tag=addon/rewarded_video (612)
+12-23 15:28:34.673  4552  4552 I chromium: [INFO:CONSOLE(613)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/ef8e050d6c204f97ce557c410e04daab.js?tag=addon/rewarded_video (613)
+12-23 15:28:34.684  4552  4552 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/ef8e050d6c204f97ce557c410e04daab.js?tag=addon/rewarded_video (612)
+12-23 15:28:34.684  4552  4552 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/ef8e050d6c204f97ce557c410e04daab.js?tag=addon/rewarded_video (612)
+12-23 15:28:34.685  4552  4552 I chromium: [INFO:CONSOLE(613)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/ef8e050d6c204f97ce557c410e04daab.js?tag=addon/rewarded_video (613)
 == the page engine dies
-app 4347, engine none
+app 4552, engine none
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
-app after: 4347
-after back: 4347
+app after: 4552
+after back: 4552
