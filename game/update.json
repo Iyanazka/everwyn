@@ -1,14 +1,14 @@
 {
-  "version": "0.37.1",
-  "build": 3701,
+  "version": "0.38.0",
+  "build": 3800,
   "shell": 2,
   "important": 3400,
-  "manifest": "247ae2ec4208533b5ef1b2d48ad38acbd89d2063949bb1c7beddae286736b041",
-  "file": "everwyn-0.37.1.zip",
-  "size": 36058049,
-  "sha256": "4743f8896a3ebcfa4beac29d212213dc1f9715c9b3cab8754f0418b95a15c025",
+  "manifest": "4bbe87a28dff9cc2b07bc3ba874e48afa31f80aa0a8ae0425fd0849fa438b10b",
+  "file": "everwyn-0.38.0.zip",
+  "size": 47067184,
+  "sha256": "72c62da00fed89c91a74d2d797e1c512eb062c18e0f1b5339930065554691663",
   "notes": {
-    "id": "Wajah baru untuk seluruh dunia: map, pohon, tebing, rumah, karakter, rambut, menu utama, dan lobi digambar ulang. Ransel menunjukkan apa yang sedang dipakai dan gunanya. Mode main bareng baru: Lentera Terakhir, pertahankan satu cahaya dari gelombang musuh dan bangun pertahanan di antaranya. Tiap ras punya gaya dash sendiri. Monster dan boss sedikit lebih kuat. Toko punya kategori baru: efek kill, animasi kalah, dan bingkai layar.",
-    "en": "A new face for the whole world: maps, trees, cliffs, houses, characters, hair, main menu and lobby are drawn anew. The backpack shows what you use and what it does. A new way to play together: The Last Lantern, hold one light against waves and build between them. Every kith has its own dash. Monsters and guardians are a little stronger. The shop has new shelves: last blows, farewells and screen frames."
+    "id": "Pertarungan yang lebih hidup. Tiap boss punya satu serangan besar sendiri yang memenuhi arena, dan selalu ada satu jalan keluar yang bisa dipelajari. Tiap jenis monster punya satu trik: kalajengking masuk ke tanah, kodok menarik dengan lidah, slime terbelah dua. Tiap skill sekarang memunculkan wujudnya sendiri dengan gerakan sendiri, dan ada dua belas gerakan merapal baru. Monster, boss, dan makhluk mitos digambar ulang ke delapan arah dengan gerakan yang lebih halus.",
+    "en": "Livelier fights. Every guardian has one great attack of its own that fills the arena, always with one way through that can be learned. Every kind of creature knows a trick: scorpions burrow, toads pull with their tongue, slimes split in two. Every skill now calls up its own shape with its own motion, and there are twelve new ways to cast. Monsters, guardians and the old beasts are drawn anew in eight directions and move more smoothly."
   }
 }
