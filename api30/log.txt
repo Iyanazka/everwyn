@@ -8,7 +8,7 @@ exit 0
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 2547
+TotalTime: 2541
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
 no button: New Journey|New Game
 once more
@@ -19,27 +19,26 @@ press at 1977,94
 press at 1660,275
 keyboard shown: mInputShown=false
 press at 1972,982
-press at 2224,74
-press at 2224,74
-press at 2224,74
-press at 2224,74
-press at 2224,74
-press at 2224,74
+press at 2166,74
+press at 2166,74
+press at 2166,74
+press at 2166,74
+device
 == photo
 press at 1940,94
 press at 1568,482
 press at 1362,921
 press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
-12-23 09:29:57.470  5226  5226 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token '='", source: https://appassets.androidplatform.net/assets/index-C8Ydw9y3.js (1)
-12-23 09:30:01.012  5226  5226 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 09:30:01.012  5226  5226 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 09:30:01.012  5226  5226 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 09:30:01.047  5226  5226 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 09:30:01.048  5226  5226 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-23 09:30:01.048  5226  5226 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 09:45:45.041  5016  5016 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token '='", source: https://appassets.androidplatform.net/assets/index-C8Ydw9y3.js (1)
+12-23 09:45:48.794  5016  5016 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 09:45:48.795  5016  5016 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 09:45:48.795  5016  5016 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 09:45:48.812  5016  5016 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 09:45:48.812  5016  5016 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 09:45:48.812  5016  5016 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
 == the page engine dies
-app 5226, engine 5295 5535
+app 5016, engine 5090 5399
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
-app after: 5226
-after back: 5226
+app after: 5016
+after back: 5016
