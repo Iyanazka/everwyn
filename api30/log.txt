@@ -3,22 +3,18 @@ Android 11, API 30,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=3101 minSdk=24 targetSdk=36
-    versionName=0.31.1
+    versionCode=3102 minSdk=24 targetSdk=36
+    versionName=0.31.2
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 2250
+TotalTime: 2544
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
 no button: New Journey|New Game
 once more
 no button: New Journey|New Game
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
-no button: Next
-no button: Next
-no button: Next
-no button: Next
-no button: Next
+on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
 == keyboard
 field at nowhere
 keyboard shown: mInputShown=false
@@ -31,22 +27,15 @@ no button: Take photo
 no button: Save picture
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
 ls: /sdcard/Pictures/Everwyn: No such file or directory
-12-23 08:32:27.246  8047  8047 I AndroidRuntime: Using default boot image
-12-23 08:32:27.246  8047  8047 I AndroidRuntime: Leaving lock profiling enabled
-12-23 08:32:27.289  8047  8047 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-23 08:32:28.310  8047  8047 D AndroidRuntime: Shutting down VM
-12-23 08:32:31.787  8065  8065 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-23 08:32:31.788  8065  8065 I AndroidRuntime: Using default boot image
-12-23 08:32:31.788  8065  8065 I AndroidRuntime: Leaving lock profiling enabled
-12-23 08:32:31.838  8065  8065 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-23 08:32:32.851  8065  8065 D AndroidRuntime: Shutting down VM
-12-23 08:32:44.319  8083  8083 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-12-23 08:32:44.320  8083  8083 I AndroidRuntime: Using default boot image
-12-23 08:32:44.320  8083  8083 I AndroidRuntime: Leaving lock profiling enabled
-12-23 08:32:44.364  8083  8083 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-23 08:32:45.376  8083  8083 D AndroidRuntime: Shutting down VM
+12-23 08:54:01.252  5014  5014 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token '='", source: https://appassets.androidplatform.net/assets/index-C8Ydw9y3.js (1)
+12-23 08:54:05.258  5014  5014 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 08:54:05.259  5014  5014 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 08:54:05.259  5014  5014 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 08:54:05.294  5014  5014 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 08:54:05.294  5014  5014 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-23 08:54:05.294  5014  5014 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
 == the page engine dies
-app 5431, engine 5491 5770
+app 5014, engine 5078 5242
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
-app after: 5431
-after back: 5431
+app after: 5014
+after back: 5014
