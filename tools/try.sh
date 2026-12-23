@@ -22,8 +22,8 @@ at 1977 94 1977 94; sleep 6; shot 3-name
 echo "== keyboard"; at 1660 275 1660 275; sleep 9; echo "keyboard shown: $(adb shell dumpsys input_method | grep -oE 'mInputShown=(true|false)' | head -1)"; for n in $(seq 16); do adb shell input keyevent 67; done; adb shell input text "Wren"; sleep 4; shot 3-keyboard; adb shell input keyevent BACK; sleep 5; shot 3-after
 at 1972 982 1972 982; sleep 30; shot 4-story
 for n in 1 2 3 4 5 6; do at 2224 74 2224 74; sleep 9; done; sleep 40; shot 5-play
-echo "== photo"; adb shell input keyevent 53; sleep 6; shot 6-photo; adb shell input keyevent 66; sleep 8; shot 6-taken; at 599 945 599 945; sleep 10; shot 6-saved; adb shell ls -l /sdcard/Pictures/Everwyn 2>&1 | tail -3
-adb shell dumpsys vibrator_manager 2>/dev/null | grep -m3 everwyn
+echo "== photo"; at 1940 94 1940 94; sleep 7; shot 6-pause; tap "Photo mode" || at 1568 482 1568 482; sleep 8; shot 6-photo; at 1362 921 1362 921; sleep 9; shot 6-taken; at 599 945 599 945; sleep 10; shot 6-saved; adb shell ls -l /sdcard/Pictures/Everwyn 2>&1 | tail -3
+adb shell dumpsys vibrator_manager 2>/dev/null | grep -m3 everwyn; [ "$1" -ge 30 ] || true
 errors
 echo "== the page engine dies"; adb root >/dev/null 2>&1; sleep 5; adb wait-for-device; a=$(adb shell pidof $P); r=$(adb shell ps -A | grep -E "sandboxed_process" | awk '{print $2}' | xargs); echo "app $a, engine ${r:-none}"; [ -n "$r" ] && adb shell kill -9 $r; title 45; echo "app after: $(adb shell pidof $P)"; shot 7-engine
 adb shell input keyevent BACK; sleep 6; echo "after back: $(adb shell pidof $P)"
