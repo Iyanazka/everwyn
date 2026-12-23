@@ -3,15 +3,17 @@ Android 15, API 35,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=3400 minSdk=24 targetSdk=36
-    versionName=0.34.0
+    versionCode=3500 minSdk=24 targetSdk=36
+    versionName=0.35.0
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 4421
+TotalTime: 2366
 on screen: 
+no button: New Journey|New Game
+once more
 press at 735,495
-on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Move my game|Support the developer|Language
 press at 1977,94
 == keyboard
 press at 1660,275
@@ -25,21 +27,20 @@ device
 == photo
 press at 1940,94
 press at 1796,457
-press at 1553,427
+press at 1567,482
 press at 1362,921
 press at 599,945
 total 164
--rwxrwx--- 1 u0_a184 media_rw 161682 2026-12-23 13:39 everwyn-2026-12-23-13-39-08.png
-      12-23 13:37:26.330 |   effect |             finished | duration:    37ms | start: 13:37:26.335 | end: 13:37:26.368 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10209, deviceId=0) | reason: null | played: Step=20ms(amplitude=1.00) | original: Step=20ms(amplitude=-1.00)
-      12-23 13:37:28.616 |   effect |             finished | duration:    29ms | start: 13:37:28.618 | end: 13:37:28.646 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10209, deviceId=0) | reason: null | played: Step=20ms(amplitude=1.00) | original: Step=20ms(amplitude=-1.00)
-      12-23 13:37:40.377 |   effect |             finished | duration:    49ms | start: 13:37:40.380 | end: 13:37:40.426 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10209, deviceId=0) | reason: null | played: Step=45ms(amplitude=1.00) | original: Step=45ms(amplitude=-1.00)
+-rwxrwx--- 1 u0_a200 media_rw 160233 2026-12-23 15:33 everwyn-2026-12-23-15-33-16.png
+      12-23 15:31:34.266 |   effect |             finished | duration:    66ms | start: 15:31:34.273 | end: 15:31:34.333 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10209, deviceId=0) | reason: null | played: Step=45ms(amplitude=1.00) | original: Step=45ms(amplitude=-1.00)
+      12-23 15:31:49.972 |   effect |             finished | duration:    53ms | start: 15:31:49.974 | end: 15:31:50.024 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10209, deviceId=0) | reason: null | played: Step=45ms(amplitude=1.00) | original: Step=45ms(amplitude=-1.00)
+      12-23 15:31:51.901 |   effect |             finished | duration:    27ms | start: 15:31:51.905 | end: 15:31:51.928 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10209, deviceId=0) | reason: null | played: Step=20ms(amplitude=1.00) | original: Step=20ms(amplitude=-1.00)
 == the page engine dies
-app 2786, engine 2860 3269
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin|ok
-app after: 2786
-after back: 2786
-      2 everwyn line: 0 
-      2 everwyn line: 200 ok
+app 2108, engine 2271 3345 3730
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin
+app after: 2108
+after back: 2108
+      4 everwyn line: 0 
 == update by itself
 Success
 Performing Streamed Install
@@ -49,5 +50,5 @@ Status: ok
 on screen: 
 try 1: everwyn version 0.29.0
 Status: ok
-on screen: 
-try 2: everwyn version 0.34.0
+on screen: ok
+try 2: everwyn version 0.35.0
