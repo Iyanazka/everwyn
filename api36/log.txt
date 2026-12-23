@@ -3,15 +3,17 @@ Android 16, API 36,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=3300 minSdk=24 targetSdk=36
-    versionName=0.33.0
+    versionCode=3400 minSdk=24 targetSdk=36
+    versionName=0.34.0
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 6253
+TotalTime: 5640
 on screen: 
-press at 735,495
-on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
+no button: New Journey|New Game
+once more
+press at 619,495
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Support the developer|Help and support|Sign in to save online
 press at 1977,94
 == keyboard
 press at 1660,275
@@ -29,27 +31,29 @@ press at 1568,482
 press at 1362,921
 press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
-      12-23 12:50:00.704 |   effect |             finished | duration:    51ms | start: 12:50:00.705 | end: 12:50:00.754 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10216, deviceId=0) | reason: null | played: Step=45ms(amplitude=1.00) | original: Step=45ms(amplitude=-1.00)
-      12-23 12:50:15.087 |   effect |             finished | duration:    49ms | start: 12:50:15.088 | end: 12:50:15.137 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10216, deviceId=0) | reason: null | played: Step=45ms(amplitude=1.00) | original: Step=45ms(amplitude=-1.00)
-      12-23 12:50:25.223 |   effect |             finished | duration:    51ms | start: 12:50:25.224 | end: 12:50:25.274 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10216, deviceId=0) | reason: null | played: Step=45ms(amplitude=1.00) | original: Step=45ms(amplitude=-1.00)
+12-23 13:36:44.250  2214  2214 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/218bf61300f91e88b37c8a1c4c5d09eb.js?tag=addon/rewarded_video (506)
+12-23 13:36:44.250  2214  2214 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/218bf61300f91e88b37c8a1c4c5d09eb.js?tag=addon/rewarded_video (506)
+12-23 13:36:44.251  2214  2214 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/218bf61300f91e88b37c8a1c4c5d09eb.js?tag=addon/rewarded_video (506)
+12-23 13:36:44.314  2214  2214 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/218bf61300f91e88b37c8a1c4c5d09eb.js?tag=addon/rewarded_video (506)
+12-23 13:36:44.314  2214  2214 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/218bf61300f91e88b37c8a1c4c5d09eb.js?tag=addon/rewarded_video (506)
+12-23 13:36:44.314  2214  2214 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/218bf61300f91e88b37c8a1c4c5d09eb.js?tag=addon/rewarded_video (506)
 == the page engine dies
-app 2772, engine 2925 3420
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin|ok
-app after: 2772
-after back: 2772
-      2 everwyn line: 0 
-      2 everwyn line: 200 ok
+app , engine 2782
+on screen: At a glance|Wed, Dec 23|Wed, Dec 23|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages|Chrome|Chrome|Gmail|Predicted app: Gmail|Google search|Google app|Voice search|Google Lens
+app after: 
+after back: 
+      1 everwyn line: 0 
 == the version for Google Play
 Success
 Performing Streamed Install
 Success
-    versionName=0.33.0
+    versionName=0.34.0
       android.permission.VIBRATE: granted=true
 Status: ok
-TotalTime: 2541
+TotalTime: 3489
 on screen: 
-no button: Settings
+press at 354,728
 on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Help and support|Sign in to save online|Language|EN|ID|ES|ok
 no button: The Veil Atelier
 on screen: At a glance|Wed, Dec 23|Wed, Dec 23|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages|Chrome|Chrome|Everwyn|Predicted app: Everwyn|Google search|Google app|Voice search|Google Lens
-still running: 6707
+still running: 6654
