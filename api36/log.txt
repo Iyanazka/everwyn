@@ -3,13 +3,15 @@ Android 16, API 36,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=3500 minSdk=24 targetSdk=36
-    versionName=0.35.0
+    versionCode=3501 minSdk=24 targetSdk=36
+    versionName=0.35.1
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 5415
+TotalTime: 6271
 on screen: 
+no button: New Journey|New Game
+once more
 press at 735,495
 on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
 press at 1977,94
@@ -29,24 +31,38 @@ press at 1568,482
 press at 1362,921
 press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
+12-23 16:02:52.013  4313  4344 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:995)
+12-23 16:02:52.013  4313  4344 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:103)
+12-23 16:02:52.013  4313  4344 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:248)
+12-23 16:02:52.013  4313  4344 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:338)
+12-23 16:02:52.013  4313  4344 E AndroidRuntime: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-23 16:02:52.013  4313  4344 E AndroidRuntime: Error reporting crash. Here's the error:
+12-23 16:02:52.013  4313  4344 E AndroidRuntime: java.lang.RuntimeException: Bad file descriptor
+12-23 16:02:52.013  4313  4344 E AndroidRuntime: 	at android.os.BinderProxy.transactNative(Native Method)
+12-23 16:02:52.013  4313  4344 E AndroidRuntime: 	at android.os.BinderProxy.transact(BinderProxy.java:592)
+12-23 16:02:52.013  4313  4344 E AndroidRuntime: 	at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:6016)
+12-23 16:02:52.013  4313  4344 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:170)
+12-23 16:02:52.013  4313  4344 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1071)
+12-23 16:02:52.013  4313  4344 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1066)
+12-23 16:02:52.013  4313  4344 E AndroidRuntime: 	at java.lang.Thread.dispatchUncaughtException(Thread.java:2442)
 == the page engine dies
-app 2171, engine 2313 2974 4447
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin|ok
-app after: 2171
-after back: 2171
-      2 everwyn line: 0 
-      2 everwyn line: 200 ok
+app , engine 3298
+on screen: At a glance|Wed, Dec 23|Wed, Dec 23|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages|Chrome|Chrome|Everwyn|Predicted app: Everwyn|Google search|Google app|Voice search|Google Lens
+app after: 
+after back: 
+12-23 16:02:52.012  4313  4344 E AndroidRuntime: FATAL EXCEPTION: UiAutomation
+      1 everwyn line: 0 
 == the version for Google Play
 Success
 Performing Streamed Install
 Success
-    versionName=0.35.0
+    versionName=0.35.1
       android.permission.VIBRATE: granted=true
 Status: ok
-TotalTime: 2349
+TotalTime: 3735
 on screen: 
 no button: Settings
 on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey|The Veil Atelier|Play with friends|Settings|Controls|Credits|Move my game|Language|EN|ID|ES|ok
 no button: The Veil Atelier
 on screen: At a glance|Wed, Dec 23|Wed, Dec 23|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages|Chrome|Chrome|Everwyn|Predicted app: Everwyn|Google search|Google app|Voice search|Google Lens
-still running: 6368
+still running: 6586
