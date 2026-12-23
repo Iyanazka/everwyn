@@ -1,14 +1,14 @@
 {
-  "version": "0.36.0",
-  "build": 3600,
+  "version": "0.37.0",
+  "build": 3700,
   "shell": 2,
   "important": 3400,
-  "manifest": "c6b35673ea128e6ae07a6d1cab7b4847ff216b0225cfa99a5475f5e0402acb22",
-  "file": "everwyn-0.36.0.zip",
-  "size": 36427430,
-  "sha256": "15d0781fd97d1ad8b77393ef0ea6929b4abc59c2c9378b25977aefb8a2bf32ff",
+  "manifest": "1c636bbcb021ffdd87ca395f2701a7b50e8c67297f3aa5180128bfd94d93cd49",
+  "file": "everwyn-0.37.0.zip",
+  "size": 36057753,
+  "sha256": "df8829af6bf6d4d401b36c78a8f09c15bbd9933ef52e82a842b1fb272a0952d9",
   "notes": {
-    "id": "Awal cerita baru tanpa boss, dengan tanda-tanda yang bisa kamu temukan sendiri. Misi dan jalan tidak lagi terbuka sebelum waktunya. Di lobi kamu bisa mengatur nama, tubuh, rambut, dan baju. Toko memperagakan senjata sesuai jenisnya, dan skin skill sekarang mewarnai semua skill. Diam sebentar, dan lihat apa yang dilakukan karaktermu.",
-    "en": "A new opening without a boss, with signs for you to find. Quests and roads no longer open too early. In the lobby you can set your name, body, hair and clothes. The shop shows each weapon the way it is used, and skill looks now colour every skill. Stand still for a moment and see what your hero does."
+    "id": "Wajah baru untuk seluruh dunia: map, pohon, tebing, rumah, karakter, rambut, menu utama, dan lobi digambar ulang. Ransel menunjukkan apa yang sedang dipakai dan gunanya. Mode main bareng baru: Lentera Terakhir, pertahankan satu cahaya dari gelombang musuh dan bangun pertahanan di antaranya. Tiap ras punya gaya dash sendiri. Monster dan boss sedikit lebih kuat. Toko punya kategori baru: efek kill, animasi kalah, dan bingkai layar.",
+    "en": "A new face for the whole world: maps, trees, cliffs, houses, characters, hair, main menu and lobby are drawn anew. The backpack shows what you use and what it does. A new way to play together: The Last Lantern, hold one light against waves and build between them. Every kith has its own dash. Monsters and guardians are a little stronger. The shop has new shelves: last blows, farewells and screen frames."
   }
 }
