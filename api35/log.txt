@@ -8,11 +8,11 @@ exit 0
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 2636
+TotalTime: 3375
 on screen: 
-no button: New Journey|New Game
+press at 735,495
 once more
-press at 619,495
+no button: New Journey|New Game
 on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
 press at 1977,94
 == keyboard
@@ -27,17 +27,20 @@ device
 == photo
 press at 1940,94
 press at 1796,457
-press at 1568,482
+press at 1567,482
 press at 1362,921
 press at 599,945
-ls: /sdcard/Pictures/Everwyn: No such file or directory
+total 164
+-rwxrwx--- 1 u0_a187 media_rw 163371 2026-12-23 16:26 everwyn-2026-12-23-16-25-50.png
+      12-23 16:24:34.261 |   effect |             finished | duration:    95ms | start: 16:24:34.274 | end: 16:24:34.356 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10209, deviceId=0) | reason: null | played: Step=45ms(amplitude=1.00) | original: Step=45ms(amplitude=-1.00)
+      12-23 16:24:42.968 |   effect |             finished | duration:    56ms | start: 16:24:42.975 | end: 16:24:43.024 | scale:     NONE (adaptive=1.00) | flags:    0 | usage: TOUCH | id.web.channeliyan.everwyn (uid=10209, deviceId=0) | reason: null | played: Step=45ms(amplitude=1.00) | original: Step=45ms(amplitude=-1.00)
 == the page engine dies
-app 2172, engine 2288 3319
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin|ok
-app after: 2172
-after back: 2172
+app 2277, engine 2420 3005 3067
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|Continue Wre, Veilstep Chapter 1 · Eldergrove · 1 min|New Journey|Load a game|Book of Memories|The Veil Atelier|Play with friends|Settings|Credits|Controls|Support the developer|Help and support|Sign in to save online|Language|EN|ID|ES|ok
+app after: 2277
+after back: 2277
       1 everwyn line: 0 
-      3 everwyn line: 200 ok
+      4 everwyn line: 200 ok
 == update by itself
 Success
 Performing Streamed Install
@@ -48,4 +51,4 @@ on screen:
 try 1: everwyn version 0.29.0
 Status: ok
 on screen: 
-try 2: everwyn version 0.35.1
+try 2: everwyn version 0.35.2
