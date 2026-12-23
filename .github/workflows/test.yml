@@ -23,9 +23,9 @@ jobs:
         include:
           - { api: 26, target: google_apis }
           - { api: 30, target: google_apis }
-          - { api: 33, target: google_apis }
+          - { api: 33, target: google_apis, gpu: swangle_indirect }
           - { api: 35, target: google_apis, more: update }
-          - { api: 36, target: google_apis, more: play }
+          - { api: 36, target: google_apis, more: play, ram: 5120M }
     steps:
       - uses: actions/checkout@v4
       - name: Allow the fast emulator
@@ -58,10 +58,10 @@ jobs:
           target: ${{ matrix.target }}
           arch: x86_64
           profile: pixel_5
-          ram-size: 3072M
+          ram-size: ${{ matrix.ram || '3072M' }}
           disable-animations: true
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
-          script: bash tools/try.sh ${{ matrix.api }} ${{ matrix.more }}
+          emulator-options: -no-window -gpu ${{ matrix.gpu || 'swiftshader_indirect' }} -no-snapshot -noaudio -no-boot-anim
+          script: timeout 1300 bash tools/try.sh ${{ matrix.api }} ${{ matrix.more }}
       - name: Keep the result
         run: |
           mkdir -p out && git config user.name "github-actions" && git config user.email "actions@users.noreply.github.com"

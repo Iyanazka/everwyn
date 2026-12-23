@@ -1,6 +1,7 @@
 #!/bin/bash
 # Installs the app on a running emulator, starts it and plays a little. "update" as second word also tries an update from an older version, "play" also tries the version for Google Play.
 mkdir -p out; P=id.web.channeliyan.everwyn; exec > >(tee out/log.txt) 2>&1
+(while sleep 3; do echo "$(date +%T) host free $(free -m | awk '/Mem/{print $7}') MB, emulator $(ps -eo rss,comm | awk '/qemu/{s+=$1} END{print int(s/1024)}') MB, page $(timeout 5 adb shell ps -A -o RSS,NAME 2>/dev/null | awk '/sandboxed/{s+=$1} END{print int(s/1024)}') MB"; done > out/memory.txt) &
 shot() { adb exec-out screencap -p > "out/$1.png"; }
 dump() { adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; adb shell cat /sdcard/u.xml; }
 words() { echo "on screen: $(dump | grep -oE '(text|content-desc)="[^"]+"' | cut -d'"' -f2 | head -${1:-14} | paste -sd'|')"; }
@@ -21,7 +22,7 @@ press "New Journey|New Game"; sleep 12; dump | grep -q '"Next' || { echo "once m
 at 1977 94 1977 94; sleep 6; shot 3-name
 echo "== keyboard"; at 1660 275 1660 275; sleep 9; echo "keyboard shown: $(adb shell dumpsys input_method | grep -oE 'mInputShown=(true|false)' | head -1)"; for n in $(seq 16); do adb shell input keyevent 67; done; adb shell input text "Wren"; sleep 4; shot 3-keyboard; adb shell input keyevent BACK; sleep 5; shot 3-after
 at 1972 982 1972 982; sleep 30; shot 4-story
-for n in 1 2 3 4 5 6; do at 2224 74 2224 74; sleep 9; done; sleep 40; shot 5-play
+for n in 1 2 3 4; do at 2166 74 2166 74; sleep 14; shot 4-skip$n; done; sleep 20; shot 5-play; adb get-state || { echo "the emulator itself is gone"; dmesg 2>/dev/null | tail -3; exit 1; }
 echo "== photo"; at 1940 94 1940 94; sleep 7; shot 6-pause; tap "Photo mode" || at 1568 482 1568 482; sleep 8; shot 6-photo; at 1362 921 1362 921; sleep 9; shot 6-taken; at 599 945 599 945; sleep 10; shot 6-saved; adb shell ls -l /sdcard/Pictures/Everwyn 2>&1 | tail -3
 adb shell dumpsys vibrator_manager 2>/dev/null | grep -m3 everwyn; [ "$1" -ge 30 ] || true
 errors
