@@ -1,12 +1,12 @@
 {
-  "version": "0.37.0",
-  "build": 3700,
+  "version": "0.37.1",
+  "build": 3701,
   "shell": 2,
   "important": 3400,
-  "manifest": "1c636bbcb021ffdd87ca395f2701a7b50e8c67297f3aa5180128bfd94d93cd49",
-  "file": "everwyn-0.37.0.zip",
-  "size": 36057753,
-  "sha256": "df8829af6bf6d4d401b36c78a8f09c15bbd9933ef52e82a842b1fb272a0952d9",
+  "manifest": "247ae2ec4208533b5ef1b2d48ad38acbd89d2063949bb1c7beddae286736b041",
+  "file": "everwyn-0.37.1.zip",
+  "size": 36058049,
+  "sha256": "4743f8896a3ebcfa4beac29d212213dc1f9715c9b3cab8754f0418b95a15c025",
   "notes": {
     "id": "Wajah baru untuk seluruh dunia: map, pohon, tebing, rumah, karakter, rambut, menu utama, dan lobi digambar ulang. Ransel menunjukkan apa yang sedang dipakai dan gunanya. Mode main bareng baru: Lentera Terakhir, pertahankan satu cahaya dari gelombang musuh dan bangun pertahanan di antaranya. Tiap ras punya gaya dash sendiri. Monster dan boss sedikit lebih kuat. Toko punya kategori baru: efek kill, animasi kalah, dan bingkai layar.",
     "en": "A new face for the whole world: maps, trees, cliffs, houses, characters, hair, main menu and lobby are drawn anew. The backpack shows what you use and what it does. A new way to play together: The Last Lantern, hold one light against waves and build between them. Every kith has its own dash. Monsters and guardians are a little stronger. The shop has new shelves: last blows, farewells and screen frames."
