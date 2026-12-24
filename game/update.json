@@ -1,14 +1,14 @@
 {
-  "version": "0.39.0",
-  "build": 3900,
+  "version": "0.40.0",
+  "build": 4000,
   "shell": 2,
   "important": 3400,
-  "manifest": "58e36d28de76fef082cb68d1dcbcebcf050e0fbd8efb48991df3468506bf56ca",
-  "file": "everwyn-0.39.0.zip",
-  "size": 47610096,
-  "sha256": "048fe78c881b8592582d7052a2184b9535e9d60d71595d71994f9c0e5ca254f1",
+  "manifest": "4ac23416ef11bb224ac428fa0810436eac863ad7993c242acd99489266262c9e",
+  "file": "everwyn-0.40.0.zip",
+  "size": 59179111,
+  "sha256": "d82bf10632cf583091b8a29ce4213bc6c6931bd3f9ceaa71201be9d1d46be1ac",
   "notes": {
-    "id": "Perbaikan tampilan. Menu utama sekarang ramping, semua tombolnya terbaca, dan kotak bicara kembali di bawah dengan wajah karakternya. Tombol terasa lebih lembut saat ditekan. Semua bangunan digambar ulang seukuran penghuninya: pintunya setinggi orang, dan tiap wilayah punya bentuk sendiri, dari rumah tinggi bertingkat tiga, pondok jerami bundar, rumah panjang bersalju, rumah jamur, rumah panggung, sampai rumah dari lambung kapal.",
-    "en": "Better screens. The title menu is slim again with every button readable, and the talk box is back at the bottom with the speaker's face. Buttons press more softly. Every building is drawn anew at the size of the people in it: doors are as tall as a person, and each land builds its own way, from three-storey townhouses, round thatched huts, snowy longhouses, mushroom houses and stilt houses to homes made of ship hulls."
+    "id": "Pembaruan besar. Tujuh desa kecil baru, satu di setiap negeri, masing-masing dengan bentuk rumah, dua penduduk, pertengkaran, dan puzzle sendiri. Pilihanmu mengubah desanya, dan semuanya bertemu di satu meja pada akhirnya. Main bareng: pilih role dan ras saat masuk room, kumpulkan Veil Mark dari monster dan boss, lalu belanja di kereta pasar malam yang muncul di tempat acak: senjata, barang, dan tujuh hewan tunggangan. Kebun: 22 tanaman dengan lima tahap tumbuh, mutasi, tanah yang bisa disuburkan, rumah kaca, penyiram, kebun jamur di ruang bawah tanah, masakan dan ramuan baru, dan Maelis si ahli tanaman. Toko: 16 kostum baru dengan potret lukisan dan efek yang lebih kaya. Sepuluh gambar cerita dilukis ulang dan bergerak. Semua orang bergerak dua kali lebih halus, baju penduduk lebih beragam, dan semua suara direkam ulang dengan suara yang lebih alami.",
+    "en": "A big update. Seven new small villages, one in every land, each with its own houses, two people, a quarrel and a puzzle. What you decide changes the place, and in the end all seven sit at one table. With friends: choose your calling and your kith when you enter a room, earn Veil Marks from monsters and guardians, and spend them at a night market wagon that turns up in random places: weapons, supplies and seven animals to ride. Farming: 22 crops with five stages, mutations, soil that can be improved, glass beds, sprinklers, a mushroom garden in the cellar, new meals and potions, and Maelis the botanist. Shop: 16 new costumes with painted portraits and richer effects. Ten story pictures are painted anew, and they move. Everybody moves twice as smoothly, the people of Everwyn dress more differently, and every voice has been recorded again to sound more natural."
   }
 }
