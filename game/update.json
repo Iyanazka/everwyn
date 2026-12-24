@@ -1,14 +1,14 @@
 {
-  "version": "0.41.2",
-  "build": 4102,
+  "version": "0.41.3",
+  "build": 4103,
   "shell": 2,
   "important": 3400,
-  "manifest": "ea102b8abd61a96f324eca37765308fd2ec6a56daad4da14a5f9043e25c1ff20",
-  "file": "everwyn-0.41.2.zip",
-  "size": 59197025,
-  "sha256": "bfc165e9c681fef762fa3ea7fad2b7ec92a41ed4cf20d8ddd1e5d68d443d1bfd",
+  "manifest": "9a818e60a67dcfaf5694e2d7df1d04027e632c91950d7c53c5e4a48554ca9228",
+  "file": "everwyn-0.41.3.zip",
+  "size": 58415531,
+  "sha256": "60d85839914e08d8d022bc19b573b7b5832e75c12adf971fceeccd053a952be4",
   "notes": {
-    "id": "Tombol sentuh lebih mudah kena: jari yang sedikit meleset tetap menekan tombol. Pesan dan tutorial pindah ke atas layar, tidak menutupi karakter. Cutscene panjang yang terputus dilanjutkan dari kalimat terakhir. Bab sekarang 8 ditambah 3 selingan, sama di jurnal, cutscene, simpanan, dan Buku Kenangan. Mirel dan orang lain tidak lagi terjepit di antara pohon, dan musuh misi tidak muncul di tempat yang tidak bisa dicapai. Pilihan 30 atau 60 frame per detik di Settings. Gambar toko dan pesan Menunggu koneksi diperbaiki.",
-    "en": "Touch buttons are easier to hit: a thumb that lands just beside one still presses it. Messages and advice moved to the top of the screen, away from your hero. A long scene that was cut short goes on at the last line you heard. The story now counts 8 chapters and 3 interludes, the same in the journal, the scenes, the saves and the Book of Memories. Mirel and others no longer stand squeezed between trees, and enemies of a mission never appear where nobody can reach them. Choose 30 or 60 frames per second in Settings. Shop pictures and the message about the connection are fixed."
+    "id": "Toko kembali menampilkan model karakter pixel dari game, tanpa potret bergaya anime. Suara semua karakter sekarang sama kerasnya. Menangkis di layar sentuh sedikit lebih mudah.",
+    "en": "The shop shows the pixel figures from the game again, without the anime-style portraits. All voices are now equally loud. A parry on a touch screen is a little easier."
   }
 }
