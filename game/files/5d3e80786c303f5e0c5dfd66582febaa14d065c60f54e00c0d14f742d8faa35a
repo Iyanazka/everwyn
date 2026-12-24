@@ -2,12 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Play Everwyn, a Free Browser RPG</title>
-<meta name="description" content="Start Everwyn in your browser: a free pixel art action RPG for phone and PC. Your progress is saved by itself.">
-<meta name="everwyn-server" content="../api/play.php">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Everwyn"><meta property="og:title" content="Play Everwyn, a Free Browser RPG"><meta property="og:description" content="Start Everwyn in your browser: a free pixel art action RPG for phone and PC. Your progress is saved by itself."><meta property="og:locale" content="en_US">
-<meta property="og:image" content="../img/everwyn-share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Everwyn"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../favicon.ico" sizes="48x48"><link rel="icon" href="../img/icon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="../img/icon-180.png"><link rel="manifest" href="../manifest.webmanifest">
+<title>Everwyn</title>
+<meta name="everwyn-from" content="app"><meta name="everwyn-site" content="https://channeliyan.web.id/everwyn/"><meta name="everwyn-config" content="https://raw.githubusercontent.com/Iyanazka/everwyn/main/server.json https://cdn.jsdelivr.net/gh/Iyanazka/everwyn@main/server.json">
 <meta name="claude:search" content="Everwyn is a playable top-down pixel-art fantasy action RPG that runs in the browser. Create a hero from eight callings, six kiths and 96 skills, and play an eight-chapter story through a forest, a sunset lake, a burning desert, frozen highlands, a poisoned swamp, a lantern coast, a fallen kingdom and a land made of paper. Seven bosses, companions, crafting, enchanting, a house of your own, 42 achievements and voiced cutscenes. Keyboard, gamepad and touch.">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#14171d">
@@ -31,7 +27,6 @@
 <body>
 <canvas id="game" aria-label="Everwyn game view"></canvas>
 <div id="ui"></div>
-<noscript><p style="position:fixed;inset:0;margin:auto;height:4em;text-align:center">Everwyn needs JavaScript. <a href="../" style="color:#8fe6e0">About the game</a></p></noscript>
-<script data-boot>(function(){var n=0,w=[500,1200,2500,4000,7000,10000];function go(){var s=document.createElement('script');s.type='module';s.src='./assets/index-CGbsAU-7.js'+(n?'?try='+n:'');s.onerror=function(){s.remove();if(n<w.length)setTimeout(go,w[n++]);else{var b=document.createElement('button');b.textContent='Try again / Coba lagi';b.style.cssText='position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);padding:14px 24px;font-size:20px';b.onclick=function(){location.reload()};document.body.appendChild(b)}};document.body.appendChild(s)}go()})()</script>
+<script data-boot>(function(){var n=0,w=[500,1200,2500,4000,7000,10000];function go(){var s=document.createElement('script');s.type='module';s.src='./assets/index-BnICOCYV.js'+(n?'?try='+n:'');s.onerror=function(){s.remove();if(n<w.length)setTimeout(go,w[n++]);else{var b=document.createElement('button');b.textContent='Try again / Coba lagi';b.style.cssText='position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);padding:14px 24px;font-size:20px';b.onclick=function(){location.reload()};document.body.appendChild(b)}};document.body.appendChild(s)}go()})()</script>
 </body>
 </html>

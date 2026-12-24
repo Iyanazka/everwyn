@@ -1,14 +1,14 @@
 {
-  "version": "0.40.0",
-  "build": 4000,
+  "version": "0.40.1",
+  "build": 4001,
   "shell": 2,
   "important": 3400,
-  "manifest": "4ac23416ef11bb224ac428fa0810436eac863ad7993c242acd99489266262c9e",
-  "file": "everwyn-0.40.0.zip",
-  "size": 59179111,
-  "sha256": "d82bf10632cf583091b8a29ce4213bc6c6931bd3f9ceaa71201be9d1d46be1ac",
+  "manifest": "3f995e7062551487620ed8fa8f389089f9c0c674ad58caaac6ed8e95180123a1",
+  "file": "everwyn-0.40.1.zip",
+  "size": 59179205,
+  "sha256": "d532cb599f6fe2f5405608b2cdeae4f8d8ce64cd69db1168ca9c2748e3aab31b",
   "notes": {
-    "id": "Pembaruan besar. Tujuh desa kecil baru, satu di setiap negeri, masing-masing dengan bentuk rumah, dua penduduk, pertengkaran, dan puzzle sendiri. Pilihanmu mengubah desanya, dan semuanya bertemu di satu meja pada akhirnya. Main bareng: pilih role dan ras saat masuk room, kumpulkan Veil Mark dari monster dan boss, lalu belanja di kereta pasar malam yang muncul di tempat acak: senjata, barang, dan tujuh hewan tunggangan. Kebun: 22 tanaman dengan lima tahap tumbuh, mutasi, tanah yang bisa disuburkan, rumah kaca, penyiram, kebun jamur di ruang bawah tanah, masakan dan ramuan baru, dan Maelis si ahli tanaman. Toko: 16 kostum baru dengan potret lukisan dan efek yang lebih kaya. Sepuluh gambar cerita dilukis ulang dan bergerak. Semua orang bergerak dua kali lebih halus, baju penduduk lebih beragam, dan semua suara direkam ulang dengan suara yang lebih alami.",
-    "en": "A big update. Seven new small villages, one in every land, each with its own houses, two people, a quarrel and a puzzle. What you decide changes the place, and in the end all seven sit at one table. With friends: choose your calling and your kith when you enter a room, earn Veil Marks from monsters and guardians, and spend them at a night market wagon that turns up in random places: weapons, supplies and seven animals to ride. Farming: 22 crops with five stages, mutations, soil that can be improved, glass beds, sprinklers, a mushroom garden in the cellar, new meals and potions, and Maelis the botanist. Shop: 16 new costumes with painted portraits and richer effects. Ten story pictures are painted anew, and they move. Everybody moves twice as smoothly, the people of Everwyn dress more differently, and every voice has been recorded again to sound more natural."
+    "id": "Pembaruan besar. Tujuh desa kecil baru, satu di setiap negeri, masing-masing dengan bentuk rumah, dua penduduk, pertengkaran, dan puzzle sendiri. Pilihanmu mengubah desanya, dan semuanya bertemu di satu meja pada akhirnya. Main bareng: pilih role dan ras saat masuk room, kumpulkan Veil Mark dari monster dan boss, lalu belanja di kereta pasar malam yang muncul di tempat acak: senjata, barang, dan tujuh hewan tunggangan. Kebun: 22 tanaman dengan lima tahap tumbuh, mutasi, tanah yang bisa disuburkan, rumah kaca, penyiram, kebun jamur di ruang bawah tanah, masakan dan ramuan baru, dan Maelis si ahli tanaman. Toko: 16 kostum baru dengan potret lukisan dan efek yang lebih kaya. Sepuluh gambar cerita dilukis ulang dan bergerak. Semua orang bergerak dua kali lebih halus, baju penduduk lebih beragam, dan semua suara direkam ulang dengan suara yang lebih alami. Versi 0.40.1: tombol \"Mulai cerita\" tidak lagi kadang diam saat ditekan di sebagian HP.",
+    "en": "A big update. Seven new small villages, one in every land, each with its own houses, two people, a quarrel and a puzzle. What you decide changes the place, and in the end all seven sit at one table. With friends: choose your calling and your kith when you enter a room, earn Veil Marks from monsters and guardians, and spend them at a night market wagon that turns up in random places: weapons, supplies and seven animals to ride. Farming: 22 crops with five stages, mutations, soil that can be improved, glass beds, sprinklers, a mushroom garden in the cellar, new meals and potions, and Maelis the botanist. Shop: 16 new costumes with painted portraits and richer effects. Ten story pictures are painted anew, and they move. Everybody moves twice as smoothly, the people of Everwyn dress more differently, and every voice has been recorded again to sound more natural. Version 0.40.1: the \"Begin the story\" button no longer ignores a tap on some phones."
   }
 }
