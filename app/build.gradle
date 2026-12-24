@@ -28,7 +28,7 @@ android {
     flavorDimensions 'store'
     productFlavors {
         github { dimension 'store'; buildConfigField 'String', 'STORE', '"github"' }
-        play { dimension 'store'; buildConfigField 'String', 'STORE', '"play"' }
+        /* the name that the Play Console gave this app; it can never change again */ play { dimension 'store'; applicationId 'com.kagetsunegames.everwyn'; buildConfigField 'String', 'STORE', '"play"' }
     }
     buildFeatures { buildConfig true }
     signingConfigs {

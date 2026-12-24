@@ -1,14 +1,14 @@
 {
-  "version": "0.41.4",
-  "build": 4104,
+  "version": "0.41.5",
+  "build": 4105,
   "shell": 2,
   "important": 3400,
-  "manifest": "5d864c50a938807cbf597fde12483e09bee13f56b5e8c0bea855547b723a76b6",
-  "file": "everwyn-0.41.4.zip",
-  "size": 58415328,
-  "sha256": "63582b2cce77b2186aacb526c348df4d969647733ea4a784f460be6fa674cc87",
+  "manifest": "2202722fc80602e04b29ed29fee2d5eb6e5290c463df823f86368d484ecf967d",
+  "file": "everwyn-0.41.5.zip",
+  "size": 58415325,
+  "sha256": "5419ed161614f4a5af70ad03d4bc08b3d6be253b9f686847c86892e6b7c475f4",
   "notes": {
-    "id": "Alun-alun Eldergrove lebih lega: patung, gerobak, dan pedagang tidak berkumpul di satu tempat lagi, dan benda serta pohon sudah minggir dari jalan.",
-    "en": "More room in the square of Eldergrove: the statue, the carts and the traders no longer crowd one place, and things and trees have stepped off the roads."
+    "id": "Persiapan untuk Google Play. Tidak ada yang berubah di dalam permainan.",
+    "en": "Preparation for Google Play. Nothing changes in the game itself."
   }
 }
