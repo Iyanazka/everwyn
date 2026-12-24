@@ -3,12 +3,12 @@ Android 11, API 30,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=3900 minSdk=24 targetSdk=36
-    versionName=0.39.0
+    versionCode=4000 minSdk=24 targetSdk=36
+    versionName=0.40.0
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 1479
+TotalTime: 2118
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
 no button: New Journey|New Game
 once more
@@ -31,15 +31,15 @@ press at 1568,482
 press at 1362,921
 press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
-12-24 00:49:08.880  5092  5092 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token '='", source: https://appassets.androidplatform.net/assets/index-Cy4FhLHT.js (1)
-12-24 00:49:12.651  5092  5092 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-24 00:49:12.651  5092  5092 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-24 00:49:12.651  5092  5092 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-24 00:49:12.659  5092  5092 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-24 00:49:12.659  5092  5092 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-24 00:49:12.659  5092  5092 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-24 02:48:15.797  5056  5056 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token '='", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
+12-24 02:48:20.536  5056  5056 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-24 02:48:20.537  5056  5056 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-24 02:48:20.537  5056  5056 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-24 02:48:20.549  5056  5056 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-24 02:48:20.550  5056  5056 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+12-24 02:48:20.550  5056  5056 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
 == the page engine dies
-app 5092, engine 5171 5333
+app 5056, engine 5122 5408
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
-app after: 5092
-after back: 5092
+app after: 5056
+after back: 5056
