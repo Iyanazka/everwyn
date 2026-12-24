@@ -8,7 +8,7 @@ exit 0
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 2517
+TotalTime: 1694
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
 no button: New Journey|New Game
 once more
@@ -31,9 +31,9 @@ press at 1568,482
 press at 1362,921
 press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
-12-24 13:52:00.019  5543  5543 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token '='", source: https://appassets.androidplatform.net/assets/index-Dxww8owl.js (1)
+12-24 13:53:32.452  5319  5319 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token '='", source: https://appassets.androidplatform.net/assets/index-Dxww8owl.js (1)
 == the page engine dies
-app 5543, engine 5601 5833
+app 5319, engine 5387 5645
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
-app after: 5543
-after back: 5543
+app after: 5319
+after back: 5319
