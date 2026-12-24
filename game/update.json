@@ -1,14 +1,14 @@
 {
-  "version": "0.41.3",
-  "build": 4103,
+  "version": "0.41.4",
+  "build": 4104,
   "shell": 2,
   "important": 3400,
-  "manifest": "9a818e60a67dcfaf5694e2d7df1d04027e632c91950d7c53c5e4a48554ca9228",
-  "file": "everwyn-0.41.3.zip",
-  "size": 58415531,
-  "sha256": "60d85839914e08d8d022bc19b573b7b5832e75c12adf971fceeccd053a952be4",
+  "manifest": "5d864c50a938807cbf597fde12483e09bee13f56b5e8c0bea855547b723a76b6",
+  "file": "everwyn-0.41.4.zip",
+  "size": 58415328,
+  "sha256": "63582b2cce77b2186aacb526c348df4d969647733ea4a784f460be6fa674cc87",
   "notes": {
-    "id": "Toko kembali menampilkan model karakter pixel dari game, tanpa potret bergaya anime. Suara semua karakter sekarang sama kerasnya. Menangkis di layar sentuh sedikit lebih mudah.",
-    "en": "The shop shows the pixel figures from the game again, without the anime-style portraits. All voices are now equally loud. A parry on a touch screen is a little easier."
+    "id": "Alun-alun Eldergrove lebih lega: patung, gerobak, dan pedagang tidak berkumpul di satu tempat lagi, dan benda serta pohon sudah minggir dari jalan.",
+    "en": "More room in the square of Eldergrove: the statue, the carts and the traders no longer crowd one place, and things and trees have stepped off the roads."
   }
 }
