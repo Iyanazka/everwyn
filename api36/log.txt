@@ -3,21 +3,21 @@ Android 16, API 36,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=4003 minSdk=24 targetSdk=36
-    versionName=0.40.3
+    versionCode=4100 minSdk=24 targetSdk=36
+    versionName=0.41.0
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 7334
+TotalTime: 5966
 on screen: 
 no button: New Journey|New Game
 once more
 press at 688,504
-on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey Make a hero and begin the story|Play with friends Story, dungeon, guardians and defence, up to 6 players|The Veil Atelier Outfits, weapons and spell looks|Settings|Controls|Credits|Support the developer|Help and support|Sign in to save online
 press at 1977,94
 == keyboard
 press at 1660,275
-keyboard shown: mInputShown=true
+keyboard shown: mInputShown=false
 press at 1972,982
 press at 2166,74
 press at 2166,74
@@ -27,94 +27,53 @@ device
 == photo
 press at 1940,94
 press at 1796,457
-press at 1567,507
+press at 1568,482
 press at 1362,921
 press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
-everwyn tap: touchstart - 115 ms, resting
-everwyn tap: touchend - 115 ms, resting
-everwyn tap: click - 115 ms, resting
-everwyn tap: touchstart New JourneyMake a  232 ms, resting
-everwyn tap: touchend New JourneyMake a  232 ms, resting
-everwyn tap: click New JourneyMake a  220 ms, resting
-everwyn tap: touchstart Name 140 ms, resting
-everwyn tap: touchend Name 155 ms, resting
-everwyn tap: click Name 141 ms, resting
-everwyn tap: click Name 141 ms, resting
-everwyn tap: touchstart - 91 ms, resting
-everwyn tap: touchend - 91 ms, resting
-everwyn tap: click - 122 ms, resting
-everwyn tap: touchstart Begin the story 349 ms, resting
-everwyn tap: touchend Begin the story 345 ms, resting
-everwyn tap: click Begin the story 341 ms, resting
-everwyn tap: touchstart - 246 ms, resting
-everwyn tap: touchend - 245 ms, resting
-everwyn tap: click - 242 ms, resting
-everwyn tap: touchstart Skip 200 ms, resting
-everwyn tap: touchend Skip 205 ms, resting
-everwyn tap: click Skip 208 ms, resting
-everwyn tap: touchstart - 243 ms, resting
-everwyn tap: touchend - 254 ms, resting
-everwyn tap: click Close 245 ms, resting
-everwyn tap: touchstart Close 203 ms, resting
-everwyn tap: touchend Close 204 ms, resting
-everwyn tap: click Close 170 ms, resting
-everwyn tap: touchstart - 255 ms, resting
-everwyn tap: touchend - 259 ms, resting
-everwyn tap: click - 270 ms, resting
-everwyn tap: touchstart - 203 ms, resting
-everwyn tap: touchend - 203 ms, resting
-everwyn tap: click - 205 ms, resting
-everwyn tap: touchstart Photo mode 34 ms, resting
-everwyn tap: touchend Photo mode 42 ms, resting
-everwyn tap: click Photo mode 56 ms, resting
-everwyn tap: touchstart - 166 ms, resting
-everwyn tap: touchend - 166 ms, resting
-everwyn tap: click - 164 ms, resting
-everwyn tap: touchstart - 166 ms, resting
-everwyn tap: touchend - 173 ms, resting
-everwyn tap: click - 170 ms, resting
-12-24 05:52:40.983  2368  2368 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 259 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:52:41.201  2368  2368 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 270 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:52:46.149  2368  2368 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 203 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:52:46.149  2368  2368 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 203 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:52:46.651  2368  2368 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 205 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:52:55.653  2368  2368 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart Photo mode 34 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:52:56.135  2368  2368 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend Photo mode 42 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:52:56.776  2368  2368 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click Photo mode 56 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:53:05.267  2368  2368 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 166 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:53:05.414  2368  2368 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 166 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:53:05.571  2368  2368 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 164 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:53:15.602  2368  2368 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 166 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:53:15.913  2368  2368 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 173 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:53:16.068  2368  2368 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 170 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
+everwyn tap: touchstart - 84 ms, resting
+everwyn tap: touchend - 84 ms, resting
+everwyn tap: click - 84 ms, resting
+everwyn tap: touchstart New JourneyMake a  157 ms, resting
+everwyn tap: touchend New JourneyMake a  157 ms, resting
+everwyn tap: touchstart - 99 ms, resting
+everwyn tap: touchend - 99 ms, resting
+everwyn tap: click - 129 ms, resting
+everwyn tap: touchstart - 139 ms, resting
+everwyn tap: touchend - 134 ms, resting
+everwyn tap: click - 139 ms, resting
+12-24 06:00:53.993  2886  2886 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 84 ms, resting", source: https://appassets.androidplatform.net/assets/index-IZaX6Lxn.js (1)
+12-24 06:00:53.993  2886  2886 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 84 ms, resting", source: https://appassets.androidplatform.net/assets/index-IZaX6Lxn.js (1)
+12-24 06:00:53.994  2886  2886 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 84 ms, resting", source: https://appassets.androidplatform.net/assets/index-IZaX6Lxn.js (1)
+12-24 06:01:59.676  2886  2886 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart New JourneyMake a  157 ms, resting", source: https://appassets.androidplatform.net/assets/index-IZaX6Lxn.js (1)
+12-24 06:01:59.682  2886  2886 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend New JourneyMake a  157 ms, resting", source: https://appassets.androidplatform.net/assets/index-IZaX6Lxn.js (1)
+12-24 06:02:16.097  2886  2886 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 99 ms, resting", source: https://appassets.androidplatform.net/assets/index-IZaX6Lxn.js (1)
+12-24 06:02:16.097  2886  2886 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 99 ms, resting", source: https://appassets.androidplatform.net/assets/index-IZaX6Lxn.js (1)
+12-24 06:02:16.108  2886  2886 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 129 ms, resting", source: https://appassets.androidplatform.net/assets/index-IZaX6Lxn.js (1)
+12-24 06:02:23.191  2886  2886 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 139 ms, resting", source: https://appassets.androidplatform.net/assets/index-IZaX6Lxn.js (1)
+12-24 06:02:23.541  2886  2886 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 134 ms, resting", source: https://appassets.androidplatform.net/assets/index-IZaX6Lxn.js (1)
+12-24 06:02:24.368  2886  2886 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 139 ms, resting", source: https://appassets.androidplatform.net/assets/index-IZaX6Lxn.js (1)
 == the page engine dies
-app 2368, engine 2550 3158
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin|ok
-app after: 2368
-after back: 2368
-      2 everwyn line: 0 
-      2 everwyn line: 200 ok
+app 2886, engine 2981 3526
+on screen: At a glance|Thu, Dec 24|Thu, Dec 24|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages|Chrome|Chrome|Everwyn|Predicted app: Everwyn|Google search|Google app|Voice search|Google Lens
+app after: 2886
+after back: 2886
+      1 everwyn line: 0 
+      1 everwyn line: 200 ok
 == the version for Google Play
 Success
 Performing Streamed Install
 Success
-    versionName=0.40.3
+    versionName=0.41.0
       android.permission.VIBRATE: granted=true
 Status: ok
-TotalTime: 3230
+TotalTime: 3624
 on screen: 
 no button: Settings
 on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey Make a hero and begin the story|Play with friends Story, dungeon, guardians and defence, up to 6 players|The Veil Atelier Outfits, weapons and spell looks|Settings|Controls|Credits|Move my game|Language|EN|ID|ES|ok
 no button: The Veil Atelier
 on screen: At a glance|Thu, Dec 24|Thu, Dec 24|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages|Chrome|Chrome|Everwyn|Predicted app: Everwyn|Google search|Google app|Voice search|Google Lens
-still running: 6827
-12-24 05:55:44.609  6827  6827 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 69 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:55:44.610  6827  6827 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 69 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:55:44.824  6827  6827 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 69 ms, resting", source: https://appassets.androidplatform.net/assets/index-DqHHCzbM.js (1)
-12-24 05:56:36.011  6827  6827 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-24 05:56:36.011  6827  6827 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-24 05:56:36.011  6827  6827 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-24 05:56:36.016  6827  6827 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-24 05:56:36.016  6827  6827 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
-12-24 05:56:36.016  6827  6827 I chromium: [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/40ac1ac94340c1e30137f268a45c6d46.js?tag=addon/rewarded_video (506)
+still running: 6734
+12-24 06:07:35.182  6734  6734 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 67 ms, resting", source: https://appassets.androidplatform.net/assets/index-IZaX6Lxn.js (1)
+12-24 06:07:35.182  6734  6734 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 67 ms, resting", source: https://appassets.androidplatform.net/assets/index-IZaX6Lxn.js (1)
+12-24 06:07:35.182  6734  6734 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 67 ms, resting", source: https://appassets.androidplatform.net/assets/index-IZaX6Lxn.js (1)
