@@ -1,14 +1,14 @@
 {
-  "version": "0.40.2",
-  "build": 4002,
+  "version": "0.40.3",
+  "build": 4003,
   "shell": 2,
   "important": 3400,
-  "manifest": "612b5591cf0f6f59d50e412c8474c4500126385d4c90fd193e7eef02b9e1b93a",
-  "file": "everwyn-0.40.2.zip",
-  "size": 59193885,
-  "sha256": "f3020ed37df69ee64177a6381787e3dbefbbce59b7f4cd7431961b86e10ed88f",
+  "manifest": "4ecfb18717886f90a2d37a7f3bff4d9357bc1662d984a6a8453cca1ae59bddab",
+  "file": "everwyn-0.40.3.zip",
+  "size": 59193172,
+  "sha256": "d54d7abf199032c715631f75564ad98389f558b5a58864585de8825b3e7f2d08",
   "notes": {
-    "id": "Pembaruan besar. Tujuh desa kecil baru, satu di setiap negeri, masing-masing dengan bentuk rumah, dua penduduk, pertengkaran, dan puzzle sendiri. Pilihanmu mengubah desanya, dan semuanya bertemu di satu meja pada akhirnya. Main bareng: pilih role dan ras saat masuk room, kumpulkan Veil Mark dari monster dan boss, lalu belanja di kereta pasar malam yang muncul di tempat acak: senjata, barang, dan tujuh hewan tunggangan. Kebun: 22 tanaman dengan lima tahap tumbuh, mutasi, tanah yang bisa disuburkan, rumah kaca, penyiram, kebun jamur di ruang bawah tanah, masakan dan ramuan baru, dan Maelis si ahli tanaman. Toko: 16 kostum baru dengan potret lukisan dan efek yang lebih kaya. Sepuluh gambar cerita dilukis ulang dan bergerak. Semua orang bergerak dua kali lebih halus, baju penduduk lebih beragam, dan semua suara direkam ulang dengan suara yang lebih alami. Versi 0.40.1: tombol \"Mulai cerita\" tidak lagi kadang diam saat ditekan di sebagian HP. Versi 0.40.2: kantong benih bergambar tanamannya, dan gerbang persediaan di Kingdom tidak lagi terlalu berat.",
-    "en": "A big update. Seven new small villages, one in every land, each with its own houses, two people, a quarrel and a puzzle. What you decide changes the place, and in the end all seven sit at one table. With friends: choose your calling and your kith when you enter a room, earn Veil Marks from monsters and guardians, and spend them at a night market wagon that turns up in random places: weapons, supplies and seven animals to ride. Farming: 22 crops with five stages, mutations, soil that can be improved, glass beds, sprinklers, a mushroom garden in the cellar, new meals and potions, and Maelis the botanist. Shop: 16 new costumes with painted portraits and richer effects. Ten story pictures are painted anew, and they move. Everybody moves twice as smoothly, the people of Everwyn dress more differently, and every voice has been recorded again to sound more natural. Version 0.40.1: the \"Begin the story\" button no longer ignores a tap on some phones. Version 0.40.2: seed bags show what is in them, and the supply gate in the Kingdom is no longer too hard."
+    "id": "Layar tidak bergetar lagi saat berjalan dan berlari, dan dash terasa halus. Setiap ras punya animasi dash sendiri yang baru. Rambut, jubah, dan syal tertiup angin saat berjalan, berlari, dan dash. Cahaya api, lampu, dan petir tidak berkedip cepat lagi. Tombol sentuh sedikit lebih kecil, dan ukuran setiap tombol bisa diatur sendiri. Jalan yang tertutup bangunan sekarang memutar, dan benda tinggi menjadi tembus pandang saat Anda di belakangnya.",
+    "en": "The view no longer trembles while you walk and run, and a dash feels smooth. Every kith has its own new dash. Hair, robes and scarves fly in the wind while you walk, run and dash. Fires, lamps and lightning no longer flicker fast. Touch buttons are a little smaller, and you can size each one yourself. Roads now go around buildings, and tall things turn see-through when you stand behind them."
   }
 }
