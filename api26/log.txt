@@ -3,13 +3,13 @@ Android 8.0.0, API 26,   Current WebView package (name, version): (com.android.c
 Performing Streamed Install
 Success
 exit 0
-    versionCode=3900 minSdk=24 targetSdk=36
-    versionName=0.39.0
+    versionCode=4000 minSdk=24 targetSdk=36
+    versionName=0.40.0
       android.permission.VIBRATE: granted=true
 == start
 failed to clear the 'main' log
 Status: ok
-TotalTime: 1247
+TotalTime: 1337
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
 no button: New Journey|New Game
 once more
@@ -32,23 +32,15 @@ press at 1568,482
 press at 1362,921
 press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
-12-24 00:48:42.465  3761  3761 E AndroidRuntime: 	at com.google.android.gms.gcm.GcmTaskService$zza.zzc(Unknown Source:45)
-12-24 00:48:42.465  3761  3761 E AndroidRuntime: 	at com.google.android.gms.gcm.GcmTaskService$zza.handleMessage(Unknown Source:69)
-12-24 00:48:42.465  3761  3761 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:105)
-12-24 00:48:42.465  3761  3761 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:164)
-12-24 00:48:42.465  3761  3761 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:6541)
-12-24 00:48:42.465  3761  3761 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
-12-24 00:48:42.465  3761  3761 E AndroidRuntime: 	at com.android.internal.os.Zygote$MethodAndArgsCaller.run(Zygote.java:240)
-12-24 00:48:42.465  3761  3761 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:767)
-12-24 00:48:45.087  4375  4375 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
-12-24 00:48:45.087  4375  4375 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
-12-24 00:48:45.087  4375  4375 I chromium: [INFO:CONSOLE(613)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (613)
-12-24 00:48:45.100  4375  4375 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
-12-24 00:48:45.100  4375  4375 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
-12-24 00:48:45.100  4375  4375 I chromium: [INFO:CONSOLE(613)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (613)
+12-24 02:48:32.412  4555  4555 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token ?", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
+12-24 02:48:36.907  4555  4555 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
+12-24 02:48:36.908  4555  4555 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
+12-24 02:48:36.908  4555  4555 I chromium: [INFO:CONSOLE(613)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (613)
+12-24 02:48:36.914  4555  4555 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
+12-24 02:48:36.914  4555  4555 I chromium: [INFO:CONSOLE(612)] "Refused to get unsafe header "X-Afma-Gcache-IsDownloaded"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (612)
+12-24 02:48:36.914  4555  4555 I chromium: [INFO:CONSOLE(613)] "Refused to get unsafe header "X-Afma-Gcache-CachedBytes"", source: https://www.gstatic.com/mysidia/cc986ed3584c7c5c2bc4c6e208aa5cac.js?tag=addon/rewarded_video (613)
 == the page engine dies
-app 4375, engine none
+app 4555, engine none
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
-app after: 4375
-after back: 4375
-12-24 00:48:42.465  3761  3761 E AndroidRuntime: FATAL EXCEPTION: main
+app after: 4555
+after back: 4555
