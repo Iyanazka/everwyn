@@ -3,17 +3,15 @@ Android 15, API 35,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=4000 minSdk=24 targetSdk=36
-    versionName=0.40.0
+    versionCode=4001 minSdk=24 targetSdk=36
+    versionName=0.40.1
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 4767
+TotalTime: 4331
 on screen: 
-no button: New Journey|New Game
-once more
 press at 688,504
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Everwyn|New Journey Make a hero and begin the story|Play with friends Story, dungeon, guardians and defence, up to 6 players|The Veil Atelier Outfits, weapons and spell looks|Settings|Controls|Credits|Move my game|Support the developer|Language
+on screen: Everwyn|Everwyn game view|Saved|Turn left|Change pose|Look closer|Turn right|Surprise me|Calling|Kith|Face|Hair|Clothes|Name
 press at 1977,94
 == keyboard
 press at 1660,275
@@ -31,67 +29,67 @@ press at 1568,482
 press at 1362,921
 press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
-everwyn tap: touchstart - 111 ms, resting
-everwyn tap: touchend - 111 ms, resting
-everwyn tap: click - 111 ms, resting
-everwyn tap: touchstart New JourneyMake a  90 ms, resting
-everwyn tap: touchend New JourneyMake a  67 ms, resting
-everwyn tap: click New JourneyMake a  67 ms, resting
-everwyn tap: touchstart Name 112 ms, resting
-everwyn tap: touchend Name 112 ms, resting
-everwyn tap: click Name 112 ms, resting
-everwyn tap: touchstart - 109 ms, resting
-everwyn tap: touchend - 109 ms, resting
-everwyn tap: click - 138 ms, resting
-everwyn tap: touchstart Begin the story 264 ms, resting
-everwyn tap: touchend Begin the story 278 ms, resting
-everwyn tap: click Begin the story 279 ms, resting
-everwyn tap: touchstart - 162 ms, resting
-everwyn tap: touchend - 162 ms, resting
-everwyn tap: click - 168 ms, resting
-everwyn tap: touchstart - 175 ms, resting
-everwyn tap: touchend - 175 ms, resting
-everwyn tap: click - 174 ms, resting
-everwyn tap: touchstart Skip 191 ms, resting
-everwyn tap: touchend Skip 190 ms, resting
-everwyn tap: click Skip 176 ms, resting
-everwyn tap: touchstart - 198 ms, resting
-everwyn tap: touchend - 198 ms, resting
-everwyn tap: click Close 198 ms, resting
-everwyn tap: touchstart - 126 ms, resting
-everwyn tap: touchend - 135 ms, resting
+everwyn tap: touchstart - 81 ms, resting
+everwyn tap: touchend - 81 ms, resting
+everwyn tap: click - 81 ms, resting
+everwyn tap: touchstart New JourneyMake a  173 ms, resting
+everwyn tap: touchend New JourneyMake a  173 ms, resting
+everwyn tap: click New JourneyMake a  195 ms, resting
+everwyn tap: touchstart Name 164 ms, resting
+everwyn tap: touchend Name 164 ms, resting
+everwyn tap: click Name 164 ms, resting
+everwyn tap: touchstart - 122 ms, resting
+everwyn tap: touchend - 122 ms, resting
+everwyn tap: click - 150 ms, resting
+everwyn tap: touchstart Begin the story 282 ms, resting
+everwyn tap: touchend Begin the story 282 ms, resting
+everwyn tap: click Begin the story 294 ms, resting
+everwyn tap: touchstart - 149 ms, resting
+everwyn tap: touchend - 152 ms, resting
 everwyn tap: click - 153 ms, resting
-everwyn tap: touchstart - 93 ms, resting
-everwyn tap: touchend - 93 ms, resting
-everwyn tap: click - 93 ms, resting
-everwyn tap: touchstart - 77 ms, resting
-everwyn tap: touchend - 91 ms, resting
-everwyn tap: click - 122 ms, resting
-everwyn tap: touchstart - 161 ms, resting
-everwyn tap: touchend - 167 ms, resting
-everwyn tap: click - 183 ms, resting
-everwyn tap: touchstart - 135 ms, resting
-everwyn tap: touchend - 143 ms, resting
-everwyn tap: click - 169 ms, resting
-12-24 02:53:01.637  2548  2548 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 135 ms, resting", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
-12-24 02:53:01.990  2548  2548 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 153 ms, resting", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
-12-24 02:53:06.598  2548  2548 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 93 ms, resting", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
-12-24 02:53:06.599  2548  2548 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 93 ms, resting", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
-12-24 02:53:06.600  2548  2548 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 93 ms, resting", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
-12-24 02:53:15.523  2548  2548 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 77 ms, resting", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
-12-24 02:53:16.001  2548  2548 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 91 ms, resting", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
-12-24 02:53:16.178  2548  2548 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 122 ms, resting", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
-12-24 02:53:24.412  2548  2548 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 161 ms, resting", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
-12-24 02:53:24.746  2548  2548 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 167 ms, resting", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
-12-24 02:53:24.926  2548  2548 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 183 ms, resting", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
-12-24 02:53:34.226  2548  2548 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 135 ms, resting", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
-12-24 02:53:34.796  2548  2548 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 143 ms, resting", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
-12-24 02:53:35.001  2548  2548 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 169 ms, resting", source: https://appassets.androidplatform.net/assets/index-CGbsAU-7.js (1)
+everwyn tap: touchstart - 164 ms, resting
+everwyn tap: touchend - 166 ms, resting
+everwyn tap: click - 171 ms, resting
+everwyn tap: touchstart Skip 180 ms, resting
+everwyn tap: touchend Skip 178 ms, resting
+everwyn tap: click Skip 194 ms, resting
+everwyn tap: touchstart - 193 ms, resting
+everwyn tap: touchend - 184 ms, resting
+everwyn tap: click Close 184 ms, resting
+everwyn tap: touchstart - 29 ms, resting
+everwyn tap: touchend - 46 ms, resting
+everwyn tap: click - 54 ms, resting
+everwyn tap: touchstart - 86 ms, resting
+everwyn tap: touchend - 86 ms, resting
+everwyn tap: click - 106 ms, resting
+everwyn tap: touchstart - 120 ms, resting
+everwyn tap: touchend - 120 ms, resting
+everwyn tap: click - 148 ms, resting
+everwyn tap: touchstart - 124 ms, resting
+everwyn tap: touchend - 124 ms, resting
+everwyn tap: click - 146 ms, resting
+everwyn tap: touchstart - 149 ms, resting
+everwyn tap: touchend - 156 ms, resting
+everwyn tap: click - 156 ms, resting
+12-24 03:16:55.685  2764  2764 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 46 ms, resting", source: https://appassets.androidplatform.net/assets/index-BnICOCYV.js (1)
+12-24 03:16:55.692  2764  2764 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 54 ms, resting", source: https://appassets.androidplatform.net/assets/index-BnICOCYV.js (1)
+12-24 03:17:01.042  2764  2764 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 86 ms, resting", source: https://appassets.androidplatform.net/assets/index-BnICOCYV.js (1)
+12-24 03:17:01.042  2764  2764 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 86 ms, resting", source: https://appassets.androidplatform.net/assets/index-BnICOCYV.js (1)
+12-24 03:17:01.350  2764  2764 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 106 ms, resting", source: https://appassets.androidplatform.net/assets/index-BnICOCYV.js (1)
+12-24 03:17:10.111  2764  2764 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 120 ms, resting", source: https://appassets.androidplatform.net/assets/index-BnICOCYV.js (1)
+12-24 03:17:10.112  2764  2764 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 120 ms, resting", source: https://appassets.androidplatform.net/assets/index-BnICOCYV.js (1)
+12-24 03:17:10.148  2764  2764 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 148 ms, resting", source: https://appassets.androidplatform.net/assets/index-BnICOCYV.js (1)
+12-24 03:17:18.772  2764  2764 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 124 ms, resting", source: https://appassets.androidplatform.net/assets/index-BnICOCYV.js (1)
+12-24 03:17:18.772  2764  2764 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 124 ms, resting", source: https://appassets.androidplatform.net/assets/index-BnICOCYV.js (1)
+12-24 03:17:19.053  2764  2764 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 146 ms, resting", source: https://appassets.androidplatform.net/assets/index-BnICOCYV.js (1)
+12-24 03:17:28.232  2764  2764 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 149 ms, resting", source: https://appassets.androidplatform.net/assets/index-BnICOCYV.js (1)
+12-24 03:17:28.373  2764  2764 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 156 ms, resting", source: https://appassets.androidplatform.net/assets/index-BnICOCYV.js (1)
+12-24 03:17:28.375  2764  2764 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 156 ms, resting", source: https://appassets.androidplatform.net/assets/index-BnICOCYV.js (1)
 == the page engine dies
-app 2548, engine 2632 3233
-on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin
-app after: 2548
-after back: 2548
+app 2764, engine 2878 3177 3512
+on screen: Everwyn|Everwyn game view|Everwyn|Walk where the Veil was broken|Tap to begin|ok
+app after: 2764
+after back: 2764
       2 everwyn line: 0 
       2 everwyn line: 200 ok
 == update by itself
@@ -111,3 +109,4 @@ try 3: everwyn version 0.37.0
 Status: ok
 on screen: 
 try 4: everwyn version 0.37.0
+12-24 03:27:06.464  7227  7239 E AndroidRuntime: FATAL EXCEPTION: UiAutomation
