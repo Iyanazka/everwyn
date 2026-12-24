@@ -1,14 +1,14 @@
 {
-  "version": "0.41.0",
-  "build": 4100,
+  "version": "0.41.1",
+  "build": 4101,
   "shell": 2,
   "important": 3400,
-  "manifest": "516072016753346a107bffc6fe26ada676091f006bf5a6cdba25db3181c0d319",
-  "file": "everwyn-0.41.0.zip",
-  "size": 59195734,
-  "sha256": "ff4f576b8da91415fcccfbaf15ccf5d550e0623341a30eba570622bfd13a0f83",
+  "manifest": "8cbf747d674cc2d1e0c2fc0a4ae13c41df37e94b576632f7b6e15357d0bc02ec",
+  "file": "everwyn-0.41.1.zip",
+  "size": 59197560,
+  "sha256": "9da9844321596c776a1979202a34868d7d5f3cbd6a8d4ba8054ffbeaf3c47631",
   "notes": {
-    "id": "Musik baru: 29 lagu yang dimainkan alat musik sungguhan yang disampel, untuk setiap wilayah, desa, boss, dan adegan. Layar tidak bergetar lagi saat berjalan dan berlari, dan dash terasa halus. Setiap ras punya animasi dash sendiri yang baru. Rambut, jubah, dan syal tertiup angin saat berjalan, berlari, dan dash. Cahaya api, lampu, dan petir tidak berkedip cepat lagi. Tombol sentuh sedikit lebih kecil, dan ukuran setiap tombol bisa diatur sendiri. Jalan yang tertutup bangunan sekarang memutar, dan benda tinggi menjadi tembus pandang saat Anda di belakangnya.",
-    "en": "New music: 29 pieces played by sampled real instruments, for every land, village, boss and scene. The view no longer trembles while you walk and run, and a dash feels smooth. Every kith has its own new dash. Hair, robes and scarves fly in the wind while you walk, run and dash. Fires, lamps and lightning no longer flicker fast. Touch buttons are a little smaller, and you can size each one yourself. Roads now go around buildings, and tall things turn see-through when you stand behind them."
+    "id": "Tombol sentuh lebih mudah kena: jari yang sedikit meleset tetap menekan tombol. Pesan dan tutorial pindah ke atas layar, tidak menutupi karakter. Cutscene panjang yang terputus dilanjutkan dari kalimat terakhir. Bab sekarang 8 ditambah 3 selingan, sama di jurnal, cutscene, simpanan, dan Buku Kenangan. Pilihan 30 atau 60 frame per detik di Settings. Gambar toko dan pesan Menunggu koneksi diperbaiki.",
+    "en": "Touch buttons are easier to hit: a thumb that lands just beside one still presses it. Messages and advice moved to the top of the screen, away from your hero. A long scene that was cut short goes on at the last line you heard. The story now counts 8 chapters and 3 interludes, the same in the journal, the scenes, the saves and the Book of Memories. Choose 30 or 60 frames per second in Settings. Shop pictures and the message about the connection are fixed."
   }
 }
