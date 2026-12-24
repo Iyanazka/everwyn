@@ -85,6 +85,7 @@ final class GameFiles {
             case "png": return "image/png";
             case "webp": return "image/webp";
             case "mp3": return "audio/mpeg";
+            case "ogg": return "audio/ogg";
             case "mp4": return "video/mp4";
             case "woff2": return "font/woff2";
             default: return "application/octet-stream";

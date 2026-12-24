@@ -52,5 +52,11 @@ dependencies {
 }
 
 // Unpacks the game into the app before it is built.
-def unpack = tasks.register('unpackGame', Sync) { from zipTree(rootProject.file("game/${game.file}")); into layout.projectDirectory.dir('src/main/assets/game') }
+// The music is not in the zip. It lies next to it, one file each, named by its content.
+def single = new JsonSlurper().parse(rootProject.file('game/files.json')).findAll { it.key.startsWith('assets/music/') }
+def unpack = tasks.register('unpackGame', Sync) {
+    from zipTree(rootProject.file("game/${game.file}"))
+    single.each { name, about -> from(rootProject.file("game/files/${about[0]}")) { into 'assets/music'; rename { name.substring(name.lastIndexOf('/') + 1) } } }
+    into layout.projectDirectory.dir('src/main/assets/game')
+}
 tasks.named('preBuild') { dependsOn unpack }
