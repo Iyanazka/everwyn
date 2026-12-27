@@ -1,14 +1,14 @@
 {
-  "version": "0.43.0",
-  "build": 4300,
+  "version": "0.49.0",
+  "build": 4900,
   "shell": 2,
   "important": 3400,
-  "manifest": "361b9726a579bf314e70b99802c05582bbe77726798deaab71ccfb551a99ffdf",
-  "file": "everwyn-0.43.0.zip",
-  "size": 67572970,
-  "sha256": "be2a9030c9abce02fb2e886ee4a0421106fff4f83cadc848a41d92447e2eda42",
+  "manifest": "f78e4ff3416b37b838ad48465f7467ed630235a3041f36c5286d5bbe5a8a3509",
+  "file": "everwyn-0.49.0.zip",
+  "size": 67619246,
+  "sha256": "6db1be2fe9558f617653ff888e776904b7964ba3ba780f643da5cea09038f88d",
   "notes": {
-    "id": "Cutscene disusun ulang dari pembuka sampai dua akhir cerita: adegan baru untuk Wren, Corisande, bab enam, dan setiap guardian utama. Cutscene bisa dijeda, dan ada galeri di Book of Memories.",
-    "en": "Scenes restaged from the opening to both endings: new ones for Wren, Corisande, chapter six and every main guardian. Scenes can be paused, and the Book of Memories has a gallery."
+    "id": "Toko kembali di menu utama dan cahaya dunia lebih nyaman, dengan pengaturan Kecerahan. Pembukaan jauh lebih singkat. Wren punya percakapan pribadi, hewan pendamping bisa dielus, dan warga berteduh saat hujan. Musuh lebih cerdik, punya titik lemah, dan boss bisa langsung dihadapi lagi. Cari delapan surat Wendel di seluruh Everwyn.",
+    "en": "The shop is back on the main menu, and the light is easier on the eyes, with a brightness setting. The opening is much shorter. Wren has private talks, companions can be petted, and villagers take shelter from the rain. Enemies are cleverer and have weak spots, and a boss can be faced again at once. Look for Wendel's eight letters across Everwyn."
   }
 }

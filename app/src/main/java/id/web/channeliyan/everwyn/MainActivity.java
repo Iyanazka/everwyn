@@ -218,7 +218,7 @@ public class MainActivity extends Activity {
                     com.google.android.play.core.integrity.IntegrityTokenRequest.Builder b = com.google.android.play.core.integrity.IntegrityTokenRequest.builder().setNonce(nonce);
                     if (project != null && project.matches("\\d{1,20}")) b.setCloudProjectNumber(Long.parseLong(project));
                     com.google.android.play.core.integrity.IntegrityManagerFactory.create(getApplicationContext()).requestIntegrityToken(b.build())
-                        .addOnSuccessListener(r -> tellIntegrity(r.token())).addOnFailureListener(e -> tellIntegrity(""));
+                        .addOnSuccessListener(r -> tellIntegrity(r.token())).addOnFailureListener(e -> tellIntegrity("!" + (e instanceof com.google.android.play.core.integrity.IntegrityServiceException ? ((com.google.android.play.core.integrity.IntegrityServiceException) e).getErrorCode() : 0)));
                 } catch (RuntimeException e) { tellIntegrity(""); }
             });
         }
@@ -375,6 +375,13 @@ public class MainActivity extends Activity {
     public void onBackPressed() {
         if (web == null) { super.onBackPressed(); return; }
         web.evaluateJavascript("!!(window.everwyn&&everwyn.back&&everwyn.back())", r -> { if (!"true".equals(r)) moveTaskToBack(true); });
+    }
+
+    /** The phone runs short of memory: the game lets go of everything that it can draw or load again. */
+    @Override
+    public void onTrimMemory(int level) {
+        super.onTrimMemory(level);
+        if (web != null && level >= TRIM_MEMORY_RUNNING_LOW && level != TRIM_MEMORY_UI_HIDDEN) web.evaluateJavascript("window.everwyn&&everwyn.trim&&everwyn.trim()", null);
     }
 
     @Override
