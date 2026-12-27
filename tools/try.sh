@@ -20,7 +20,7 @@ title; shot 1-menu
 press "New Journey|New Game"; sleep 12; dump | grep -q '"Next' || { echo "once more"; press "New Journey|New Game"; sleep 12; }; words; shot 2-hero
 # The page moves all the time, so the list of buttons often comes back empty. The screen of this phone is always the same size, so the places are known.
 at 1977 94 1977 94; sleep 6; shot 3-name
-echo "== keyboard"; at 1660 275 1660 275; sleep 9; echo "keyboard shown: $(adb shell dumpsys input_method | grep -oE 'mInputShown=(true|false)' | head -1)"; for n in $(seq 16); do adb shell input keyevent 67; done; adb shell input text "Wren"; sleep 4; shot 3-keyboard; adb shell input keyevent BACK; sleep 5; shot 3-after
+echo "== keyboard"; at 1660 275 1660 275; sleep 9; echo "keyboard shown: $(adb shell dumpsys input_method | grep -oE 'mInputShown=(true|false)' | head -1)"; for n in $(seq 16); do adb shell input keyevent 67; done; adb shell input text "Wren"; sleep 4; shot 3-keyboard; [ -n "$(adb shell pidof $P)" ] || { echo "== the app is gone"; adb logcat -d -b all | grep -aE "Killing .*|has died|am_kill|am_proc_died|am_crash|Fatal signal|F DEBUG|WebViewUpdate|installPackage|lowmemorykiller|Force stopping" | tail -45 | cut -c1-260; adb shell dumpsys activity exit-info $P | head -40; }; adb shell input keyevent BACK; sleep 5; shot 3-after
 at 1972 982 1972 982; sleep 30; shot 4-story
 for n in 1 2 3 4; do at 2166 74 2166 74; sleep 14; shot 4-skip$n; done; sleep 20; shot 5-play; adb get-state || { echo "the emulator itself is gone"; dmesg 2>/dev/null | tail -3; exit 1; }
 echo "== photo"; at 1940 94 1940 94; sleep 5; at 1796 457 1796 457; sleep 6; shot 6-pause; tap "Photo mode" || at 1568 482 1568 482; sleep 8; shot 6-photo; at 1362 921 1362 921; sleep 9; shot 6-taken; at 599 945 599 945; sleep 10; shot 6-saved; adb shell ls -l /sdcard/Pictures/Everwyn 2>&1 | tail -3
@@ -37,7 +37,7 @@ if [ "$2" = update ]; then
   adb logcat -d | grep -E "FATAL" | tail -4
 fi
 if [ "$2" = play ] && [ -s play.apk ]; then
-  echo "== the version for Google Play"; adb uninstall $P; adb install play.apk; adb shell dumpsys package $P | grep -E "versionName|VIBRATE: granted" | head -2
-  adb logcat -c; adb shell am start -W -n $P/.MainActivity --ez test true | grep -E "Status|TotalTime"; title; shot 9-play
+  echo "== the version for Google Play"; adb uninstall $P; C=id.web.channeliyan.everwyn; P=com.kagetsunegames.everwyn; adb install play.apk; adb shell dumpsys package $P | grep -E "versionName|VIBRATE: granted" | head -2
+  adb logcat -c; adb shell am start -W -n $P/$C.MainActivity --ez test true | grep -E "Status|TotalTime"; title; shot 9-play
   press "Settings"; sleep 5; words 30; shot 9-settings; adb shell input keyevent BACK; sleep 3; press "The Veil Atelier"; sleep 8; words 30; shot 9-shop; echo "still running: $(adb shell pidof $P)"; errors
 fi
