@@ -1,14 +1,14 @@
 {
-  "version": "0.42.1",
-  "build": 4201,
+  "version": "0.43.0",
+  "build": 4300,
   "shell": 2,
   "important": 3400,
-  "manifest": "dee78831f98b4d1e95d7fe24948fe546126c178933ab7f87b04e4bdd6beb3fb5",
-  "file": "everwyn-0.42.1.zip",
-  "size": 67465634,
-  "sha256": "29227ec17ada31f9e5b6c69cfa1ed7b5c1375e33d0eb751fbb7f96d5c82e30c8",
+  "manifest": "361b9726a579bf314e70b99802c05582bbe77726798deaab71ccfb551a99ffdf",
+  "file": "everwyn-0.43.0.zip",
+  "size": 67572970,
+  "sha256": "be2a9030c9abce02fb2e886ee4a0421106fff4f83cadc848a41d92447e2eda42",
   "notes": {
-    "id": "Cutscene bergerak untuk prolog, semua bab, dan kedua akhir cerita. Boss dan monster lebih detail dengan gerakan baru. Suara alam, langkah kaki, dan pertarungan memakai rekaman asli. Jalan di Eldergrove kembali normal.",
-    "en": "Moving cutscenes for the prologue, every chapter and both endings. More detailed bosses and monsters with new motion. Recorded sounds for nature, footsteps and combat. The roads of Eldergrove are back to normal."
+    "id": "Cutscene disusun ulang dari pembuka sampai dua akhir cerita: adegan baru untuk Wren, Corisande, bab enam, dan setiap guardian utama. Cutscene bisa dijeda, dan ada galeri di Book of Memories.",
+    "en": "Scenes restaged from the opening to both endings: new ones for Wren, Corisande, chapter six and every main guardian. Scenes can be paused, and the Book of Memories has a gallery."
   }
 }
