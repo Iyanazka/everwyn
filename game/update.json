@@ -1,14 +1,14 @@
 {
-  "version": "0.52.0",
-  "build": 5200,
+  "version": "0.53.0",
+  "build": 5300,
   "shell": 2,
   "important": 3400,
-  "manifest": "be71dc065bdd2d1bea022874680c81e978ec76674dfc2cfea682761ceae551e3",
-  "file": "everwyn-0.52.0.zip",
-  "size": 67654994,
-  "sha256": "bd787e9dff0f36bad7277f542c52f323a80912b9c29c5e921a970f46f2676c17",
+  "manifest": "addced39b5663d40fbfa6614e7e1e1ce2107a57bccb11a3e065ee2a3c07f12cc",
+  "file": "everwyn-0.53.0.zip",
+  "size": 68133508,
+  "sha256": "ec0fa55abcfe47a856a6ef2837b7ea0f0629c716389cccec0f5410ebec40a234",
   "notes": {
-    "id": "Progres kini disimpan di dua tempat dan pulih sendiri kalau browser menghapusnya. Kunjungi rumah dan kebun teman, lawan lagi penjaga yang sudah dikalahkan, dan setelah tamat, tempuh lagi jalannya dengan perlengkapanmu. Ada juga tab Aksesibilitas, gelar, set yang mengingat perlengkapan, dan tombol Aku tersangkut.",
-    "en": "Progress is now kept in two places and comes back by itself if the browser loses it. Visit the home and garden of a friend, meet beaten guardians once more, and after the end walk the road again with everything you carry. Also: an Accessibility tab, titles, sets that remember what you wear, and a way out when you are stuck."
+    "id": "Main bareng: jadi tamu di cerita teman tanpa mengubah ceritamu, tanda di tanah, tos dan lentera berdua, tunggu teman sebelum melawan penjaga, sambung ulang otomatis, blokir dan keluarkan pemain. Hadiah tantangan kini tidak bisa hilang atau masuk dua kali. Tanpa iklan. Kursi, ranjang, rak buku dan lonceng di rumah bisa dipakai. Langkah kaki lebih pas, tampilan imersif, dan bantuan setelah tiga kali kalah.",
+    "en": "Together: be a guest in a friend's story without changing your own, signs on the ground, high fives and lanterns for two, wait for friends before a guardian, automatic reconnect, block and remove players. Challenge rewards can no longer be lost or arrive twice. No ads. Chairs, beds, shelves and bells at home can be used. Better footsteps, an immersive display, and help after three defeats."
   }
 }
