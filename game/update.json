@@ -1,14 +1,14 @@
 {
-  "version": "0.50.0",
-  "build": 5000,
+  "version": "0.51.0",
+  "build": 5100,
   "shell": 2,
   "important": 3400,
-  "manifest": "6559df0814f8153d9080c29bfe56d5e49893df2eca4f8fb6f2377b2a9ce2a8bc",
-  "file": "everwyn-0.50.0.zip",
-  "size": 67624596,
-  "sha256": "055d176f5cf6f32b3e0063e07e8f2205de2a22a8fca8943cfc8cae9fed4d90d0",
+  "manifest": "8c04d7cb5c246e2068495fd9c33e828de5b9bab2261e7ed571f44ecf4108ad23",
+  "file": "everwyn-0.51.0.zip",
+  "size": 67637513,
+  "sha256": "df80874467c52c777c10588f66019b18994fbcc02d7637a912ed26fd5b06a38d",
   "notes": {
-    "id": "Lisensi Everwyn: pembelian di Google Play bisa ditautkan ke akunmu, lalu dipakai bermain di aplikasi Android dan browser di semua perangkat. Lihat statusnya di Akun, Lisensi. Progresmu tidak berubah.",
-    "en": "Everwyn licences: a purchase in Google Play can be tied to your account, and then opens the Android app and the browser on every device. See how it stands under Account, Licence. Your progress does not change."
+    "id": "Tas dan peta jauh lebih lengkap: urutkan dan simpan barang, jual atau buat banyak sekaligus, dan lihat asal setiap bahan. Tiga set skill, riwayat obrolan, obrolan otomatis, peta yang bisa diperbesar, musik boss yang ikut berubah tiap fase, dan volume suara antarmuka.",
+    "en": "A much fuller backpack and map: sort and keep things, sell or craft many at once, and see where every material comes from. Three skill sets, a talk history, talks that go on by themselves, a map you can zoom, boss music that changes with each phase, and a volume for interface sounds."
   }
 }
