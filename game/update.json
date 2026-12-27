@@ -1,14 +1,14 @@
 {
-  "version": "0.51.0",
-  "build": 5100,
+  "version": "0.52.0",
+  "build": 5200,
   "shell": 2,
   "important": 3400,
-  "manifest": "8c04d7cb5c246e2068495fd9c33e828de5b9bab2261e7ed571f44ecf4108ad23",
-  "file": "everwyn-0.51.0.zip",
-  "size": 67637513,
-  "sha256": "df80874467c52c777c10588f66019b18994fbcc02d7637a912ed26fd5b06a38d",
+  "manifest": "be71dc065bdd2d1bea022874680c81e978ec76674dfc2cfea682761ceae551e3",
+  "file": "everwyn-0.52.0.zip",
+  "size": 67654994,
+  "sha256": "bd787e9dff0f36bad7277f542c52f323a80912b9c29c5e921a970f46f2676c17",
   "notes": {
-    "id": "Tas dan peta jauh lebih lengkap: urutkan dan simpan barang, jual atau buat banyak sekaligus, dan lihat asal setiap bahan. Tiga set skill, riwayat obrolan, obrolan otomatis, peta yang bisa diperbesar, musik boss yang ikut berubah tiap fase, dan volume suara antarmuka.",
-    "en": "A much fuller backpack and map: sort and keep things, sell or craft many at once, and see where every material comes from. Three skill sets, a talk history, talks that go on by themselves, a map you can zoom, boss music that changes with each phase, and a volume for interface sounds."
+    "id": "Progres kini disimpan di dua tempat dan pulih sendiri kalau browser menghapusnya. Kunjungi rumah dan kebun teman, lawan lagi penjaga yang sudah dikalahkan, dan setelah tamat, tempuh lagi jalannya dengan perlengkapanmu. Ada juga tab Aksesibilitas, gelar, set yang mengingat perlengkapan, dan tombol Aku tersangkut.",
+    "en": "Progress is now kept in two places and comes back by itself if the browser loses it. Visit the home and garden of a friend, meet beaten guardians once more, and after the end walk the road again with everything you carry. Also: an Accessibility tab, titles, sets that remember what you wear, and a way out when you are stuck."
   }
 }
