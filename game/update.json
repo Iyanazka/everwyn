@@ -1,14 +1,14 @@
 {
-  "version": "0.53.0",
-  "build": 5300,
+  "version": "0.54.0",
+  "build": 5400,
   "shell": 2,
   "important": 3400,
-  "manifest": "addced39b5663d40fbfa6614e7e1e1ce2107a57bccb11a3e065ee2a3c07f12cc",
-  "file": "everwyn-0.53.0.zip",
-  "size": 68133508,
-  "sha256": "ec0fa55abcfe47a856a6ef2837b7ea0f0629c716389cccec0f5410ebec40a234",
+  "manifest": "3e807ab0e127fdc0997fdfee1778e238e1ea9a885b71f4b7232d416f880e0d74",
+  "file": "everwyn-0.54.0.zip",
+  "size": 68276001,
+  "sha256": "3140e1f85657f9ba566ebc9ab34c72f93d231d97419da50a030f7a02e0922f70",
   "notes": {
-    "id": "Main bareng: jadi tamu di cerita teman tanpa mengubah ceritamu, tanda di tanah, tos dan lentera berdua, tunggu teman sebelum melawan penjaga, sambung ulang otomatis, blokir dan keluarkan pemain. Hadiah tantangan kini tidak bisa hilang atau masuk dua kali. Tanpa iklan. Kursi, ranjang, rak buku dan lonceng di rumah bisa dipakai. Langkah kaki lebih pas, tampilan imersif, dan bantuan setelah tiga kali kalah.",
-    "en": "Together: be a guest in a friend's story without changing your own, signs on the ground, high fives and lanterns for two, wait for friends before a guardian, automatic reconnect, block and remove players. Challenge rewards can no longer be lost or arrive twice. No ads. Chairs, beds, shelves and bells at home can be used. Better footsteps, an immersive display, and help after three defeats."
+    "id": "Toko: model memakai rambut dan muka sesuai barangnya, dan setiap barang punya efek sendiri. Almanak: kalender, surat warga, pesanan kebun, empat festival, dan peta harta. Desa: warga bekerja, saling mengobrol, dan membangun lagi yang rusak. Main bareng: bantu kebun teman, memancing berdua, dan teka-teki Kenangan yang Retak untuk 2 sampai 6 orang. Tantangan baru: Ingatan Panjang dan sumpah satu lampu. Ayam bernama, resep rahasia, silangan tanaman, galeri, dan koleksi. Perbaikan layar hitam, tutorial, dan tampilan di HP.",
+    "en": "Shop: the models wear the hair and face that belong to each piece, and every piece has an effect of its own. Almanac: calendar, letters, garden orders, four festivals and treasure maps. Villages: people work, talk to each other and build again what was broken. Together: help in a friend’s garden, fish side by side, and the riddle Fractured Memories for 2 to 6. New trials: The Long Memory and the vow of one lamp. Named hens, secret recipes, crossed plants, a gallery and a collection. Fixes for black screens, the tutorial and phone layouts."
   }
 }
