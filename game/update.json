@@ -1,14 +1,14 @@
 {
-  "version": "0.41.5",
-  "build": 4105,
+  "version": "0.42.0",
+  "build": 4200,
   "shell": 2,
   "important": 3400,
-  "manifest": "2202722fc80602e04b29ed29fee2d5eb6e5290c463df823f86368d484ecf967d",
-  "file": "everwyn-0.41.5.zip",
-  "size": 58415325,
-  "sha256": "5419ed161614f4a5af70ad03d4bc08b3d6be253b9f686847c86892e6b7c475f4",
+  "manifest": "5e7a88924b2d11adc1df90109d5cc6619e21d23cdbcd6cf332dd1a0d29f96d99",
+  "file": "everwyn-0.42.0.zip",
+  "size": 67465615,
+  "sha256": "4a7e7a028add30ac4223c669a5fc204ed79a6ce4a65a2c92715ced09d8e67f34",
   "notes": {
-    "id": "Persiapan untuk Google Play. Tidak ada yang berubah di dalam permainan.",
-    "en": "Preparation for Google Play. Nothing changes in the game itself."
+    "id": "Cutscene bergerak untuk prolog, semua bab, dan kedua akhir cerita. Boss dan monster lebih detail dengan gerakan baru. Suara alam, langkah kaki, dan pertarungan memakai rekaman asli. Jalan di Eldergrove kembali normal.",
+    "en": "Moving cutscenes for the prologue, every chapter and both endings. More detailed bosses and monsters with new motion. Recorded sounds for nature, footsteps and combat. The roads of Eldergrove are back to normal."
   }
 }
