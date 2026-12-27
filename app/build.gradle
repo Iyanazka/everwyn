@@ -17,7 +17,7 @@ android {
         versionCode game.build as int
         versionName game.version
         buildConfigField 'int', 'GAME_BUILD', "${game.build}"
-        buildConfigField 'int', 'SHELL', '7'
+        buildConfigField 'int', 'SHELL', '8'
         // AdMob: the real ids come from the repository variables ADMOB_APP and ADMOB_UNIT. Without them, Google's test ads play.
         def admobApp = System.getenv('ADMOB_APP')?.trim() ?: 'ca-app-pub-3940256099942544~3347511713'
         def admobUnit = System.getenv('ADMOB_UNIT')?.trim() ?: 'ca-app-pub-3940256099942544/5224354917'
@@ -30,7 +30,7 @@ android {
         github { dimension 'store'; buildConfigField 'String', 'STORE', '"github"' }
         /* the name that the Play Console gave this app; it can never change again */ play { dimension 'store'; applicationId 'com.kagetsunegames.everwyn'; buildConfigField 'String', 'STORE', '"play"' }
     }
-    buildFeatures { buildConfig true }
+    buildFeatures { buildConfig true; aidl true }
     signingConfigs {
         if (secret) release {
             def at = secret.indexOf(':'), key = layout.buildDirectory.file('key.p12').get().asFile

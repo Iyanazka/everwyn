@@ -210,6 +210,13 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public String pkg() { return getPackageName(); }
 
+        /** Google Play Licensing: did this Google account buy the app? The signed answer goes to the website, which reads it. */
+        @JavascriptInterface
+        public void license(String nonce) {
+            if (!"play".equals(BuildConfig.STORE) || nonce == null || !nonce.matches("\\d{1,18}")) { tellLicense(258, "", ""); return; }
+            runOnUiThread(() -> License.ask(MainActivity.this, Long.parseLong(nonce), MainActivity.this::tellLicense));
+        }
+
         /** Google Play Integrity: Google signs what it knows about this app and phone. The website checks it with Google. */
         @JavascriptInterface
         public void integrity(String nonce, String project) {
@@ -265,6 +272,7 @@ public class MainActivity extends Activity {
         new Thread(() -> saved(write(u, b))).start();
     }
 
+    private void tellLicense(int code, String data, String signature) { runOnUiThread(() -> { if (web != null) web.evaluateJavascript("window.__everwynLicense&&__everwynLicense('" + code + "'," + org.json.JSONObject.quote(data) + "," + org.json.JSONObject.quote(signature) + ")", null); }); }
     private void tellIntegrity(String token) { if (web != null) web.evaluateJavascript("window.__everwynIntegrity&&__everwynIntegrity(" + org.json.JSONObject.quote(token == null ? "" : token) + ")", null); }
 
     private void open(String url) {

@@ -1,14 +1,14 @@
 {
-  "version": "0.49.0",
-  "build": 4900,
+  "version": "0.50.0",
+  "build": 5000,
   "shell": 2,
   "important": 3400,
-  "manifest": "f78e4ff3416b37b838ad48465f7467ed630235a3041f36c5286d5bbe5a8a3509",
-  "file": "everwyn-0.49.0.zip",
-  "size": 67619246,
-  "sha256": "6db1be2fe9558f617653ff888e776904b7964ba3ba780f643da5cea09038f88d",
+  "manifest": "6559df0814f8153d9080c29bfe56d5e49893df2eca4f8fb6f2377b2a9ce2a8bc",
+  "file": "everwyn-0.50.0.zip",
+  "size": 67624596,
+  "sha256": "055d176f5cf6f32b3e0063e07e8f2205de2a22a8fca8943cfc8cae9fed4d90d0",
   "notes": {
-    "id": "Toko kembali di menu utama dan cahaya dunia lebih nyaman, dengan pengaturan Kecerahan. Pembukaan jauh lebih singkat. Wren punya percakapan pribadi, hewan pendamping bisa dielus, dan warga berteduh saat hujan. Musuh lebih cerdik, punya titik lemah, dan boss bisa langsung dihadapi lagi. Cari delapan surat Wendel di seluruh Everwyn.",
-    "en": "The shop is back on the main menu, and the light is easier on the eyes, with a brightness setting. The opening is much shorter. Wren has private talks, companions can be petted, and villagers take shelter from the rain. Enemies are cleverer and have weak spots, and a boss can be faced again at once. Look for Wendel's eight letters across Everwyn."
+    "id": "Lisensi Everwyn: pembelian di Google Play bisa ditautkan ke akunmu, lalu dipakai bermain di aplikasi Android dan browser di semua perangkat. Lihat statusnya di Akun, Lisensi. Progresmu tidak berubah.",
+    "en": "Everwyn licences: a purchase in Google Play can be tied to your account, and then opens the Android app and the browser on every device. See how it stands under Account, Licence. Your progress does not change."
   }
 }
