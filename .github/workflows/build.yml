@@ -19,8 +19,6 @@ jobs:
     env:
       SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
       GH_TOKEN: ${{ github.token }}
-      ADMOB_APP: ${{ vars.ADMOB_APP }}
-      ADMOB_UNIT: ${{ vars.ADMOB_UNIT }}
     steps:
       - uses: actions/checkout@v4
       - name: Check the signing key

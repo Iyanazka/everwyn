@@ -17,12 +17,7 @@ android {
         versionCode game.build as int
         versionName game.version
         buildConfigField 'int', 'GAME_BUILD', "${game.build}"
-        buildConfigField 'int', 'SHELL', '8'
-        // AdMob: the real ids come from the repository variables ADMOB_APP and ADMOB_UNIT. Without them, Google's test ads play.
-        def admobApp = System.getenv('ADMOB_APP')?.trim() ?: 'ca-app-pub-3940256099942544~3347511713'
-        def admobUnit = System.getenv('ADMOB_UNIT')?.trim() ?: 'ca-app-pub-3940256099942544/5224354917'
-        manifestPlaceholders = [admobApp: admobApp]
-        buildConfigField 'String', 'ADMOB_UNIT', "\"${admobUnit}\""
+        buildConfigField 'int', 'SHELL', '9'
     }
     // The same game for two shops. Both fetch new web files of the game by themselves; the app around them is only updated by its shop.
     flavorDimensions 'store'
@@ -47,7 +42,6 @@ android {
 
 dependencies {
     implementation 'com.android.billingclient:billing:8.0.0'
-    implementation 'com.google.android.gms:play-services-ads:23.6.0'
     implementation 'com.google.android.play:integrity:1.4.0'
 }
 

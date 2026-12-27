@@ -170,10 +170,6 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void buy(String product, String account) { if (store != null && product != null && account != null && product.matches("[a-z0-9_.]{1,60}") && account.matches("[a-f0-9]{8,64}")) store.buy(product, account); }
 
-        /** A reward ad. kind is "gacha" or "free"; the shop server learns from AdMob that it was watched. */
-        @JavascriptInterface
-        public void showAd(String kind, String account) { if (store != null && ("gacha".equals(kind) || "free".equals(kind) || kind != null && kind.matches("item:[a-z0-9_]{2,60}")) && account != null && account.matches("[A-Za-z0-9_-]{1,40}")) store.show(kind, account); }
-
         @JavascriptInterface
         public boolean adReady() { return store != null && store.adReady(); }
 
