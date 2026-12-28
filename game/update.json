@@ -1,14 +1,14 @@
 {
-  "version": "0.54.1",
-  "build": 5401,
+  "version": "0.55.0",
+  "build": 5500,
   "shell": 2,
   "important": 3400,
-  "manifest": "4ccbcd082427182bfc5a7e3890f26c65737864795431edd608de1525c8ec2681",
-  "file": "everwyn-0.54.1.zip",
-  "size": 68283720,
-  "sha256": "e7b300492847b2363dce44e85ccf6a636b2d7b3f5b1fa6a067e7fae7f65c134b",
+  "manifest": "ce91abb48a750202f60f6d23877deac1395d1c78a4bb4cdf4fb9d020c05b1e66",
+  "file": "everwyn-0.55.0.zip",
+  "size": 68357123,
+  "sha256": "5fdd6b75a11185108c918adcde310b2122998278d049994c50dc9b3c31806c77",
   "notes": {
-    "id": "Peta kecil lebih besar dan lebih jelas, main bareng tampil di menu utama dengan lobi baru, tombol tas dan skill di layar HP, menu utama lebih rapi.",
-    "en": "A larger, clearer small map, play with friends on the main menu with a new lobby, backpack and skills buttons on phones, and a tidier main menu."
+    "id": "Game jauh lebih ringan di HP lama: dunia digambar per potongan di inti prosesor lain, dan ada grafis Sangat ringan. Hadiah game dari admin sekarang bisa diterima lewat akun atau link.",
+    "en": "Much lighter on old phones: the world is painted in chunks on another core, and there is a Very light graphics level. Gifts of the game now arrive in your account or through a link."
   }
 }
