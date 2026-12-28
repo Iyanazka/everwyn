@@ -1,12 +1,12 @@
 {
-  "version": "0.55.0",
-  "build": 5500,
+  "version": "0.55.1",
+  "build": 5501,
   "shell": 2,
   "important": 3400,
-  "manifest": "ce91abb48a750202f60f6d23877deac1395d1c78a4bb4cdf4fb9d020c05b1e66",
-  "file": "everwyn-0.55.0.zip",
-  "size": 68357123,
-  "sha256": "5fdd6b75a11185108c918adcde310b2122998278d049994c50dc9b3c31806c77",
+  "manifest": "e78c0851d0566158add32a5ac626b78079dc98c4116f9e5bb550d835e794b0d2",
+  "file": "everwyn-0.55.1.zip",
+  "size": 68357115,
+  "sha256": "07a29f1df1f1415634f29a2bd5c9fe66022aa95b931786a1263fce126c1af82f",
   "notes": {
     "id": "Game jauh lebih ringan di HP lama: dunia digambar per potongan di inti prosesor lain, dan ada grafis Sangat ringan. Hadiah game dari admin sekarang bisa diterima lewat akun atau link.",
     "en": "Much lighter on old phones: the world is painted in chunks on another core, and there is a Very light graphics level. Gifts of the game now arrive in your account or through a link."
