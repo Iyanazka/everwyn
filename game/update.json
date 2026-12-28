@@ -1,14 +1,14 @@
 {
-  "version": "0.54.0",
-  "build": 5400,
+  "version": "0.54.1",
+  "build": 5401,
   "shell": 2,
   "important": 3400,
-  "manifest": "3e807ab0e127fdc0997fdfee1778e238e1ea9a885b71f4b7232d416f880e0d74",
-  "file": "everwyn-0.54.0.zip",
-  "size": 68276001,
-  "sha256": "3140e1f85657f9ba566ebc9ab34c72f93d231d97419da50a030f7a02e0922f70",
+  "manifest": "4ccbcd082427182bfc5a7e3890f26c65737864795431edd608de1525c8ec2681",
+  "file": "everwyn-0.54.1.zip",
+  "size": 68283720,
+  "sha256": "e7b300492847b2363dce44e85ccf6a636b2d7b3f5b1fa6a067e7fae7f65c134b",
   "notes": {
-    "id": "Toko: model memakai rambut dan muka sesuai barangnya, dan setiap barang punya efek sendiri. Almanak: kalender, surat warga, pesanan kebun, empat festival, dan peta harta. Desa: warga bekerja, saling mengobrol, dan membangun lagi yang rusak. Main bareng: bantu kebun teman, memancing berdua, dan teka-teki Kenangan yang Retak untuk 2 sampai 6 orang. Tantangan baru: Ingatan Panjang dan sumpah satu lampu. Ayam bernama, resep rahasia, silangan tanaman, galeri, dan koleksi. Perbaikan layar hitam, tutorial, dan tampilan di HP.",
-    "en": "Shop: the models wear the hair and face that belong to each piece, and every piece has an effect of its own. Almanac: calendar, letters, garden orders, four festivals and treasure maps. Villages: people work, talk to each other and build again what was broken. Together: help in a friend’s garden, fish side by side, and the riddle Fractured Memories for 2 to 6. New trials: The Long Memory and the vow of one lamp. Named hens, secret recipes, crossed plants, a gallery and a collection. Fixes for black screens, the tutorial and phone layouts."
+    "id": "Peta kecil lebih besar dan lebih jelas, main bareng tampil di menu utama dengan lobi baru, tombol tas dan skill di layar HP, menu utama lebih rapi.",
+    "en": "A larger, clearer small map, play with friends on the main menu with a new lobby, backpack and skills buttons on phones, and a tidier main menu."
   }
 }
