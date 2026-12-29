@@ -3,7 +3,7 @@ name: Build Android app
 on:
   push:
     branches: [main]
-    paths: ['app/**', 'game/**', '*.gradle', 'gradle.properties', 'tools/icon.sh', '.github/workflows/build.yml']
+    paths: ['app/**', 'game/**', '*.gradle', 'gradle.properties', 'tools/icon.sh', 'tools/aab.sh', '.github/workflows/build.yml']
   workflow_dispatch:
 
 permissions:
@@ -47,15 +47,23 @@ jobs:
         with:
           gradle-version: '8.14.3'
       - run: gradle :app:assembleGithubRelease :app:bundlePlayRelease --no-daemon --stacktrace
+      - name: Put the file for Google Play where only the maker can open it
+        env:
+          PRIVATE_TOKEN: ${{ secrets.PRIVATE_TOKEN }}
+        run: bash tools/aab.sh app/build/outputs/bundle/playRelease/app-play-release.aab "v$(jq -r .version game/update.json)"
       - name: Publish the release
         run: |
           v="v$(jq -r .version game/update.json)"
           cp app/build/outputs/apk/github/release/app-github-release.apk Everwyn.apk
-          cp app/build/outputs/bundle/playRelease/app-play-release.aab Everwyn-PlayStore.aab
           jq -r '.notes.id' game/update.json > notes.md
-          printf '\nUnduh **Everwyn.apk** di bawah, lalu buka filenya di HP Android. File .aab hanya untuk diunggah pembuat game ke Play Console.\n' >> notes.md
+          printf '\nUnduh **Everwyn.apk** di bawah, lalu buka filenya di HP Android.\n' >> notes.md
           if gh release view "$v" >/dev/null 2>&1; then
-            gh release upload "$v" Everwyn.apk Everwyn-PlayStore.aab --clobber
+            gh release upload "$v" Everwyn.apk --clobber
           else
-            gh release create "$v" Everwyn.apk Everwyn-PlayStore.aab --title "Everwyn ${v#v}" --notes-file notes.md --latest
+            gh release create "$v" Everwyn.apk --title "Everwyn ${v#v}" --notes-file notes.md --latest
           fi
+      # Older releases still had it. Only .aab files go; the APKs and the releases stay.
+      - name: Take the files for Google Play out of the public releases
+        run: |
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[].assets[] | select(.name | endswith(".aab")) | .id' > ids.txt
+          while read -r id; do gh api -X DELETE "repos/$GITHUB_REPOSITORY/releases/assets/$id" && echo "removed $id"; done < ids.txt

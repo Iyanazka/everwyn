@@ -13,6 +13,6 @@ Aplikasi cukup dipasang sekali. Saat ada versi baru, game menawarkan pembaruan s
 - `app/`: aplikasi Android kecil yang menampilkan game
 - `game/`: game versi terbaru dan `update.json`, yang dibaca aplikasi untuk mengetahui ada pembaruan
 - `server.json`: alamat situs game. Kalau situs pindah, cukup ubah alamat di file ini
-- `.github/workflows/build.yml`: membuat `Everwyn.apk` dan `Everwyn-PlayStore.aab` (untuk Play Console) setiap kali isi repo berubah
+- `.github/workflows/build.yml`: membuat `Everwyn.apk` setiap kali isi repo berubah
 
 Pembuatan APK membutuhkan secret `SIGNING_KEY` di repo ini.

@@ -1,14 +1,14 @@
 {
-  "version": "0.57.0",
-  "build": 5700,
+  "version": "0.57.1",
+  "build": 5701,
   "shell": 2,
   "important": 5700,
-  "manifest": "cbe07acbbf888f07712d7865cff4c1b4d8c8b3c0d4286f2dc64ce5e2ffda8548",
-  "file": "everwyn-0.57.0.zip",
-  "size": 68442566,
-  "sha256": "f34a06a6930dc2b43d3df3c07c9626add2a9088bea43a6c966ed0aed5340ddae",
+  "manifest": "67b66f99e607e246844fc23cf23cb51581ce0661696307bb4933040f4564fb36",
+  "file": "everwyn-0.57.1.zip",
+  "size": 68442572,
+  "sha256": "231d5b541eed2da104bdc704567b03b361ad6fa16397d47f4393249c821c48b6",
   "notes": {
-    "id": "Event dan perbaikan kecil sekarang bisa datang tanpa memperbarui game, juga tetap jalan saat offline. Ada halaman Kabar (Lainnya, Kabar) dengan gambar, tautan, dan tombol. Kamu bisa mengaktifkan notifikasi untuk info penting dan memilih suaranya. Di aplikasi Android, notifikasi butuh aplikasi versi 0.57.0.",
-    "en": "Events and small fixes can now arrive without updating the game, and keep working offline. There is a News page (Extras, News) with pictures, links and buttons. You can turn on notifications for important news and choose their sound. In the Android app, notifications need app version 0.57.0."
+    "id": "Ikon baru untuk aplikasi Android.",
+    "en": "A new icon for the Android app."
   }
 }

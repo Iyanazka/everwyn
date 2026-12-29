@@ -41,16 +41,16 @@ jobs:
         run: |
           v=$(gh api "repos/${{ github.repository }}/releases?per_page=30" -q '[.[] | select(.tag_name != "") | .tag_name][1]')
           gh release download "$v" -R ${{ github.repository }} -p Everwyn.apk -O old.apk && echo "${v#v}" > old.txt || echo "no older app"
-      - name: Build an app from the file for Google Play
+      # The file for Google Play is not public, so its version is built here from the same source, with a throwaway key.
+      - uses: actions/setup-java@v4
         if: matrix.more == 'play'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          curl -sSfL -o store.aab https://github.com/${{ github.repository }}/releases/latest/download/Everwyn-PlayStore.aab
-          gh release download 1.18.1 -R google/bundletool -p 'bundletool-all-*.jar' -O bundletool.jar
-          keytool -genkeypair -keystore try.jks -storepass trying -keypass trying -alias a -keyalg RSA -keysize 2048 -validity 30 -dname CN=test
-          java -jar bundletool.jar build-apks --bundle=store.aab --output=store.apks --mode=universal --ks=try.jks --ks-pass=pass:trying --ks-key-alias=a --key-pass=pass:trying
-          unzip -p store.apks universal.apk > play.apk || echo "no Play version"
+        with: { distribution: temurin, java-version: '17' }
+      - uses: gradle/actions/setup-gradle@v4
+        if: matrix.more == 'play'
+        with: { gradle-version: '8.14.3' }
+      - name: Build the version for Google Play
+        if: matrix.more == 'play'
+        run: gradle :app:assemblePlayDebug --no-daemon -q && cp app/build/outputs/apk/play/debug/app-play-debug.apk play.apk || echo "no Play version"
       - uses: reactivecircus/android-emulator-runner@v2
         continue-on-error: true
         with:
