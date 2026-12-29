@@ -3,12 +3,12 @@ Android 11, API 30,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=5505 minSdk=24 targetSdk=36
-    versionName=0.55.5
+    versionCode=57000 minSdk=24 targetSdk=36
+    versionName=0.57.0
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 2168
+TotalTime: 2991
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
 no button: New Journey|New Game
 once more
@@ -31,9 +31,9 @@ press at 1568,482
 press at 1362,921
 press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
-12-29 02:00:17.778  5205  5205 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token '='", source: https://appassets.androidplatform.net/assets/index-B4M4Lr0K.js (1)
+12-29 07:05:23.647  5231  5231 I chromium: [INFO:CONSOLE(1)] "Uncaught SyntaxError: Unexpected token '='", source: https://appassets.androidplatform.net/assets/index-BzshrbJw.js (1)
 == the page engine dies
-app 5205, engine 5313 5599
+app 5231, engine 5285 5622
 on screen: Android System WebView is too old|Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.|CLOSE|UPDATE
-app after: 5205
-after back: 5205
+app after: 5231
+after back: 5231
