@@ -1,14 +1,14 @@
 {
-  "version": "0.55.2",
-  "build": 5502,
+  "version": "0.55.3",
+  "build": 5503,
   "shell": 2,
   "important": 3400,
-  "manifest": "a6590fc45947b8361d1d448faeb936daa4fe9c0f244a4702e703ec89531c34eb",
-  "file": "everwyn-0.55.2.zip",
-  "size": 68357438,
-  "sha256": "bf54e28703585966d3510a33aa1b8737f604a3e68125a1364894a15cfb2b6fb7",
+  "manifest": "412b56a0fa0c98a4647afc009cc564ad060bc06cde2a6c86991a7b31da103bf7",
+  "file": "everwyn-0.55.3.zip",
+  "size": 68357448,
+  "sha256": "872b767dcf6eea7f947ce3d7302715d857633288068a28c310b50d9a92fff467",
   "notes": {
-    "id": "Main bareng diperbaiki: slime tidak lagi terus bertambah, musuh yang tumbang hanya meledak atau membelah sekali, dan tulisan menunggu teman hilang saat penjaga sudah bangun. Hadiah Play Store langsung membuka Google Play.",
-    "en": "Playing together is fixed: slimes no longer keep multiplying, a fallen enemy bursts or splits only once, and the waiting line disappears once the guardian is awake. Play Store gifts now open Google Play directly."
+    "id": "Main bareng diperbaiki: slime tidak lagi terus bertambah, musuh yang tumbang hanya meledak atau membelah sekali, dan tulisan menunggu teman hilang saat penjaga sudah bangun. Hadiah Play Store langsung membuka Google Play. Ada halaman khusus tester.",
+    "en": "Playing together is fixed: slimes no longer keep multiplying, a fallen enemy bursts or splits only once, and the waiting line disappears once the guardian is awake. Play Store gifts now open Google Play directly. Testers have pages of their own."
   }
 }
