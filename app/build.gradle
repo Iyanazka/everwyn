@@ -14,7 +14,8 @@ android {
         applicationId 'id.web.channeliyan.everwyn'
         minSdk 24
         targetSdk 36
-        versionCode game.build as int
+        // Ten numbers for every version of the game: the last digit counts the builds with a new icon (tools/icon.sh).
+        versionCode((game.build as int) * 10 + Math.min(9, Math.max(0, (System.getenv('APP_ICON_REV') ?: '0').isInteger() ? (System.getenv('APP_ICON_REV') ?: '0') as int : 0)))
         versionName game.version
         buildConfigField 'int', 'GAME_BUILD', "${game.build}"
         buildConfigField 'int', 'SHELL', '10'

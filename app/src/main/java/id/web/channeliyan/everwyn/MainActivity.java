@@ -144,6 +144,10 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void ota(String mode) { if (mode != null && mode.matches("important|all|off")) getSharedPreferences("app", MODE_PRIVATE).edit().putString("ota", mode).apply(); }
 
+        /** Where the bridge program is. It knows the way to updates as well, also when GitHub cannot be reached from this network. */
+        @JavascriptInterface
+        public void home(String bot) { if (bot != null && bot.length() < 300 && bot.matches("https://[A-Za-z0-9.-]+(:\\d+)?/[A-Za-z0-9._~/-]*")) getSharedPreferences("app", MODE_PRIVATE).edit().putString("bot", bot).apply(); }
+
         /** Fetches the newest game now. How it goes arrives in window.everwynUpdate(what, percent). */
         @JavascriptInterface
         public void update() { runOnUiThread(MainActivity.this::updateNow); }
@@ -339,6 +343,8 @@ public class MainActivity extends Activity {
     /** "important", "all" or "off": what is fetched without being asked. The admin page decides, and the game passes it on. */
     private String wanted() { return getSharedPreferences("app", MODE_PRIVATE).getString("ota", "important"); }
 
+    private String bot() { return getSharedPreferences("app", MODE_PRIVATE).getString("bot", ""); }
+
     /** Looks for a newer game now and then. It arrives in the background and is used the next time the app opens. */
     private void checkForUpdate() {
         long now = System.currentTimeMillis();
@@ -346,7 +352,7 @@ public class MainActivity extends Activity {
         lastCheck = now; String want = wanted();
         if ("off".equals(want)) return;
         new Thread(() -> {
-            Updater.Update u = Updater.look();
+            Updater.Update u = Updater.look(bot());
             if (u == null) { lastCheck = 0; return; } // no connection: the next time the game comes back it looks again
             if (u.build <= files.build() || u.shell > BuildConfig.SHELL) return;
             if (!"all".equals(want) && u.important <= files.build()) return; // nothing that matters
@@ -360,7 +366,7 @@ public class MainActivity extends Activity {
         if (updating) return;
         tellUpdate("look", 0);
         new Thread(() -> {
-            Updater.Update u = Updater.look();
+            Updater.Update u = Updater.look(bot());
             runOnUiThread(() -> {
                 if (u == null) tellUpdate("offline", 0);
                 else if (u.shell > BuildConfig.SHELL) tellUpdate("store", 0);
@@ -375,7 +381,7 @@ public class MainActivity extends Activity {
         if (updating || isFinishing() || isDestroyed()) return;
         updating = true; int[] last = { -1 };
         new Thread(() -> {
-            boolean ok = Updater.install(files, u, p -> { if (now && p != last[0]) { last[0] = p; runOnUiThread(() -> tellUpdate("load", p)); } });
+            boolean ok = Updater.install(files, u, bot(), p -> { if (now && p != last[0]) { last[0] = p; runOnUiThread(() -> tellUpdate("load", p)); } });
             runOnUiThread(() -> {
                 updating = false;
                 if (isFinishing() || isDestroyed()) return;

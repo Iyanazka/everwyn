@@ -16,10 +16,22 @@ import java.util.zip.ZipEntry;
 import java.util.zip.ZipInputStream;
 import org.json.JSONObject;
 
-/** Looks for a newer game on GitHub and puts it in place. */
+/**
+ * Looks for a newer game and puts it in place. The list of the newest version is signed by the maker of Everwyn, and names every
+ * file by its SHA-256. So it does not matter who hands it over: the bridge program (ArenHost), GitHub, or a mirror of it.
+ */
 final class Updater {
     /** The same folder in two places: some mobile networks block the first. */
     private static final String[] BASES = { "https://raw.githubusercontent.com/Iyanazka/everwyn/main/game/", "https://cdn.jsdelivr.net/gh/Iyanazka/everwyn@main/game/" };
+    private static final String KEY = "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEArQKrjMDUwRGNzzk1ddoK" +
+        "0eSYDJpXSFY/JBYBZI3A/WlwUkv80EN+R5TZ24TSyNC428kFjB78GW6xa4mY7ZrO" +
+        "XLzs18Aq14hHffXz4i93pzAaA3c/MTJQpT9uoxhiXmQawzyuMmQXb9vTdeBnhJO0" +
+        "fDOG+JMnaHj6EBibFr8F7G0YMfy8+A9T7BExBsJrZah60B2LSqBncCFJZOJmHmb2" +
+        "eI1h+5wNIcBT4GNO0ambSpGCExB9LMOVKB3RzNShQ8i+WuIGbVRQUnao8ny5sIMd" +
+        "3PolPshWhe3JNOqDW3gsEjt7Bv1iCxEnHVUPBJQqe8yiJMr8RMAt1HOBXQyRp+t6" +
+        "5om8nezolWyqm3Sd7wtL4PF9mOJ4nbThAM3BJWogvfZ5m2+CIPS9t/UUBRbdIIk5" +
+        "B/Rwq8wShO/TP1sVH+GKgyUDF5os42T/cucMujqgKC7FNeh1AeJQ+h1UtruWR+um" +
+        "r48v9YwgAkTypLaiSYR6VaYe2wHDUNh/kmo1caVwUUoHAgMBAAE=";
     private static final long MAX_ZIP = 80_000_000L, MAX_FILES = 250_000_000L;
 
     static final class Update { int build, shell, important; String version, file, sha256, notes, manifest; long size; }
@@ -32,18 +44,30 @@ final class Updater {
         return c;
     }
 
+    /** The bridge program first; the files themselves it only points to. */
+    private static String[] bases(String bot) { return bot == null || bot.isEmpty() ? BASES : new String[] { bot + "?op=game&f=", BASES[0], BASES[1] }; }
+
+    private static boolean genuine(String text, String sig) {
+        try {
+            java.security.Signature s = java.security.Signature.getInstance("SHA256withRSA");
+            s.initVerify(java.security.KeyFactory.getInstance("RSA").generatePublic(new java.security.spec.X509EncodedKeySpec(android.util.Base64.decode(KEY, android.util.Base64.DEFAULT))));
+            s.update(text.getBytes("UTF-8")); return s.verify(android.util.Base64.decode(sig, android.util.Base64.DEFAULT));
+        } catch (Exception e) { return false; }
+    }
+
     /** The newest version, or null without a connection. */
-    static Update look() {
-        for (String base : BASES) { Update u = look(base); if (u != null) return u; }
+    static Update look(String bot) {
+        for (String base : bases(bot)) { Update u = one(base); if (u != null) return u; }
         return null;
     }
 
-    private static Update look(String base) {
+    private static Update one(String base) {
         try {
-            HttpURLConnection c = get(base + "update.json");
+            HttpURLConnection c = get(base + "update.sig.json");
             ByteArrayOutputStream o = new ByteArrayOutputStream();
             try (InputStream in = c.getInputStream()) { byte[] b = new byte[4096]; for (int n; (n = in.read(b)) > 0 && o.size() < 65536; ) o.write(b, 0, n); } finally { c.disconnect(); }
-            JSONObject j = new JSONObject(o.toString("UTF-8"));
+            JSONObject w = new JSONObject(o.toString("UTF-8")); if (!genuine(w.getString("m"), w.getString("s"))) return null;
+            JSONObject j = new JSONObject(w.getString("m"));
             Update u = new Update();
             u.build = j.getInt("build"); u.shell = j.optInt("shell", 1); u.important = j.optInt("important", u.build); u.manifest = j.optString("manifest"); u.version = j.getString("version"); u.file = j.getString("file"); u.sha256 = j.getString("sha256"); u.size = j.getLong("size");
             JSONObject notes = j.optJSONObject("notes");
@@ -53,9 +77,9 @@ final class Updater {
     }
 
     /** Only what changed, usually a few megabytes; the whole game when that does not work. */
-    static boolean install(GameFiles files, Update u, Progress p) {
-        if (u.manifest.matches("[a-f0-9]{64}")) for (String base : BASES) if (patch(files, u, p, base)) return true;
-        for (String base : BASES) if (install(files, u, p, base)) return true;
+    static boolean install(GameFiles files, Update u, String bot, Progress p) {
+        if (u.manifest.matches("[a-f0-9]{64}")) for (String base : bases(bot)) if (patch(files, u, p, base)) return true;
+        for (String base : bases(bot)) if (install(files, u, p, base)) return true;
         return false;
     }
 

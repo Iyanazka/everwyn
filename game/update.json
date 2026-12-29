@@ -1,14 +1,14 @@
 {
-  "version": "0.56.0",
-  "build": 5600,
+  "version": "0.57.0",
+  "build": 5700,
   "shell": 2,
-  "important": 5600,
-  "manifest": "1e635e8bf2643ab19ddf693bdfdbd6381942413adb62c39274a51848f2f0c92a",
-  "file": "everwyn-0.56.0.zip",
-  "size": 68439537,
-  "sha256": "1bfa1e80c38b48601f9db7de11b42ec1472be5a62df3ffb3c2e18b04f134b07a",
+  "important": 5700,
+  "manifest": "cbe07acbbf888f07712d7865cff4c1b4d8c8b3c0d4286f2dc64ce5e2ffda8548",
+  "file": "everwyn-0.57.0.zip",
+  "size": 68442566,
+  "sha256": "f34a06a6930dc2b43d3df3c07c9626add2a9088bea43a6c966ed0aed5340ddae",
   "notes": {
-    "id": "Kabar dari tim sekarang punya halaman sendiri (Lainnya, Kabar), dengan gambar, tautan di dalam teks, dan sampai tiga tombol. Kamu bisa mengaktifkan notifikasi untuk info penting dan memilih suaranya: lonceng, kristal, harpa, terompet, lentera, suara bawaan, atau tanpa suara. Di aplikasi Android, notifikasi butuh aplikasi versi 0.56.0.",
-    "en": "News from the team now has a page of its own (Extras, News), with pictures, links in the text and up to three buttons. You can turn on notifications for important news and choose the sound: bell, crystal, harp, horn, lantern, the device's own, or none. In the Android app, notifications need app version 0.56.0."
+    "id": "Event dan perbaikan kecil sekarang bisa datang tanpa memperbarui game, juga tetap jalan saat offline. Ada halaman Kabar (Lainnya, Kabar) dengan gambar, tautan, dan tombol. Kamu bisa mengaktifkan notifikasi untuk info penting dan memilih suaranya. Di aplikasi Android, notifikasi butuh aplikasi versi 0.57.0.",
+    "en": "Events and small fixes can now arrive without updating the game, and keep working offline. There is a News page (Extras, News) with pictures, links and buttons. You can turn on notifications for important news and choose their sound. In the Android app, notifications need app version 0.57.0."
   }
 }

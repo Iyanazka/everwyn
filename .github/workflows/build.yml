@@ -3,7 +3,7 @@ name: Build Android app
 on:
   push:
     branches: [main]
-    paths: ['app/**', 'game/**', '*.gradle', 'gradle.properties', '.github/workflows/build.yml']
+    paths: ['app/**', 'game/**', '*.gradle', 'gradle.properties', 'tools/icon.sh', '.github/workflows/build.yml']
   workflow_dispatch:
 
 permissions:
@@ -21,6 +21,10 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       ADMOB_APP: ${{ vars.ADMOB_APP }}
       ADMOB_UNIT: ${{ vars.ADMOB_UNIT }}
+      # The icon from the admin page (menu Ikon). A build that was asked for there counts one up, because Google Play takes every number once.
+      APP_ICON: ${{ vars.APP_ICON }}
+      APP_ICON_TONE: ${{ vars.APP_ICON_TONE }}
+      APP_ICON_REV: ${{ github.event_name == 'workflow_dispatch' && vars.APP_ICON_REV || '0' }}
     steps:
       - uses: actions/checkout@v4
       - name: Check the signing key
@@ -33,6 +37,8 @@ jobs:
         run: |
           f=$(jq -r .file game/update.json)
           echo "$(jq -r .sha256 game/update.json)  game/$f" | sha256sum -c -
+      - name: Use the icon from the admin page
+        run: bash tools/icon.sh
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
