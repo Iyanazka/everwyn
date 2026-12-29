@@ -1,14 +1,14 @@
 {
-  "version": "0.55.4",
-  "build": 5504,
+  "version": "0.55.5",
+  "build": 5505,
   "shell": 2,
-  "important": 3400,
-  "manifest": "e3f529dc28082e1447bf400c93979ab0ca1aa7281815d99cb5e15c342a6da2a2",
-  "file": "everwyn-0.55.4.zip",
-  "size": 68357436,
-  "sha256": "f085f098e9ec647595834beddc234ec77a12a3f9b4c2e5c4d40ad419bec6db95",
+  "important": 5505,
+  "manifest": "6002a24051cd7d072dc0e757e8d3fe953c6d287ac93ec59aa6b77d6ade7d5164",
+  "file": "everwyn-0.55.5.zip",
+  "size": 68359433,
+  "sha256": "7cecd1f57ff0e683c87875b3b88e81cc069a96ccbc01421ba7b175ca5b460d78",
   "notes": {
-    "id": "Main bareng diperbaiki: slime tidak lagi terus bertambah, musuh yang tumbang hanya meledak atau membelah sekali, dan tulisan menunggu teman hilang saat penjaga sudah bangun. Hadiah Play Store langsung membuka Google Play. Ada halaman khusus tester. Lisensi browser punya halaman beli sendiri.",
-    "en": "Playing together is fixed: slimes no longer keep multiplying, a fallen enemy bursts or splits only once, and the waiting line disappears once the guardian is awake. Play Store gifts now open Google Play directly. Testers have pages of their own. The browser licence has a page of its own."
+    "id": "Login di aplikasi diperbaiki, dan menu utama tidak lagi bertabrakan di HP. Versi Play Store meminta masuk dulu supaya lisensinya langsung aktif. Main bareng juga diperbaiki: slime tidak lagi terus bertambah.",
+    "en": "Signing in works again in the app, and the main menu no longer overlaps on phones. The Play Store version asks you to sign in first, so your licence is active at once. Co-op is fixed too: slimes no longer keep multiplying."
   }
 }
