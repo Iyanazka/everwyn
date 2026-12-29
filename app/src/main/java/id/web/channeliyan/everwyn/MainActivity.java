@@ -44,6 +44,7 @@ public class MainActivity extends Activity {
             p.layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
             getWindow().setAttributes(p);
         }
+        opened(getIntent());
         files = new GameFiles(this);
         frame = new FrameLayout(this);
         setContentView(frame);
@@ -210,6 +211,39 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public String pkg() { return getPackageName(); }
 
+        // Notifications about news (Bells.java). The page passes on where they come from; the player's press turns them on.
+        @JavascriptInterface
+        public void notices(String config) { if (config != null && config.length() < 6000) Bells.configure(getApplicationContext(), config); }
+
+        /** "on", "off", or "blocked" when the phone does not allow them. Changes arrive in window.everwynNotices(state). */
+        @JavascriptInterface
+        public String noticeState() { return Bells.state(MainActivity.this); }
+
+        @JavascriptInterface
+        public void noticeOn(String sound) {
+            runOnUiThread(() -> {
+                Bells.want(getApplicationContext(), true, sound);
+                if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission("android.permission.POST_NOTIFICATIONS") != PackageManager.PERMISSION_GRANTED) requestPermissions(new String[] { "android.permission.POST_NOTIFICATIONS" }, 9);
+                else tellBells();
+            });
+        }
+
+        @JavascriptInterface
+        public void noticeOff() { Bells.want(getApplicationContext(), false, null); runOnUiThread(MainActivity.this::tellBells); }
+
+        @JavascriptInterface
+        public void noticeSound(String sound) { Bells.sound(getApplicationContext(), sound); }
+
+        @JavascriptInterface
+        public void noticeTest(String sound) { Bells.sound(getApplicationContext(), sound); Bells.test(getApplicationContext(), sound); }
+
+        @JavascriptInterface
+        public void noticeSettings() { runOnUiThread(() -> { try { startActivity(Bells.settings(MainActivity.this)); } catch (RuntimeException ignored) { /* this phone has no such page */ } }); }
+
+        /** The number of the notice whose notification opened the app, once. */
+        @JavascriptInterface
+        public String noticeOpened() { String s = opened; opened = ""; return s; }
+
         /** Google Play Licensing: did this Google account buy the app? The signed answer goes to the website, which reads it. */
         @JavascriptInterface
         public void license(String nonce) {
@@ -229,6 +263,27 @@ public class MainActivity extends Activity {
                 } catch (RuntimeException e) { tellIntegrity(""); }
             });
         }
+    }
+
+    // ---------- notifications ----------
+    private volatile String opened = "";
+    /** The game while it is in front of the player. */
+    private static volatile MainActivity front;
+
+    private void opened(Intent i) { String s = i == null ? null : i.getStringExtra("kabar"); if (s != null && s.matches("-?\\d{1,18}")) { opened = s; i.removeExtra("kabar"); } }
+
+    @Override
+    protected void onNewIntent(Intent i) {
+        super.onNewIntent(i); opened(i);
+        if (!opened.isEmpty() && web != null) web.evaluateJavascript("!!(window.everwynOpened&&(everwynOpened('" + opened + "'),1))", r -> { if ("true".equals(r)) opened = ""; });
+    }
+
+    private void tellBells() { if (web != null) web.evaluateJavascript("window.everwynNotices&&everwynNotices('" + Bells.state(this) + "')", null); }
+
+    /** Hands a notice to the open game. False when nobody is looking at it. */
+    static boolean told(org.json.JSONObject n) {
+        MainActivity a = front; if (a == null) return false;
+        a.runOnUiThread(() -> { if (a.web != null) a.web.evaluateJavascript("window.everwynNotice&&everwynNotice(" + org.json.JSONObject.quote(n.toString()) + ")", null); }); return true;
     }
 
     // ---------- pictures ----------
@@ -351,6 +406,7 @@ public class MainActivity extends Activity {
     @Override
     public void onRequestPermissionsResult(int code, String[] names, int[] results) {
         super.onRequestPermissionsResult(code, names, results);
+        if (code == 9) { Bells.wake(getApplicationContext()); tellBells(); return; }
         if (code != 7 || asking == null) return;
         PermissionRequest r = asking; asking = null;
         if (results.length > 0 && results[0] == PackageManager.PERMISSION_GRANTED) r.grant(new String[] { PermissionRequest.RESOURCE_AUDIO_CAPTURE }); else r.deny();
@@ -394,6 +450,7 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onPause() {
+        front = null;
         if (web != null) web.onPause();
         if (line != null) line.pause(true);
         super.onPause();
@@ -402,7 +459,9 @@ public class MainActivity extends Activity {
     @Override
     protected void onResume() {
         super.onResume();
+        front = this;
         if (web != null) web.onResume();
+        tellBells(); // the player may come back from the phone's settings
         if (line != null) line.pause(false);
         if (web != null) web.postDelayed(this::checkForUpdate, 12_000); // left open for days, it would never hear of a new version
     }

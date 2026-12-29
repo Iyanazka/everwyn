@@ -4,11 +4,21 @@
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
     <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- news from the team, for players who turn them on in the game -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-feature android:name="android.hardware.microphone" android:required="false" />
-    <application android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:theme="@style/Game" android:allowBackup="true"
+    <application android:name=".App" android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:theme="@style/Game" android:allowBackup="true"
         android:hardwareAccelerated="true" android:usesCleartextTraffic="false" android:appCategory="game" android:isGame="true"
         android:enableOnBackInvokedCallback="false">
         <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="${admobApp}" />
+        <!-- Firebase starts only for players who want notifications (Bells.java) -->
+        <meta-data android:name="firebase_messaging_auto_init_enabled" android:value="false" />
+        <service android:name=".Push" android:exported="false">
+            <intent-filter><action android:name="com.google.firebase.MESSAGING_EVENT" /></intent-filter>
+        </service>
+        <service android:name=".Look" android:exported="false" android:permission="android.permission.BIND_JOB_SERVICE" />
         <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTask" android:screenOrientation="sensorLandscape" android:windowSoftInputMode="adjustResize"
             android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|fontScale|locale|layoutDirection">
             <intent-filter>

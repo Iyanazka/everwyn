@@ -7,6 +7,16 @@
     <string name="webview_title">Android System WebView is too old</string>
     <string name="close">Close</string>
     <string name="webview_old">Please update Android System WebView or Chrome in the Play Store, then open Everwyn again.</string>
+    <string name="bell_channel">News: %1$s</string>
+    <string name="bell_about">Important news, events and updates from the Everwyn team.</string>
+    <string name="bell_test">Notifications work. This is how news from the team will look and sound.</string>
+    <string name="snd_bell">Bell</string>
+    <string name="snd_crystal">Crystal</string>
+    <string name="snd_harp">Harp</string>
+    <string name="snd_horn">Horn</string>
+    <string name="snd_lantern">Lantern</string>
+    <string name="snd_default">Phone sound</string>
+    <string name="snd_silent">No sound</string>
     <style name="Game" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/ink</item>
         <item name="android:colorBackground">@color/night</item>

@@ -4,4 +4,14 @@
     <string name="webview_title">Android System WebView terlalu lama</string>
     <string name="close">Tutup</string>
     <string name="webview_old">Perbarui Android System WebView atau Chrome di Play Store, lalu buka Everwyn lagi.</string>
+    <string name="bell_channel">Kabar: %1$s</string>
+    <string name="bell_about">Info penting, event, dan update dari tim Everwyn.</string>
+    <string name="bell_test">Notifikasi berhasil. Seperti inilah tampilan dan suara kabar dari tim.</string>
+    <string name="snd_bell">Lonceng</string>
+    <string name="snd_crystal">Kristal</string>
+    <string name="snd_harp">Harpa</string>
+    <string name="snd_horn">Terompet</string>
+    <string name="snd_lantern">Lentera</string>
+    <string name="snd_default">Suara HP</string>
+    <string name="snd_silent">Tanpa suara</string>
 </resources>

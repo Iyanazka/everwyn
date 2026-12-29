@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="update_now">Actualizar</string>
+    <string name="webview_title">Android System WebView es demasiado antiguo</string>
+    <string name="close">Cerrar</string>
+    <string name="webview_old">Actualiza Android System WebView o Chrome en Play Store y vuelve a abrir Everwyn.</string>
+    <string name="bell_channel">Noticias: %1$s</string>
+    <string name="bell_about">Noticias importantes, eventos y actualizaciones del equipo de Everwyn.</string>
+    <string name="bell_test">Las notificaciones funcionan. Así se verán y sonarán las noticias del equipo.</string>
+    <string name="snd_bell">Campana</string>
+    <string name="snd_crystal">Cristal</string>
+    <string name="snd_harp">Arpa</string>
+    <string name="snd_horn">Cuerno</string>
+    <string name="snd_lantern">Farol</string>
+    <string name="snd_default">Sonido del teléfono</string>
+    <string name="snd_silent">Sin sonido</string>
+</resources>

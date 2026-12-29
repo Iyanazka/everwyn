@@ -1,14 +1,14 @@
 {
-  "version": "0.55.5",
-  "build": 5505,
+  "version": "0.56.0",
+  "build": 5600,
   "shell": 2,
-  "important": 5505,
-  "manifest": "6002a24051cd7d072dc0e757e8d3fe953c6d287ac93ec59aa6b77d6ade7d5164",
-  "file": "everwyn-0.55.5.zip",
-  "size": 68359433,
-  "sha256": "7cecd1f57ff0e683c87875b3b88e81cc069a96ccbc01421ba7b175ca5b460d78",
+  "important": 5600,
+  "manifest": "1e635e8bf2643ab19ddf693bdfdbd6381942413adb62c39274a51848f2f0c92a",
+  "file": "everwyn-0.56.0.zip",
+  "size": 68439537,
+  "sha256": "1bfa1e80c38b48601f9db7de11b42ec1472be5a62df3ffb3c2e18b04f134b07a",
   "notes": {
-    "id": "Login di aplikasi diperbaiki, dan menu utama tidak lagi bertabrakan di HP. Versi Play Store meminta masuk dulu supaya lisensinya langsung aktif. Main bareng juga diperbaiki: slime tidak lagi terus bertambah.",
-    "en": "Signing in works again in the app, and the main menu no longer overlaps on phones. The Play Store version asks you to sign in first, so your licence is active at once. Co-op is fixed too: slimes no longer keep multiplying."
+    "id": "Kabar dari tim sekarang punya halaman sendiri (Lainnya, Kabar), dengan gambar, tautan di dalam teks, dan sampai tiga tombol. Kamu bisa mengaktifkan notifikasi untuk info penting dan memilih suaranya: lonceng, kristal, harpa, terompet, lentera, suara bawaan, atau tanpa suara. Di aplikasi Android, notifikasi butuh aplikasi versi 0.56.0.",
+    "en": "News from the team now has a page of its own (Extras, News), with pictures, links in the text and up to three buttons. You can turn on notifications for important news and choose the sound: bell, crystal, harp, horn, lantern, the device's own, or none. In the Android app, notifications need app version 0.56.0."
   }
 }
