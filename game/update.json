@@ -1,14 +1,14 @@
 {
-  "version": "0.57.1",
-  "build": 5701,
+  "version": "0.57.2",
+  "build": 5702,
   "shell": 2,
-  "important": 5700,
-  "manifest": "67b66f99e607e246844fc23cf23cb51581ce0661696307bb4933040f4564fb36",
-  "file": "everwyn-0.57.1.zip",
-  "size": 68442572,
-  "sha256": "231d5b541eed2da104bdc704567b03b361ad6fa16397d47f4393249c821c48b6",
+  "important": 5702,
+  "manifest": "59e153a1a118bf9e85a000b32281305d864e7536a6816311a8b2ffa6a875b9f3",
+  "file": "everwyn-0.57.2.zip",
+  "size": 68443608,
+  "sha256": "dc124c0bda8eb1b75de75a65963588ef2d880c76c9d328874ffd98ee53554279",
   "notes": {
-    "id": "Ikon baru untuk aplikasi Android.",
-    "en": "A new icon for the Android app."
+    "id": "Game lebih lancar: grafik terendah tidak lagi dikunci di 30 gambar per detik, menu utama dan toko jauh lebih ringan.",
+    "en": "Smoother: the lightest graphics are no longer held at 30 pictures a second, and the main menu and the shop are much lighter."
   }
 }
