@@ -152,6 +152,10 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void update() { runOnUiThread(MainActivity.this::updateNow); }
 
+        /** The button that closes the game on the page that asks for an update. */
+        @JavascriptInterface
+        public void leave() { runOnUiThread(MainActivity.this::finishAndRemoveTask); }
+
         /** Shows the version that has already been fetched. */
         @JavascriptInterface
         public void restart() { runOnUiThread(() -> { if (!updating && files.waiting() > files.build()) openGame(); }); }
@@ -255,6 +259,29 @@ public class MainActivity extends Activity {
             runOnUiThread(() -> License.ask(MainActivity.this, Long.parseLong(nonce), MainActivity.this::tellLicense));
         }
 
+        /** The phone's own sheet for a Google account ("google") or a passkey ("pkget", "pknew"). The answer arrives in window.__everwynCred(id, ok, text). */
+        @JavascriptInterface
+        public void credential(int id, String kind, String data) {
+            if (kind == null || data == null || data.length() > 20_000) return;
+            runOnUiThread(() -> Keys.ask(MainActivity.this, kind, data, (ok, text) -> runOnUiThread(() -> { if (web != null) web.evaluateJavascript("window.__everwynCred&&__everwynCred(" + id + "," + ok + "," + org.json.JSONObject.quote(text == null ? "" : text) + ")", null); })));
+        }
+
+        /** Opens the Telegram app at the bot. False when no app on this phone knows Telegram's own links. */
+        @JavascriptInterface
+        public boolean telegram(String bot, String start) {
+            if (bot == null || start == null || !bot.matches("\\w{3,40}") || !start.matches("[A-Za-z0-9_-]{1,64}")) return false;
+            try { startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse("tg://resolve?domain=" + bot + "&start=" + start)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); return true; }
+            catch (ActivityNotFoundException e) { return false; }
+        }
+
+        /** What things cost, as Google Play shows it to this player. The answer arrives in __everwynShop.prices({id: text}). */
+        @JavascriptInterface
+        public void prices(String ids) { if (store != null && ids != null && ids.length() < 20_000) store.prices(ids); }
+
+        /** Updates of the app itself through Google Play: "look", "flexible", "immediate" or "finish". The answer arrives in window.everwynAppUpdate(what, percent). */
+        @JavascriptInterface
+        public void appUpdate(String mode) { if (mode != null) runOnUiThread(() -> { if (renew == null) renew = new Renew(MainActivity.this, (what, n) -> { if (web != null) web.evaluateJavascript("window.everwynAppUpdate&&everwynAppUpdate('" + what + "'," + n + ")", null); }); renew.go(mode); }); }
+
         /** Google Play Integrity: Google signs what it knows about this app and phone. The website checks it with Google. */
         @JavascriptInterface
         public void integrity(String nonce, String project) {
@@ -271,6 +298,7 @@ public class MainActivity extends Activity {
 
     // ---------- notifications ----------
     private volatile String opened = "";
+    private Renew renew;
     /** The game while it is in front of the player. */
     private static volatile MainActivity front;
 

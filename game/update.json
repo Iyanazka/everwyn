@@ -1,14 +1,14 @@
 {
-  "version": "0.57.2",
-  "build": 5702,
+  "version": "0.58.0",
+  "build": 5800,
   "shell": 2,
-  "important": 5702,
-  "manifest": "59e153a1a118bf9e85a000b32281305d864e7536a6816311a8b2ffa6a875b9f3",
-  "file": "everwyn-0.57.2.zip",
-  "size": 68443608,
-  "sha256": "dc124c0bda8eb1b75de75a65963588ef2d880c76c9d328874ffd98ee53554279",
+  "important": 5800,
+  "manifest": "d733eaeb116c3b613237f28f44846c21a3c5fa07cae687d164afaf71c6585f4b",
+  "file": "everwyn-0.58.0.zip",
+  "size": 68461538,
+  "sha256": "fa1598d0fcd4c21198745944f6885e8738dc1e789501bd4528ac6965992eada8",
   "notes": {
-    "id": "Game lebih lancar: grafik terendah tidak lagi dikunci di 30 gambar per detik, menu utama dan toko jauh lebih ringan.",
-    "en": "Smoother: the lightest graphics are no longer held at 30 pictures a second, and the main menu and the shop are much lighter."
+    "id": "Jalan lebih halus dan game lebih ringan. Tas, meja enchant, peta, dan menu lain sekarang berbentuk seperti bendanya. Pembuat karakter lebih sederhana, notifikasi item tidak lagi menghalangi, teks NPC mengikuti suaranya, tombol beli diperbaiki, dan masuk lewat Google, Telegram, atau passkey tanpa browser di aplikasi baru.",
+    "en": "Smoother walking and a lighter game. The backpack, the enchanting table, the map and other menus now look like the things they are. A simpler character creator, finds that stay out of the way, words that follow the voice, a buy button that works, and signing in with Google, Telegram or a passkey without a browser in the new app."
   }
 }

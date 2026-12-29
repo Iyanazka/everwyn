@@ -18,7 +18,7 @@ android {
         versionCode((game.build as int) * 10 + Math.min(9, Math.max(0, (System.getenv('APP_ICON_REV') ?: '0').isInteger() ? (System.getenv('APP_ICON_REV') ?: '0') as int : 0)))
         versionName game.version
         buildConfigField 'int', 'GAME_BUILD', "${game.build}"
-        buildConfigField 'int', 'SHELL', '10'
+        buildConfigField 'int', 'SHELL', '11'
         // AdMob: the real ids come from the repository variables ADMOB_APP and ADMOB_UNIT. Without them, Google's test ads play.
         def admobApp = System.getenv('ADMOB_APP')?.trim() ?: 'ca-app-pub-3940256099942544~3347511713'
         def admobUnit = System.getenv('ADMOB_UNIT')?.trim() ?: 'ca-app-pub-3940256099942544/5224354917'
@@ -51,6 +51,11 @@ dependencies {
     implementation 'com.google.android.gms:play-services-ads:23.6.0'
     implementation 'com.google.android.play:integrity:1.4.0'
     implementation 'com.google.firebase:firebase-messaging:24.1.0'
+    // the phone's own sheets for Google accounts and passkeys, and updates through Google Play
+    implementation 'androidx.credentials:credentials:1.5.0'
+    implementation 'androidx.credentials:credentials-play-services-auth:1.5.0'
+    implementation 'com.google.android.libraries.identity.googleid:googleid:1.1.1'
+    implementation 'com.google.android.play:app-update:2.1.0'
 }
 
 // Unpacks the game into the app before it is built.
