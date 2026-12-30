@@ -1,14 +1,14 @@
 {
-  "version": "0.60.0",
-  "build": 6000,
+  "version": "0.60.1",
+  "build": 6001,
   "shell": 2,
-  "important": 6000,
-  "manifest": "39372ce836263d2f6682aabcb6c34810a62bb21eef3bdad216c08bba75f3aba2",
-  "file": "everwyn-0.60.0.zip",
-  "size": 82890007,
-  "sha256": "7867ec276d2662fb7784bcb1217a3c2e5ed102ad63d7f2590def48c18406c97f",
+  "important": 6001,
+  "manifest": "5c3cfa57ba01677c34f158b0cd4e029b49e8453024f9f6a51fd1034ded3a0bf5",
+  "file": "everwyn-0.60.1.zip",
+  "size": 82893544,
+  "sha256": "c8e283fae8c6ed0c9a4cd3529d2a6c620ba67b2b9d52f461a7997fa23afc43d1",
   "notes": {
-    "id": "Menu utama baru di tepi tebing, tampilan lebih kecil dan tenang yang mengikuti keadaan, dan pesan yang tampil bergantian. Tiga tempat baru dengan puzzle, sembilan monster, dan tiga boss. Tiga belas monster mendapat badan sendiri. Puzzle punya tombol ulang dan petunjuk. Di main bareng, gerbang sekarang terbuka untuk semua pemain.",
-    "en": "A new title on the cliff, a smaller and calmer interface that follows what you are doing, and messages that take turns. Three new places with riddles, nine creatures and three guardians. Thirteen monsters got bodies of their own. Riddles can be undone and asked for a hint. Playing together, gates now open for everybody."
+    "id": "Gerakan jalan, serangan, dan percakapan jauh lebih halus. Efek cahaya baru sekarang sama di semua tingkat grafik, jadi gaya lama tidak muncul lagi. Setiap menu punya tombol silang. Masuk dengan Google pindah ke browser sendiri bila cara cepatnya gagal. Iklan dicoba ulang dan alasannya ditampilkan bila tidak ada.",
+    "en": "Walking, fighting and talking move far more smoothly. The new light is the same on every graphics level, so the old look no longer turns up. Every menu has a cross. Google sign-in moves to the browser by itself when the quick way fails. Ads are tried again, and the game says why when there is none."
   }
 }

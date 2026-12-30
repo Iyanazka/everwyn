@@ -49,7 +49,7 @@ final class Store implements PurchasesUpdatedListener {
             billing = BillingClient.newBuilder(activity).setListener(this).enablePendingPurchases(PendingPurchasesParams.newBuilder().enableOneTimeProducts().build()).build();
             connect(null);
         }
-        MobileAds.initialize(activity, status -> load());
+        MobileAds.initialize(activity, status -> activity.runOnUiThread(this::load));
     }
 
     private void connect(Runnable then) {
@@ -121,34 +121,55 @@ final class Store implements PurchasesUpdatedListener {
     private void script(String js) { activity.runOnUiThread(() -> { if (!closed) web.evaluateJavascript(js, null); }); }
 
     // ---------- reward ads ----------
+    /** Google takes an ad back an hour after it was loaded; showing it later fails. */
+    private static final long FRESH = 50 * 60_000L;
+    private final android.os.Handler clock = new android.os.Handler(android.os.Looper.getMainLooper());
+    private long loadedAt; private int misses, tries; private String last = "";
+
+    private boolean fresh() { return ad != null && android.os.SystemClock.elapsedRealtime() - loadedAt < FRESH; }
+    /** Fetches one ad ahead of time. When there is none it asks again later, less and less often. Main thread only. */
     private void load() {
-        if (closed || loading || ad != null) return; loading = true;
-        activity.runOnUiThread(() -> RewardedAd.load(activity, BuildConfig.ADMOB_UNIT, new AdRequest.Builder().build(), new RewardedAdLoadCallback() {
-            @Override public void onAdLoaded(RewardedAd a) { loading = false; ad = a; if (!waiting.isEmpty()) { String[] w = waiting.split("\\|", 2); waiting = ""; show(w[0], w[1]); } }
-            @Override public void onAdFailedToLoad(LoadAdError e) { loading = false; ad = null; if (!waiting.isEmpty()) { String[] w = waiting.split("\\|", 2); waiting = ""; say("ad", w[0], "", false); } }
-        }));
+        if (closed || loading || fresh()) return; loading = true; ad = null;
+        RewardedAd.load(activity, BuildConfig.ADMOB_UNIT, new AdRequest.Builder().build(), new RewardedAdLoadCallback() {
+            @Override public void onAdLoaded(RewardedAd a) {
+                loading = false; ad = a; loadedAt = android.os.SystemClock.elapsedRealtime(); misses = 0; last = "";
+                if (!waiting.isEmpty()) { String[] w = waiting.split("\\|", 2); waiting = ""; show(w[0], w[1]); }
+            }
+            @Override public void onAdFailedToLoad(LoadAdError e) {
+                loading = false; ad = null; last = why(e.getCode(), e.getMessage()); android.util.Log.w("Everwyn", "No ad: " + e);
+                if (!waiting.isEmpty() && ++tries < 3 && !last.startsWith("setup")) { clock.postDelayed(Store.this::load, 1500L * tries); return; } // somebody is looking at the button: ask twice more
+                if (!waiting.isEmpty()) { String[] w = waiting.split("\\|", 2); waiting = ""; tell(w[0], false, last); }
+                misses++; clock.postDelayed(Store.this::load, Math.min(30L << Math.min(5, misses), 900L) * 1000L);
+            }
+        });
     }
-    boolean adReady() { return ad != null; }
+    /** One short word for the page, and Google's own number behind it, so that the makers can look it up. */
+    private static String why(int code, String text) {
+        String t = text == null ? "" : text.toLowerCase(java.util.Locale.ROOT);
+        String w = t.contains("not approved") || t.contains("publisher data") || t.contains("not yet") || code == AdRequest.ERROR_CODE_APP_ID_MISSING || code == AdRequest.ERROR_CODE_INVALID_REQUEST ? "setup" : code == AdRequest.ERROR_CODE_NETWORK_ERROR ? "offline" : code == AdRequest.ERROR_CODE_NO_FILL || code == AdRequest.ERROR_CODE_MEDIATION_NO_FILL ? "none" : "other";
+        return w + ":" + code;
+    }
+    boolean adReady() { return fresh(); }
     /** Shows a reward ad. The account and the kind of reward travel with it to AdMob, which reports them to the shop server. */
     void show(String kind, String account) {
         activity.runOnUiThread(() -> {
-            RewardedAd a = ad;
-            if (a == null) { waiting = kind + "|" + account; load(); return; }
-            ad = null; final boolean[] earned = { false };
+            if (closed) return;
+            if (!fresh()) { waiting = kind + "|" + account; tries = 0; load(); return; }
+            RewardedAd a = ad; ad = null; final boolean[] earned = { false };
             a.setServerSideVerificationOptions(new ServerSideVerificationOptions.Builder().setUserId(account).setCustomData(kind).build());
             a.setFullScreenContentCallback(new FullScreenContentCallback() {
-                @Override public void onAdDismissedFullScreenContent() { say("ad", kind, "", earned[0]); load(); }
-                @Override public void onAdFailedToShowFullScreenContent(AdError e) { say("ad", kind, "", false); load(); }
+                @Override public void onAdDismissedFullScreenContent() { tell(kind, earned[0], earned[0] ? "" : "closed"); load(); }
+                @Override public void onAdFailedToShowFullScreenContent(AdError e) { android.util.Log.w("Everwyn", "Ad not shown: " + e); tell(kind, false, "other:s" + e.getCode()); load(); }
             });
             a.show(activity, reward -> earned[0] = true);
         });
     }
+    private void tell(String kind, boolean ok, String why) { script("window.__everwynShop&&__everwynShop.ad(" + JSONObject.quote(kind) + "," + ok + "," + JSONObject.quote(why) + ")"); }
 
-    /** Tells the page. window.__everwynShop.bought(product, token, ok) or .ad(kind, ok). */
+    /** Tells the page: window.__everwynShop.bought(product, token, ok). */
     private void say(String what, String a, String b, boolean ok) {
-        String js = "bought".equals(what) ? "window.__everwynShop&&__everwynShop.bought(" + JSONObject.quote(a) + "," + JSONObject.quote(b) + "," + ok + ")" : "window.__everwynShop&&__everwynShop.ad(" + JSONObject.quote(a) + "," + ok + ")";
-        activity.runOnUiThread(() -> { if (!closed) web.evaluateJavascript(js, null); });
+        script("window.__everwynShop&&__everwynShop." + what + "(" + JSONObject.quote(a) + "," + JSONObject.quote(b) + "," + ok + ")");
     }
 
-    void close() { closed = true; ad = null; if (billing != null) billing.endConnection(); }
+    void close() { closed = true; ad = null; clock.removeCallbacksAndMessages(null); if (billing != null) billing.endConnection(); }
 }
