@@ -1,14 +1,14 @@
 {
-  "version": "0.59.0",
-  "build": 5900,
+  "version": "0.60.0",
+  "build": 6000,
   "shell": 2,
-  "important": 5900,
-  "manifest": "d9d63c6f0c19d9a17061d9bf66f0d5777fcaa9c617cf5af4c7a7a49438e80d42",
-  "file": "everwyn-0.59.0.zip",
-  "size": 68477027,
-  "sha256": "6633a3e6133fce26dd2ea752e2a6c6091ad92fc1078acbb2e613e619d7a58f9c",
+  "important": 6000,
+  "manifest": "39372ce836263d2f6682aabcb6c34810a62bb21eef3bdad216c08bba75f3aba2",
+  "file": "everwyn-0.60.0.zip",
+  "size": 82890007,
+  "sha256": "7867ec276d2662fb7784bcb1217a3c2e5ed102ad63d7f2590def48c18406c97f",
   "notes": {
-    "id": "Model karakter baru yang menyatu: badan, baju, dan langkah tidak lagi terpotong-potong. Setiap senjata punya tiga combo sendiri. Lobi main bareng bisa dipakai jalan-jalan, tombol chat dan mikrofon lebih kecil, toko lebih hidup, gambar menu utama diam, dan adegan penting tidak bisa dilewati saat pertama kali.",
-    "en": "A new character model that holds together: bodies, clothes and steps no longer fall into pieces. Every weapon has three moves of its own. You can walk about in the lobby, the chat and microphone buttons are smaller, the shop is livelier, the main menu picture stands still, and the great scenes cannot be skipped the first time."
+    "id": "Menu utama baru di tepi tebing, tampilan lebih kecil dan tenang yang mengikuti keadaan, dan pesan yang tampil bergantian. Tiga tempat baru dengan puzzle, sembilan monster, dan tiga boss. Tiga belas monster mendapat badan sendiri. Puzzle punya tombol ulang dan petunjuk. Di main bareng, gerbang sekarang terbuka untuk semua pemain.",
+    "en": "A new title on the cliff, a smaller and calmer interface that follows what you are doing, and messages that take turns. Three new places with riddles, nine creatures and three guardians. Thirteen monsters got bodies of their own. Riddles can be undone and asked for a hint. Playing together, gates now open for everybody."
   }
 }
