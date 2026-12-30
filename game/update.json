@@ -1,14 +1,14 @@
 {
-  "version": "0.60.1",
-  "build": 6001,
+  "version": "0.60.2",
+  "build": 6002,
   "shell": 2,
-  "important": 6001,
-  "manifest": "5c3cfa57ba01677c34f158b0cd4e029b49e8453024f9f6a51fd1034ded3a0bf5",
-  "file": "everwyn-0.60.1.zip",
-  "size": 82893544,
-  "sha256": "c8e283fae8c6ed0c9a4cd3529d2a6c620ba67b2b9d52f461a7997fa23afc43d1",
+  "important": 6002,
+  "manifest": "c80a68be330ba79e3d5ffa8b2114a5c7b73c0b4260d59b1a3583365bf3ea62bf",
+  "file": "everwyn-0.60.2.zip",
+  "size": 82894318,
+  "sha256": "e571184116b02f90026a52dd9247ca8c4f5d054ff4a4834e0827b792583c7489",
   "notes": {
-    "id": "Gerakan jalan, serangan, dan percakapan jauh lebih halus. Efek cahaya baru sekarang sama di semua tingkat grafik, jadi gaya lama tidak muncul lagi. Setiap menu punya tombol silang. Masuk dengan Google pindah ke browser sendiri bila cara cepatnya gagal. Iklan dicoba ulang dan alasannya ditampilkan bila tidak ada.",
-    "en": "Walking, fighting and talking move far more smoothly. The new light is the same on every graphics level, so the old look no longer turns up. Every menu has a cross. Google sign-in moves to the browser by itself when the quick way fails. Ads are tried again, and the game says why when there is none."
+    "id": "Tanda arah misi diperbaiki. Panah sekarang menunjuk ke orang yang harus dijemput, bukan ke tujuan akhirnya, tidak lagi menembus pagar, dan mengikuti urutan lentera rawa. Misi mengantar orang selalu selesai begitu sampai. Pohon menjadi tembus pandang di depan orang yang dicari, dan karakter melangkah memutari tiang.",
+    "en": "The arrow of a mission is fixed. It points to whoever has to be fetched, not to where the walk ends, no longer leads through fences, and keeps to the order of the fen lanterns. Walking somebody home always ends on arrival. Trees turn clear in front of whoever you are looking for, and heroes step around posts."
   }
 }
