@@ -1,14 +1,14 @@
 {
-  "version": "0.58.0",
-  "build": 5800,
+  "version": "0.59.0",
+  "build": 5900,
   "shell": 2,
-  "important": 5800,
-  "manifest": "d733eaeb116c3b613237f28f44846c21a3c5fa07cae687d164afaf71c6585f4b",
-  "file": "everwyn-0.58.0.zip",
-  "size": 68461538,
-  "sha256": "fa1598d0fcd4c21198745944f6885e8738dc1e789501bd4528ac6965992eada8",
+  "important": 5900,
+  "manifest": "d9d63c6f0c19d9a17061d9bf66f0d5777fcaa9c617cf5af4c7a7a49438e80d42",
+  "file": "everwyn-0.59.0.zip",
+  "size": 68477027,
+  "sha256": "6633a3e6133fce26dd2ea752e2a6c6091ad92fc1078acbb2e613e619d7a58f9c",
   "notes": {
-    "id": "Jalan lebih halus dan game lebih ringan. Tas, meja enchant, peta, dan menu lain sekarang berbentuk seperti bendanya. Pembuat karakter lebih sederhana, notifikasi item tidak lagi menghalangi, teks NPC mengikuti suaranya, tombol beli diperbaiki, dan masuk lewat Google, Telegram, atau passkey tanpa browser di aplikasi baru.",
-    "en": "Smoother walking and a lighter game. The backpack, the enchanting table, the map and other menus now look like the things they are. A simpler character creator, finds that stay out of the way, words that follow the voice, a buy button that works, and signing in with Google, Telegram or a passkey without a browser in the new app."
+    "id": "Model karakter baru yang menyatu: badan, baju, dan langkah tidak lagi terpotong-potong. Setiap senjata punya tiga combo sendiri. Lobi main bareng bisa dipakai jalan-jalan, tombol chat dan mikrofon lebih kecil, toko lebih hidup, gambar menu utama diam, dan adegan penting tidak bisa dilewati saat pertama kali.",
+    "en": "A new character model that holds together: bodies, clothes and steps no longer fall into pieces. Every weapon has three moves of its own. You can walk about in the lobby, the chat and microphone buttons are smaller, the shop is livelier, the main menu picture stands still, and the great scenes cannot be skipped the first time."
   }
 }
