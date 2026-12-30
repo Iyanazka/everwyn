@@ -3,79 +3,21 @@ Android 13, API 33,   Current WebView package (name, version): (com.google.andro
 Performing Streamed Install
 Success
 exit 0
-    versionCode=58000 minSdk=24 targetSdk=36
-    versionName=0.58.0
+    versionCode=60010 minSdk=24 targetSdk=36
+    versionName=0.60.1
       android.permission.VIBRATE: granted=true
 == start
 Status: ok
-TotalTime: 2553
+TotalTime: 1857
 on screen: 
-press at 756,531
+press at 593,488
 once more
 no button: New Journey|New Game
-on screen: Tue, Dec 29|Tue, Dec 29|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages|Chrome
+on screen: Everwyn|Everwyn game view|Licence|Everwyn needs a licence here. Sign in with the account that has one, or create an account to get one.|Sign in or create an account|Back|ok
 press at 1977,94
 == keyboard
 press at 1660,275
 keyboard shown: mInputShown=false
-== the app is gone
-12-29 14:38:46.431   478  2480 I ActivityManager: Process com.google.android.apps.maps:server_recovery_process (pid 6781) has died: fg  RCVR
-12-29 14:38:46.431   478  2480 I am_proc_died: [0,6781,com.google.android.apps.maps:server_recovery_process,0,11]
-12-29 14:38:46.664   478  2480 I ActivityManager: Process com.google.android.apps.maps:server_recovery_process (pid 6798) has died: fg  RCVR
-12-29 14:38:46.664   478  2480 I am_proc_died: [0,6798,com.google.android.apps.maps:server_recovery_process,0,11]
-12-29 14:38:46.750   478  2480 I ActivityManager: Process com.google.android.apps.maps:server_recovery_process (pid 6815) has died: fg  RCVR
-12-29 14:38:46.750   478  2480 I am_proc_died: [0,6815,com.google.android.apps.maps:server_recovery_process,0,11]
-12-29 14:38:46.868   478  2480 I ActivityManager: Process com.google.android.apps.maps:server_recovery_process (pid 6832) has died: fg  RCVR
-12-29 14:38:46.868   478  2480 I am_proc_died: [0,6832,com.google.android.apps.maps:server_recovery_process,0,11]
-12-29 14:38:54.970   478   827 I ActivityManager: Process com.google.android.gms.ui (pid 5293) has died: cch+99 CEM 
-12-29 14:38:54.970   478   827 I am_proc_died: [0,5293,com.google.android.gms.ui,999,19]
-12-29 14:38:55.081   478  1558 I ActivityManager: Process com.google.android.gms.persistent (pid 1039) has died: fg  BTOP
-12-29 14:38:55.081   478  1558 I am_proc_died: [0,1039,com.google.android.gms.persistent,0,3]
-12-29 14:38:55.159   478  1558 I ActivityManager: Killing 3643:id.web.channeliyan.everwyn/u0a174 (adj 0): depends on provider com.google.android.gms/.fonts.provider.FontsProvider in dying proc com.google.android.gms.persistent (adj -10000)
-12-29 14:38:55.159   478  1558 I am_kill : [0,3643,id.web.channeliyan.everwyn,0,depends on provider com.google.android.gms/.fonts.provider.FontsProvider in dying proc com.google.android.gms.persistent (adj -10000)]
-12-29 14:38:55.259   478  1567 I ActivityManager: Process com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 (pid 4112) has died: fg  BTOP
-12-29 14:38:55.260   478  1567 I am_proc_died: [0,4112,com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0,0,3]
-12-29 14:38:55.269   478  1323 I am_proc_died: [0,3643,id.web.channeliyan.everwyn,0,2]
-12-29 14:38:55.270   121   121 W lowmemorykiller: Failed to open /proc/3723/oom_score_adj; errno=2: process 3723 might have been killed
-12-29 14:38:55.270   478  1323 I ActivityManager: Killing 3723:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a174i0 (adj 900): isolated not needed
-12-29 14:38:55.270   478  1323 I am_kill : [0,3723,com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0,900,isolated not needed]
-12-29 14:38:55.349   478  2480 I am_proc_died: [0,3723,com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0,900,17]
-12-29 14:38:55.361   478  1562 I ActivityManager: Process com.google.android.gms (pid 1261) has died: fg  BFGS
-12-29 14:38:55.361   478  1562 I am_proc_died: [0,1261,com.google.android.gms,0,5]
-12-29 14:39:10.413   478  1935 I ActivityManager: Process com.google.android.apps.maps:server_recovery_process (pid 7442) has died: fg  RCVR
-12-29 14:39:10.414   478  1935 I am_proc_died: [0,7442,com.google.android.apps.maps:server_recovery_process,0,11]
-12-29 14:39:10.532   478  1572 I ActivityManager: Process com.google.android.apps.maps:server_recovery_process (pid 7459) has died: fg  RCVR
-12-29 14:39:10.532   478  1572 I am_proc_died: [0,7459,com.google.android.apps.maps:server_recovery_process,0,11]
-12-29 14:39:10.645   478  2480 I ActivityManager: Process com.google.android.apps.maps:server_recovery_process (pid 7477) has died: fg  RCVR
-12-29 14:39:10.645   478  2480 I am_proc_died: [0,7477,com.google.android.apps.maps:server_recovery_process,0,11]
-12-29 14:39:14.866   478  1323 I ActivityManager: Process com.google.android.apps.maps:server_recovery_process (pid 7605) has died: fg  RCVR
-12-29 14:39:14.866   478  1323 I am_proc_died: [0,7605,com.google.android.apps.maps:server_recovery_process,0,11]
-12-29 14:39:14.943   478  1572 I ActivityManager: Process com.google.android.apps.maps:server_recovery_process (pid 7624) has died: fg  RCVR
-12-29 14:39:14.943   478  1572 I am_proc_died: [0,7624,com.google.android.apps.maps:server_recovery_process,0,11]
-12-29 14:39:15.018   478  1572 I ActivityManager: Process com.google.android.apps.maps:server_recovery_process (pid 7641) has died: fg  RCVR
-12-29 14:39:15.018   478  1572 I am_proc_died: [0,7641,com.google.android.apps.maps:server_recovery_process,0,11]
-12-29 14:39:15.083   478  1572 I ActivityManager: Process com.google.android.apps.maps:server_recovery_process (pid 7658) has died: fg  RCVR
-12-29 14:39:15.083   478  1572 I am_proc_died: [0,7658,com.google.android.apps.maps:server_recovery_process,0,11]
-12-29 14:39:26.538   478   502 I ActivityManager: Process com.google.android.apps.maps:server_recovery_process (pid 7823) has died: fg  RCVR
-12-29 14:39:26.538   478   502 I am_proc_died: [0,7823,com.google.android.apps.maps:server_recovery_process,0,11]
-12-29 14:39:26.620   478   502 I ActivityManager: Process com.google.android.apps.maps:server_recovery_process (pid 7841) has died: fg  RCVR
-12-29 14:39:26.620   478   502 I am_proc_died: [0,7841,com.google.android.apps.maps:server_recovery_process,0,11]
-12-29 14:39:26.670   478   502 I ActivityManager: Process com.google.android.apps.maps:server_recovery_process (pid 7858) has died: fg  RCVR
-12-29 14:39:26.670   478   502 I am_proc_died: [0,7858,com.google.android.apps.maps:server_recovery_process,0,11]
-12-29 14:39:26.720   478   502 I ActivityManager: Process com.google.android.apps.maps:server_recovery_process (pid 7875) has died: fg  RCVR
-12-29 14:39:26.720   478   502 I am_proc_died: [0,7875,com.google.android.apps.maps:server_recovery_process,0,11]
-ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
-Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
-  package: id.web.channeliyan.everwyn
-    Historical Process Exit for uid=10174
-        ApplicationExitInfo #0:
-          timestamp=2026-12-29 14:38:55.270 pid=3723 realUid=99000 packageUid=10174 definingUid=10124 user=0
-          process=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 reason=1 (EXIT_SELF) subreason=17 (ISOLATED NOT NEEDED) status=0
-          importance=400 pss=146MB rss=258MB description=isolated not needed state=empty trace=null
-        ApplicationExitInfo #1:
-          timestamp=2026-12-29 14:38:55.159 pid=3643 realUid=10174 packageUid=10174 definingUid=10174 user=0
-          process=id.web.channeliyan.everwyn reason=12 (DEPENDENCY DIED) subreason=0 (UNKNOWN) status=0
-          importance=100 pss=68MB rss=193MB description=depends on provider com.google.android.gms/.fonts.provider.FontsProvider in dying proc com.google.android.gms.persistent (adj -10000) state=empty trace=null
 press at 1972,982
 press at 2166,74
 press at 2166,74
@@ -89,21 +31,65 @@ press at 1568,482
 press at 1362,921
 press at 599,945
 ls: /sdcard/Pictures/Everwyn: No such file or directory
-everwyn tap: touchstart - 86 ms, resting
-everwyn tap: touchend - 86 ms, resting
-everwyn tap: click - 87 ms, resting
-everwyn tap: touchstart New JourneyMake a  74 ms, resting
-everwyn tap: touchend New JourneyMake a  78 ms, resting
-everwyn tap: click New JourneyMake a  80 ms, resting
-12-29 14:37:41.227  3643  3643 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 86 ms, resting", source: https://appassets.androidplatform.net/assets/index-C_AHi8U_.js (1)
-12-29 14:37:41.228  3643  3643 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 86 ms, resting", source: https://appassets.androidplatform.net/assets/index-C_AHi8U_.js (1)
-12-29 14:37:41.471  3643  3643 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 87 ms, resting", source: https://appassets.androidplatform.net/assets/index-C_AHi8U_.js (1)
-12-29 14:38:00.561  3643  3643 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart New JourneyMake a  74 ms, resting", source: https://appassets.androidplatform.net/assets/index-C_AHi8U_.js (1)
-12-29 14:38:01.074  3643  3643 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend New JourneyMake a  78 ms, resting", source: https://appassets.androidplatform.net/assets/index-C_AHi8U_.js (1)
-12-29 14:38:01.767  3643  3643 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click New JourneyMake a  80 ms, resting", source: https://appassets.androidplatform.net/assets/index-C_AHi8U_.js (1)
+everwyn tap: touchstart - 62 ms, resting
+everwyn tap: touchend - 62 ms, resting
+everwyn tap: click - 62 ms, resting
+everwyn tap: touchstart New JourneyMake a  75 ms, resting
+everwyn tap: touchend New JourneyMake a  75 ms, resting
+everwyn tap: click New JourneyMake a  77 ms, resting
+everwyn tap: touchstart - 18 ms
+everwyn tap: touchend - 18 ms
+everwyn tap: click - 18 ms
+everwyn tap: touchstart - 17 ms
+everwyn tap: touchend - 17 ms
+everwyn tap: click - 17 ms
+everwyn tap: touchstart - 18 ms
+everwyn tap: touchend - 19 ms
+everwyn tap: click - 20 ms
+everwyn tap: touchstart - 17 ms
+everwyn tap: touchend - 17 ms
+everwyn tap: click - 17 ms
+everwyn tap: touchstart - 17 ms
+everwyn tap: touchend - 17 ms
+everwyn tap: click - 20 ms
+everwyn tap: touchstart - 17 ms
+everwyn tap: touchend - 17 ms
+everwyn tap: click - 19 ms
+everwyn tap: touchstart - 18 ms
+everwyn tap: touchend - 17 ms
+everwyn tap: click - 17 ms
+everwyn tap: touchstart - 17 ms
+everwyn tap: touchend - 17 ms
+everwyn tap: click - 17 ms
+everwyn tap: touchstart - 17 ms
+everwyn tap: touchend - 17 ms
+everwyn tap: click - 17 ms
+everwyn tap: touchstart - 17 ms
+everwyn tap: touchend - 17 ms
+everwyn tap: click - 18 ms
+everwyn tap: touchstart - 17 ms
+everwyn tap: touchend - 17 ms
+everwyn tap: click - 17 ms
+everwyn tap: touchstart - 17 ms
+everwyn tap: touchend - 18 ms
+everwyn tap: click - 18 ms
+12-30 06:08:02.567  3156  3156 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 17 ms", source: https://appassets.androidplatform.net/assets/index-Bay4G-ar.js (1)
+12-30 06:08:02.568  3156  3156 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 17 ms", source: https://appassets.androidplatform.net/assets/index-Bay4G-ar.js (1)
+12-30 06:08:07.609  3156  3156 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 17 ms", source: https://appassets.androidplatform.net/assets/index-Bay4G-ar.js (1)
+12-30 06:08:07.733  3156  3156 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 17 ms", source: https://appassets.androidplatform.net/assets/index-Bay4G-ar.js (1)
+12-30 06:08:07.735  3156  3156 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 17 ms", source: https://appassets.androidplatform.net/assets/index-Bay4G-ar.js (1)
+12-30 06:08:16.080  3156  3156 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 17 ms", source: https://appassets.androidplatform.net/assets/index-Bay4G-ar.js (1)
+12-30 06:08:16.224  3156  3156 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 17 ms", source: https://appassets.androidplatform.net/assets/index-Bay4G-ar.js (1)
+12-30 06:08:16.233  3156  3156 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 18 ms", source: https://appassets.androidplatform.net/assets/index-Bay4G-ar.js (1)
+12-30 06:08:24.654  3156  3156 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 17 ms", source: https://appassets.androidplatform.net/assets/index-Bay4G-ar.js (1)
+12-30 06:08:24.768  3156  3156 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 17 ms", source: https://appassets.androidplatform.net/assets/index-Bay4G-ar.js (1)
+12-30 06:08:24.770  3156  3156 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 17 ms", source: https://appassets.androidplatform.net/assets/index-Bay4G-ar.js (1)
+12-30 06:08:34.140  3156  3156 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchstart - 17 ms", source: https://appassets.androidplatform.net/assets/index-Bay4G-ar.js (1)
+12-30 06:08:34.338  3156  3156 I chromium: [INFO:CONSOLE(1)] "everwyn tap: touchend - 18 ms", source: https://appassets.androidplatform.net/assets/index-Bay4G-ar.js (1)
+12-30 06:08:34.430  3156  3156 I chromium: [INFO:CONSOLE(1)] "everwyn tap: click - 18 ms", source: https://appassets.androidplatform.net/assets/index-Bay4G-ar.js (1)
 == the page engine dies
-app , engine none
-on screen: Tue, Dec 29|Tue, Dec 29|Gmail|Gmail|Photos|Photos|YouTube|YouTube|Home|Phone|Phone|Messages|Messages|Chrome|Chrome|Everwyn|Predicted app: Everwyn|Search|Google app|Voice search|Google Lens
-app after: 
-after back: 
-      1 everwyn line: 200 ok
+app 3156, engine 3247 8181
+on screen: Everwyn|Everwyn game view|Everwyn|Everwyn|New Journey Make a hero and begin the story|Play with friends|The Veil Atelier|Settings|Extras|Sign in|Credits|Language|EN|ID|ES|v0.60.1|ok
+app after: 3156
+after back: 3156
+      7 everwyn line: 200 ok
